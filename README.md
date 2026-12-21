@@ -1,0 +1,25 @@
+<p align="center"><img src="assets/sagequest-logo.png" alt="The SageQuest" height="90"></p>
+
+# The SageQuest
+
+Course material, notes and lab files that go with the videos of the SageQuest channel. Everything here is written by us for
+the videos; it is free to read and to learn from.
+
+## Courses
+
+| Course | What it covers | State |
+|---|---|---|
+| [Learn Linux with Rahim Ali](courses/learn-linux-with-rahim-ali/) | Linux from the first install to running servers, then incident response and forensics on Linux | Module 0 notes are here; the rest follows lesson by lesson |
+
+## Where the videos are
+
+- YouTube: https://www.youtube.com/@sagequestofficial
+- Substack: https://sagequest.substack.com
+- Medium: https://sagequest.medium.com
+- LinkedIn: https://www.linkedin.com/in/sagekhan and https://www.linkedin.com/company/sagequestofficial/
+- Instagram, TikTok and Facebook: @thesagequest
+- X: https://x.com/TheSageKhan
+
+Made by Muhammad Danyal "Sage" Khan, Marie Skłodowska-Curie PhD scholar at the
+[Universidad de Granada](https://www.ugr.es/personal/muhammad-danyal-khan) in the
+[IntelliWind](https://www.intelliwind.eu/danyalkhansage) project.
