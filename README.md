@@ -11,6 +11,11 @@ the videos; it is free to read and to learn from.
 |---|---|---|
 | [Learn Linux with Rahim Ali](courses/learn-linux-with-rahim-ali/) | Linux from the first install to running servers, then incident response and forensics on Linux | Module 0 notes are here; the rest follows lesson by lesson |
 
+## Policies
+
+- [Privacy policy of the SageQuest publishing app](legal/privacy-policy.md)
+- [Deleting your data from SageQuest's copy](legal/data-deletion.md)
+
 ## Where the videos are
 
 - YouTube: https://www.youtube.com/@sagequestofficial
