@@ -1,0 +1,163 @@
+# 12.4 Windows for the investigator
+
+*Where Windows keeps its records, read from Linux*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## The Windows disk
+
+This lesson is about Windows, for the investigator.
+
+Linux is a good place to read it from.
+
+Start with where things are kept.
+
+**Where to look on a Windows disk**
+
+| Folder or file | Holds |
+|---|---|
+| Users\<name> | each user's files, and their own registry file |
+| Windows\System32\config | the system's registry files |
+| Windows\System32\winevt\Logs | the event logs, lesson 11.4 |
+| Windows\inf\setupapi.dev.log | every device installed, with times |
+| hiberfil.sys, pagefile.sys | memory written to disk, lesson 10.9 |
+
+## The registry
+
+Then the registry.
+
+It is a handful of files.
+
+**The hives**
+
+| Hive | File | Look for |
+|---|---|---|
+| SAM | config\SAM | local accounts |
+| SECURITY | config\SECURITY | security policy |
+| SOFTWARE | config\SOFTWARE | installed programs |
+| SYSTEM | config\SYSTEM | services, hardware, USB devices |
+| the user's | Users\<name>\NTUSER.DAT | what that person opened and ran |
+
+And each has a companion.
+
+Linux has tools to read them.
+
+**Reading hives on Linux**
+
+| Tool | Does |
+|---|---|
+| hivexsh | opens a hive like a folder tree: cd into keys, ls, lsval |
+| RegRipper | runs ready-made plugins over a hive and writes a report |
+
+## USB history
+
+One question comes up again and again: which USB sticks were used?
+
+A device names itself in parts.
+
+**How a USB device names itself**
+
+| Part | Meaning |
+|---|---|
+| VID | vendor number, assigned to the maker |
+| PID | product number, chosen by the maker |
+| REV | revision |
+| serial | often unique to the one stick; it ties a device to a computer |
+
+Now on the lab machine.
+
+Before the stick goes in.
+
+![Before: only the machine's own disk.](images/usb-00-before.png)
+
+*Before: only the machine's own disk.*
+
+Plug it in, and read the kernel log.
+
+![The kernel sees a new USB device: vendor and product numbers. Its maker, its product name, and the serial number. And the disk it becomes.](images/usb-01-kernel.png)
+
+*The kernel sees a new USB device: vendor and product numbers. Its maker, its product name, and the serial number. And the disk it becomes.*
+
+The disk list agrees.
+
+![A second disk, on USB, serial STICK7731.](images/usb-02-lsblk.png)
+
+*A second disk, on USB, serial STICK7731.*
+
+The udev messages say the same thing.
+
+![udev keeps the same details for the running system.](images/usb-03-udev.png)
+
+*udev keeps the same details for the running system.*
+
+Now we pull the stick out of the machine.
+
+![Pulled out: the disk is gone. The log records the moment it left.](images/usb-04-gone.png)
+
+*Pulled out: the disk is gone. The log records the moment it left.*
+
+The record stays.
+
+![Every serial number the kernel has seen, with its time.](images/usb-05-history.png)
+
+*Every serial number the kernel has seen, with its time.*
+
+Then clean up.
+
+![sudo locked again.](images/usb-06-clean.png)
+
+*sudo locked again.*
+
+Side by side, the two systems answer the same questions.
+
+**The same questions, two systems**
+
+| Question | Windows | Linux |
+|---|---|---|
+| which devices? | setupapi.dev.log, SYSTEM hive | kernel log, journal |
+| what happened? | event logs | journal, auth.log |
+| what did the user do? | NTUSER.DAT | shell history, recent files |
+| how is it set up? | the registry | text files in /etc |
+
+## Your turn
+
+Now find a stick's history yourself.
+
+A short check. Which hive is kept once for each user?
+
+The hive kept for each user is NTUSER.DAT, in the home folder. Where does Linux record that the USB stick was plugged in?
+
+The kernel log. Windows and Linux record the same events, in different places. Next, Linux for the investigator.
+
+## Your turn
+
+1. Attach a USB stick, or a virtual one, to a Linux machine.
+2. Find its vendor, product and serial number in the kernel log.
+3. Remove it, and find both moments in the journal afterwards.
+
+## Check yourself
+
+1. Which hive is kept once for each user?
+
+   - SAM
+   - SYSTEM
+   - NTUSER.DAT
+   - SOFTWARE
+
+   <details><summary>Answer</summary>NTUSER.DAT. It sits in the user's own folder.</details>
+
+2. Where does Linux record that the USB stick was plugged in?
+
+   - the kernel log
+   - /etc/fstab
+   - the bash history
+   - nowhere
+
+   <details><summary>Answer</summary>the kernel log. With vendor, product and serial.</details>
+
+## Sources
+
+- Microsoft Learn: Registry hives
+- Microsoft Learn: SetupAPI text logs; Standard USB identifiers
+- hivexsh manual (libhivex); RegRipper 3.0
+- Rahim's incident response programme, pre-training assessment

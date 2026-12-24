@@ -26,7 +26,7 @@ The image on your stick was made some weeks or months ago. Since then, faults ha
 | sudo apt update | Fetches the new list of packages. It installs nothing. |
 | sudo apt upgrade | Installs the newer versions. It asks before it begins. |
 
-The second one installs the newer versions. In front of both stands sudo. It means, do this one thing as the administrator. Then it wants the password. While you type it, nothing appears on the screen, and that is how it should be.
+The second one installs the newer versions. In front of both stands sudo. It means, do this one thing as the administrator. Then it wants your own password. On Ubuntu 26.04 a star appears for each letter you type. Many other systems show nothing at all, and that is normal too.
 
 ## A look at the machine
 
@@ -59,9 +59,9 @@ Now I want you to fetch the list, install the updates, and write down two number
 
 You ran apt update. Are your programs new now?
 
-No, not at all. Only the list is new. Upgrade installs the programs. You type your password, and nothing appears. What is wrong?
+No, not at all. Only the list is new. Upgrade installs the programs. On another Linux, you type your password, and nothing appears. What is wrong?
 
-Nothing. The terminal hides it on purpose. So first you update, then you look around, then you back up, and only then you begin. In the next part, you get to know the computer itself, and you type your first commands.
+Nothing. It is hidden on purpose, so nobody behind you can count the letters. So first you update, then you look around, then you back up, and only then you begin. In the next part, you get to know the computer itself, and you type your first commands.
 
 ## Your turn
 
@@ -81,13 +81,13 @@ Nothing. The terminal hides it on purpose. So first you update, then you look ar
 
    <details><summary>Answer</summary>No, only the list is new. update fetches the list, upgrade installs the programs.</details>
 
-2. You type your password after sudo, and nothing appears. What is wrong?
+2. On another Linux, you type your password after sudo and nothing appears. What is wrong?
 
    - The keyboard is broken
    - You have no right to use sudo
-   - Nothing. The terminal hides it on purpose
+   - Nothing. It is hidden on purpose
 
-   <details><summary>Answer</summary>Nothing. The terminal hides it on purpose. Nobody behind you can count the letters.</details>
+   <details><summary>Answer</summary>Nothing. It is hidden on purpose. Then nobody behind you can count the letters. Ubuntu 26.04 shows a star for each one instead.</details>
 
 ## Sources
 

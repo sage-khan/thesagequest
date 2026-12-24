@@ -47,6 +47,10 @@ In the list there were two more strange names, one dot and two dots. One dot is 
 
 So there are four short names to remember. The slash for the root, the wave for your home, one dot for here, and two dots for one step up. We go down into orders, and then into the year 2026. You can do this in one step, with a slash between the two names. One file is waiting here, and the command cat prints it. Two dots bring us up by one. Two dots, a slash, and two dots again bring us up by two. And cd alone, with nothing behind it, always brings you home. When you are lost, remember this one. One last walk, all the way to the root. Here are the folders from our map.
 
+## Folders every account can write to
+
+Three folders in the tree are open to every account on the machine. Look at their rights. The last letters say that anyone may write there. That is why an investigator looks in them early.
+
 ## Your turn
 
 Now I want you to do it alone. Go home. Then go into shop, orders and 2025 with one single command. Print where you are. Go up two levels, and list everything there, the hidden files too.

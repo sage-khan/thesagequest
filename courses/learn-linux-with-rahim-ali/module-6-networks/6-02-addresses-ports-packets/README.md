@@ -1,0 +1,156 @@
+# 6.2 Addresses, ports, packets
+
+*IPv4 and IPv6, CIDR, ports, and what to save first*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Two addresses and two ports
+
+Rahim's outline for week five is the internet protocol. Every packet starts with the same few facts.
+
+Where it comes from, and where it goes.
+
+## IPv4 and IPv6
+
+Here is an IPv4 address. Four numbers, thirty two bits.
+
+![IPv4: four numbers, 32 bits. /24 is the CIDR prefix.](images/addr-01-v4.png)
+
+*IPv4: four numbers, 32 bits. /24 is the CIDR prefix.*
+
+IPv6 is four times as long, and written in hexadecimal.
+
+**Two versions of IP**
+
+|   | IPv4 | IPv6 |
+|---|---|---|
+| Size | 32 bits | 128 bits |
+| Written as | four numbers, 0 to 255 | eight groups in hex, :: skips zeros |
+| Loopback | 127.0.0.1 | ::1 |
+| Only on the local link | 169.254.0.0/16 | fe80::/10 |
+
+Our machine has IPv6 addresses too. The loopback is colon colon one.
+
+![ip -6 -br addr: ::1, the loopback, in IPv6. fe80: an address only for the local link.](images/addr-02-v6.png)
+
+*ip -6 -br addr: ::1, the loopback, in IPv6. fe80: an address only for the local link.*
+
+And this one starts with f e eight zero. It works only on the local link.
+
+## CIDR
+
+In class, Rahim asked how CIDR works. Slash sixteen or slash twenty four.
+
+**CIDR: slash 16 or slash 24**
+
+| Prefix | Mask | Addresses |
+|---|---|---|
+| /8 | 255.0.0.0 | 16,777,216 |
+| /16 | 255.255.0.0 | 65,536 |
+| /24 | 255.255.255.0 | 256 |
+| /32 | 255.255.255.255 | 1 |
+
+The number after the slash counts the bits that name the network. The rest pick the machine.
+
+## Ports
+
+Which ports are open on our machine? ss lists them.
+
+![Port 53: the local DNS stub from lesson 5.10. Port 631: the printing service, only on loopback.](images/addr-03-listen.png)
+
+*Port 53: the local DNS stub from lesson 5.10. Port 631: the printing service, only on loopback.*
+
+And the printing service, which listens only on loopback. The file slash e t c slash services names the well-known ports.
+
+![22 for SSH. 53 for DNS, on TCP and UDP. 80 for the web, 443 for the web with TLS.](images/addr-04-services.png)
+
+*22 for SSH. 53 for DNS, on TCP and UDP. 80 for the web, 443 for the web with TLS.*
+
+D N S on fifty three. And the web uses eighty and four four three. Port numbers come in three ranges.
+
+**Port numbers**
+
+| Range | Name | Used for |
+|---|---|---|
+| 0 to 1023 | system ports | known services: 22, 53, 80, 443 |
+| 1024 to 49151 | user ports | registered programs |
+| 49152 to 65535 | dynamic ports | the client's own side |
+| 32768 to 60999 | Linux's choice | what Linux really picks |
+
+Now one live connection, to a download server.
+
+![ss -tn: our side 10.0.2.15:51892, their side port 443.](images/addr-05-conn.png)
+
+*ss -tn: our side 10.0.2.15:51892, their side port 443.*
+
+Our side took a port from Linux's own range.
+
+![Linux picks its own ports from 32768 to 60999.](images/addr-06-range.png)
+
+*Linux picks its own ports from 32768 to 60999.*
+
+## What to save first
+
+The command ip neigh shows the machines this one has talked to lately.
+
+![The router, 10.0.2.2, and its hardware address.](images/addr-07-neigh.png)
+
+*The router, 10.0.2.2, and its hardware address.*
+
+In an investigation, this is gone in minutes.
+
+So save it first, with the time, the routes and the connections, in one file.
+
+![Time, neighbours, routes, connections, into one file.](images/addr-08-save.png)
+
+*Time, neighbours, routes, connections, into one file.*
+
+Then take its fingerprint.
+
+![And its fingerprint, for the notes.](images/addr-09-saved.png)
+
+*And its fingerprint, for the notes.*
+
+## Your turn
+
+Now on your own machine.
+
+A short check. How many addresses does a slash twenty four hold?
+
+Two hundred and fifty six. A machine is still running. Which data do you save first?
+
+The neighbours, routes and connections. The address finds the machine, and the port finds the program. Next, looking at your network.
+
+## Your turn
+
+1. Find your IPv4 and IPv6 addresses with ip -br addr.
+2. Work out how many addresses your network has from its prefix.
+3. List the TCP ports that listen with ss -tln, and look them up in /etc/services.
+4. Open a web page, and find the connection with ss -tn.
+5. Save date -u, ip neigh, ip route and ss -tun into one file, and hash it.
+
+## Check yourself
+
+1. How many addresses does a /24 network hold?
+
+   - 24
+   - 254
+   - 256
+   - 65,536
+
+   <details><summary>Answer</summary>256. 8 bits are left for machines: 2 to the 8th is 256. Two of them are kept for the network and broadcast.</details>
+
+2. A machine is still running. What do you save first?
+
+   - the disk
+   - the neighbours, routes and connections
+   - the log files
+   - the home folders
+
+   <details><summary>Answer</summary>the neighbours, routes and connections. They change in minutes. The disk can wait.</details>
+
+## Sources
+
+- RFC 791, RFC 4291, RFC 4632, RFC 6335
+- Linux kernel documentation: ip-sysctl
+- RFC 3227: guidelines for evidence collection and archiving

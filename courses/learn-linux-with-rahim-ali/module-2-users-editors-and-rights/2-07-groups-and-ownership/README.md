@@ -1,0 +1,97 @@
+# 2.7 Groups and ownership
+
+*Give rights to a group once, instead of to ten thousand users one by one*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Why groups
+
+Imagine ten thousand users who all need to write into one folder. Giving each of them the right, one by one, is madness. Instead you give the right to a group, and put people into the group.
+
+Groups live in a file much like the file of users, slash etc slash group.
+
+## Making a group
+
+Rahim's class made a group called cybersecurity. Making a group changes the system, so it needs sudo. A new group goes to the end of the file. tail minus n one shows only the last line. Four fields, separated by colons. The name, an x, the group id, and the members. Nobody yet.
+
+**One line of the group file**
+
+| Field | Example |
+|---|---|
+| group name | cybersecurity |
+| password | x, the real one sits in /etc/gshadow |
+| group id | 1001 |
+| members | madni, more names separated by commas |
+
+The x stands for a group password. If a group has one, it is kept in slash etc slash G shadow, the same idea as the shadow file of users.
+
+## Adding a member
+
+Now we make one more user with useradd. Then we put it into the group with user mod, -a, capital G, the group, then the user. Last, we look at the line of our group in the group file once more, to see what changed. The command useradd made a group called madni as well, so the last line is no longer ours. The grep command finds the line by name, and madni is in the last field. The command id shows the same from the side of the user. Do not drop the a. It means append. Without it, user mod takes the user out of every group you did not list, and that can include sudo.
+
+## Who owns a file
+
+Every file and folder has an owner and a group. L S -l shows both. The rights first, then the owner, student, then the group, also student, then the size, the date and the name.
+
+**Reading a long listing**
+
+| Part | Here |
+|---|---|
+| drwxr-xr-x | d for directory, then the rights of owner, group and others |
+| student | the owner |
+| student | the group |
+| 4096 | the size in bytes. A folder starts at one block, 4 KB |
+| date and name | last change, and the name |
+
+A folder starts at four thousand ninety six bytes, one block on the disk. It can grow when it holds many names.
+
+## Changing the owner
+
+To give the folder to madni and the cybersecurity group, use chown, change owner. User, a colon, group, then the folder. The folder now belongs to madni and the group. But look inside. The clips folder still belongs to student, since chown touches only the names you give it. Minus capital R goes through everything inside. No stars needed. Now all of it belongs to madni. Rahim said his developers met this problem all the time. Files moved to another server arrive with owners that mean nothing there, and the web server answers with permission denied. Fixing the owner is part of every deployment.
+
+## The group that matters most
+
+One group deserves a regular look, because adding a name to it hands over the whole machine.
+
+## Your turn
+
+Now it is up to you. Make a group and a user, add the user with -a G, make a folder with a file inside, and give both away with chown.
+
+A short check. madni is in the sudo group, and you run user mod minus capital G cybersecurity, without the a. What happens?
+
+The user madni is in cybersecurity only, and is no longer in sudo. And after chown on the Videos folder alone, who owns the files inside?
+
+The same owner as before. Only minus capital R goes inside. Rights to groups, people into groups. In the next lesson we read and change the rights themselves.
+
+## Your turn
+
+1. Make a group with groupadd and find it with tail -n 1 /etc/group.
+2. Make a user and add them with usermod -aG. Check with id.
+3. Make a folder with a file in it and look at both with ls -l.
+4. Give the folder to the new user and group with chown, then with chown -R.
+
+## Check yourself
+
+1. madni is in the sudo group. You run this. What happens?
+
+   - madni is now in both groups
+   - madni is in cybersecurity only, and lost sudo
+   - nothing, -a is assumed
+   - an error
+
+   <details><summary>Answer</summary>madni is in cybersecurity only, and lost sudo. Without -a, -G replaces the list. Always -aG.</details>
+
+2. After this, who owns the files inside Videos?
+
+   - madni
+   - the same owner as before
+   - root
+   - nobody
+
+   <details><summary>Answer</summary>the same owner as before. chown changes only what you name. -R goes inside.</details>
+
+## Sources
+
+- man 5 group, man 5 gshadow
+- man usermod: -G and -a
+- man chown: -R

@@ -1,0 +1,143 @@
+# 13.2 Autopsy
+
+*A case, a data source, and what the modules find*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## The tool
+
+This lesson is about Autopsy.
+
+It is the tool Rahim's lab guide was written for.
+
+The work has a fixed order.
+
+**The order of work**
+
+1. Create a case: a name, a folder, a case number, the examiner.
+2. Add a data source: a disk image, a local disk, or files.
+3. Choose the ingest modules that analyse it.
+4. Review the results, and tag what matters.
+5. Generate a report.
+
+A case is the unit of work.
+
+A data source can take three forms.
+
+**What a data source can be**
+
+| Source | Note |
+|---|---|
+| a disk image | E01 or raw; choose the first file of a set |
+| a local disk | a snapshot of its file list; may need root |
+| logical files | single files or folders |
+
+The modules do the analysis.
+
+**Some ingest modules**
+
+| Module | Finds |
+|---|---|
+| Recent Activity | browser and system traces; runs RegRipper on Windows hives |
+| Hash Lookup | known files to skip, known bad files to flag |
+| File Type Identification | the real type, from the file's own bytes |
+| Extension Mismatch | a name that lies about the type |
+| Embedded File Extraction | files inside archives and Office documents |
+| Keyword Search | words, in every file it can index |
+| Email Parser | mbox and PST mailboxes, lesson 12.2 |
+
+## In the lab
+
+Now a practice disk on the lab machine.
+
+Create the case.
+
+![A new case: a name and a folder for it.](images/aut-00-case.png)
+
+*A new case: a name and a folder for it.*
+
+Add the image.
+
+![The data source: our E01.](images/aut-01-source.png)
+
+*The data source: our E01.*
+
+Pick the modules.
+
+![The ingest modules to run.](images/aut-02-ingest.png)
+
+*The ingest modules to run.*
+
+Watch the results come in.
+
+![Results arrive in the tree on the left.](images/aut-03-tree.png)
+
+*Results arrive in the tree on the left.*
+
+The first planted file.
+
+![Named .jpg, but its bytes say it is a document.](images/aut-04-mismatch.png)
+
+*Named .jpg, but its bytes say it is a document.*
+
+The second.
+
+![The deleted note, still readable.](images/aut-05-deleted.png)
+
+*The deleted note, still readable.*
+
+And now the third planted file.
+
+![A keyword hit, with the line around it.](images/aut-06-keyword.png)
+
+*A keyword hit, with the line around it.*
+
+Then the report.
+
+![An HTML report of the results, for the forensic report.](images/aut-07-report.png)
+
+*An HTML report of the results, for the forensic report.*
+
+One more thing about results.
+
+## Your turn
+
+Now run a case yourself.
+
+A short check. Which module flags a file whose name lies about its type?
+
+Extension Mismatch. What is the Hash Lookup module for?
+
+Skipping known files, and flagging known bad ones. Autopsy shows you where to look. You still confirm what you found. Next, The Sleuth Kit timeline.
+
+## Your turn
+
+1. Install Autopsy from the snap and create a case.
+2. Add your image from lesson 13.1, with a few files you planted, and run the modules.
+3. Find each planted file, tag it, and generate a report.
+
+## Check yourself
+
+1. Which module flags a file whose name lies about its type?
+
+   - Keyword Search
+   - Extension Mismatch
+   - Hash Lookup
+   - Email Parser
+
+   <details><summary>Answer</summary>Extension Mismatch. It compares the name with the real type.</details>
+
+2. What is the Hash Lookup module for?
+
+   - skipping known files and flagging known bad ones
+   - making an image
+   - reading email
+   - finding deleted files
+
+   <details><summary>Answer</summary>skipping known files and flagging known bad ones. Hash sets such as the NSRL.</details>
+
+## Sources
+
+- Autopsy 4.22 user documentation: quick start, ingest modules, reporting (sleuthkit.org)
+- Autopsy snap 4.22.1 (snapcraft.io)
+- Rahim's lab guide (Autopsy 4.19.2 user manual)

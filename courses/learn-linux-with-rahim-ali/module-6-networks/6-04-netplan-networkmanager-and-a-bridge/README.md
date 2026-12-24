@@ -1,0 +1,166 @@
+# 6.4 Netplan, NetworkManager and a bridge
+
+*Where the network settings live, and how virtual machines join the LAN*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Where the settings live
+
+Rahim's work notes start in slash e t c slash netplan.
+
+Our machine has two files there. The installer wrote the first.
+
+![Written by the installer. Hands every card to NetworkManager.](images/np-01-files.png)
+
+*Written by the installer. Hands every card to NetworkManager.*
+
+The second hands every card over to NetworkManager. The first one asks for both addresses by DHCP.
+
+![The card asks for its addresses by DHCP.](images/np-02-installer.png)
+
+*The card asks for its addresses by DHCP.*
+
+The second names the renderer, the program that carries the settings out.
+
+![renderer: who carries the settings out.](images/np-03-nm.png)
+
+*renderer: who carries the settings out.*
+
+Desktops use NetworkManager. Servers usually use networkd.
+
+**Two ways the same YAML is carried out**
+
+| Renderer | Usual on | Look with |
+|---|---|---|
+| NetworkManager | desktops | nmcli |
+| networkd | servers | networkctl |
+
+After an edit, Rahim ran netplan try first, and apply after.
+
+## A bridge for virtual machines
+
+Why a bridge?
+
+Rahim made his bridge with the nmcli command. First the bridge itself.
+
+![A new bridge, br0.](images/np-04-add.png)
+
+*A new bridge, br0.*
+
+Then the card becomes its port.
+
+![The card becomes a port of br0. Answer: successfully added.](images/np-05-port.png)
+
+*The card becomes a port of br0. Answer: successfully added.*
+
+His script took the old connection down and the bridge up. At first, the bridge stays down.
+
+![Just switched on, still DOWN.](images/np-06b-early.png)
+
+*Just switched on, still DOWN.*
+
+The reason is the spanning tree protocol.
+
+![STP on, 15 seconds per stage.](images/np-06d-stp.png)
+
+*STP on, 15 seconds per stage.*
+
+Ours needed forty three seconds.
+
+Now the card carries no address.
+
+![The card has no address of its own now. The bridge has it: 10.0.2.16, a new one.](images/np-07-after.png)
+
+*The card has no address of its own now. The bridge has it: 10.0.2.16, a new one.*
+
+The bridge does, and it is a new one, because the bridge has its own hardware address. bridge link confirms the port.
+
+![enp0s3 is a port of br0, forwarding.](images/np-08-bridge.png)
+
+*enp0s3 is a port of br0, forwarding.*
+
+And on Ubuntu today, NetworkManager wrote both as netplan files.
+
+![NetworkManager saved both as netplan files.](images/np-09-saved.png)
+
+*NetworkManager saved both as netplan files.*
+
+## The same in netplan, and for KVM
+
+Rahim also wrote the bridge into netplan by hand.
+
+**The same bridge in netplan**
+
+| In the YAML | What it means |
+|---|---|
+| enp4s0: dhcp4: no | the card asks for nothing itself |
+| bridges: br0: | a bridge called br0 |
+| interfaces: [enp4s0] | the card is its port |
+| dhcp4: yes | the bridge asks for the address |
+
+One fix to his file.
+
+And his bridge dot x m l tells KVM to use br0.
+
+**His bridge.xml, for KVM**
+
+| Line | What it does |
+|---|---|
+| <forward mode="bridge"/> | guests use a bridge the host already has |
+| <bridge name="br0"/> | that bridge is br0 |
+| virsh net-define bridge.xml | tells libvirt about it |
+| virsh net-start br0 | and switches it on |
+
+When we were done, we deleted the bridge.
+
+![Bridge deleted: the card and its files are as before.](images/np-11-back.png)
+
+*Bridge deleted: the card and its files are as before.*
+
+## Files that steer traffic
+
+Every setting we made today sits in a file, and files can be changed by others too.
+
+## Your turn
+
+Now in a virtual machine of your own.
+
+A short check. What does netplan try do if you do not confirm?
+
+It puts the old settings back after two minutes. Under a bridge, which one should ask for the address?
+
+The bridge. The YAML says what, the renderer does it, and a bridge shares the card. Next, watching traffic.
+
+## Your turn
+
+1. Look at the files in /etc/netplan and find the renderer.
+2. Make br0 with nmcli and add the card as its port.
+3. Take the old connection down and br0 up, and time how long br0 needs.
+4. Look at /etc/netplan again.
+5. Delete br0 and bring the old connection back.
+
+## Check yourself
+
+1. What does sudo netplan try do if you do not confirm?
+
+   - keeps the new settings
+   - reboots
+   - puts the old settings back after 120 seconds
+   - deletes the YAML file
+
+   <details><summary>Answer</summary>puts the old settings back after 120 seconds. That is the point of try: a way back if the new settings cut you off.</details>
+
+2. Under a bridge, which one should ask for the address by DHCP?
+
+   - the card
+   - the bridge
+   - both
+   - neither
+
+   <details><summary>Answer</summary>the bridge. The card is only a port. The bridge carries the address.</details>
+
+## Sources
+
+- Netplan documentation: netplan try, NetworkManager integration, bridge examples
+- nmcli examples (NetworkManager)
+- libvirt: network XML format

@@ -16,7 +16,7 @@ This is the page. The first choice is no encryption. It is the normal way. Every
 
 *No encryption. The normal way, and the simplest. Encrypt with a passphrase. Right for a laptop that travels. The chip in the computer holds the key. Grey when your computer cannot do it. LVM without encryption. Partitions that can grow later. ZFS, with and without encryption. The installer itself writes Experimental beside both.*
 
-The second one encrypts the disk with a passphrase. The third one lets a chip in your computer hold the key. On our machine you cannot choose it, because it is a virtual machine. On a real computer it needs a T P M two chip, UEFI and Secure Boot. Further down there is LVM without encryption. And two choices with ZFS. Read the small word beside them. Experimental. The makers of the installer wrote it there, so take it seriously.
+The second one encrypts the disk with a passphrase. The third one lets a chip in your computer hold the key. Our lab machine is virtual, so it cannot use this one. On a real computer it needs the TPM two chip, with UEFI and Secure Boot switched on. Further down there is LVM without encryption. And two choices with ZFS. Read the small word beside them. Experimental. The makers of the installer wrote it there, so take it seriously.
 
 ## What lies on the disk
 

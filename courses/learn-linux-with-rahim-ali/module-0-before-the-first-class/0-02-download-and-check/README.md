@@ -60,6 +60,20 @@ One question stays open. Who wrote the list? For this, Ubuntu signs it. The fing
 
 ![trust](images/trust-3.png)
 
+You can check the signature too. First, gpg fetches the two signing keys of Ubuntu from its key server.
+
+![gpg fetches the two signing keys of Ubuntu from the Ubuntu key server.](images/gpg-01-keys.png)
+
+*gpg fetches the two signing keys of Ubuntu from the Ubuntu key server.*
+
+Then it checks the list against its signature. Good signature, made with the image key of Ubuntu.
+
+![Good signature: the list was signed with the image key of Ubuntu. The warning only says that you have not signed this key yourself. Compare the fingerprint with the one on the Ubuntu page.](images/gpg-02-verify.png)
+
+*Good signature: the list was signed with the image key of Ubuntu. The warning only says that you have not signed this key yourself. Compare the fingerprint with the one on the Ubuntu page.*
+
+The warning under it sounds worse than it is. It only says that you have not signed this key yourself. What counts is the fingerprint of the key. It must be the one that Ubuntu prints on its own page about checking a download.
+
 ## Your turn
 
 Now I want you to write one sentence into a file and print its fingerprint. Add one full stop, and print it again. Then get the list from Ubuntu, and find your image in it.
@@ -79,6 +93,7 @@ No, not at all. The stranger may have made both. Take the list from the official
 3. Download SHA256SUMS from releases.ubuntu.com for your version.
 4. Find the line of the desktop image in it.
 5. If you have the image already, check it.
+6. Check the signature of the list with gpg.
 
 ## Check yourself
 

@@ -1,0 +1,128 @@
+# 13.1 Imaging a disk on Linux
+
+*The same steps as FTK Imager, with case details kept inside the image*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Formats
+
+This lesson is about imaging a disk on Linux.
+
+We have done part of this already.
+
+An image can take more than one form.
+
+**Image formats**
+
+| Format | Holds |
+|---|---|
+| raw (.dd, .img) | every byte, nothing else; any tool can read it |
+| E01 | every byte, compressed, in segments, with case details and a hash inside |
+| AFF | an open format with its own case details |
+
+And every step in FTK Imager has a Linux match.
+
+**FTK Imager, and Linux**
+
+| Step | FTK Imager | Linux |
+|---|---|---|
+| protect the source | a write blocker | a write blocker; losetup -r for files |
+| copy and hash | create a disk image, E01 or dd | dcfldd, or ewfacquire |
+| case details | the evidence item information | ewfacquire -C -E -e -D -N |
+| verify | Verify Drive/Image | ewfverify |
+| look inside | mount the image | ewfmount, read-only |
+
+## In the lab
+
+First, attach the practice disk.
+
+![Our practice disk, attached read-only: 1 means no writes. 64 MB, with a FAT file system named EVIDENCE.](images/ewf-00-attach.png)
+
+*Our practice disk, attached read-only: 1 means no writes. 64 MB, with a FAT file system named EVIDENCE.*
+
+Copy it with dcfldd.
+
+![dcfldd copies like dd, and hashes the data as it reads. The SHA-256 goes into its own file.](images/ewf-01-dcfldd.png)
+
+*dcfldd copies like dd, and hashes the data as it reads. The SHA-256 goes into its own file.*
+
+Then we make an image in the E01 format.
+
+![ewfacquire writes the E01, and reports both hashes.](images/ewf-02-acquire.png)
+
+*ewfacquire writes the E01, and reports both hashes.*
+
+Read what it holds.
+
+![The case details live inside the image. So does the MD5 taken while it was made. This E01 keeps no SHA-256.](images/ewf-03-info.png)
+
+*The case details live inside the image. So does the MD5 taken while it was made. This E01 keeps no SHA-256.*
+
+Verify it.
+
+![ewfverify reads it again: the MD5 matches the one stored. No SHA-256 was stored. The one it calculates matches dcfldd's: success.](images/ewf-04-verify.png)
+
+*ewfverify reads it again: the MD5 matches the one stored. No SHA-256 was stored. The one it calculates matches dcfldd's: success.*
+
+Compare the copies.
+
+![The E01 is smaller: empty space compresses well. The device itself gives the same SHA-256 that dcfldd logged.](images/ewf-05-compare.png)
+
+*The E01 is smaller: empty space compresses well. The device itself gives the same SHA-256 that dcfldd logged.*
+
+And look inside.
+
+![ewfmount shows the E01 as one raw file. Same hash again.](images/ewf-06-mount.png)
+
+*ewfmount shows the E01 as one raw file. Same hash again.*
+
+Then clean up.
+
+![Lab files and tools removed. The 18 loop devices left are the system's own snaps.](images/ewf-07-clean.png)
+
+*Lab files and tools removed. The 18 loop devices left are the system's own snaps.*
+
+Which one to use?
+
+## Your turn
+
+Now image a disk yourself.
+
+A short check. Which format keeps the case number inside the image?
+
+E01. What does ewfverify do?
+
+It recomputes the hash, and compares. One disk, three copies, one hash. Next, Autopsy.
+
+## Your turn
+
+1. Make a small practice disk and attach it read-only.
+2. Image it with dcfldd and with ewfacquire, with your own case details.
+3. Show with ewfinfo, ewfverify and sha256sum that all copies agree.
+
+## Check yourself
+
+1. Which format keeps the case number inside the image?
+
+   - raw dd
+   - E01
+   - a zip file
+   - none
+
+   <details><summary>Answer</summary>E01. ewfinfo reads it back.</details>
+
+2. What does ewfverify do?
+
+   - writes a new image
+   - recomputes the hash and compares
+   - mounts the image
+   - deletes bad sectors
+
+   <details><summary>Answer</summary>recomputes the hash and compares. Against the hash stored at acquisition.</details>
+
+## Sources
+
+- ewfacquire, ewfinfo, ewfverify and ewfmount manuals (libewf, ewf-tools)
+- dcfldd manual
+- NIST SP 800-86, section 4
+- Rahim's incident response programme, session 2.2

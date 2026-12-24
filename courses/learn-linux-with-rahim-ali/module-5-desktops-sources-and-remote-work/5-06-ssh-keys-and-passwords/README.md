@@ -1,0 +1,134 @@
+# 5.6 SSH keys and good passwords
+
+*Log in without typing a password, and make the ones you need strong*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Keys instead of passwords
+
+Typing a password for every server gets old fast. Rahim showed the better way.
+
+A pair of keys.
+
+One command makes them.
+
+![Today the default is an Ed25519 key. Then a passphrase, or none. Two files: the private key and the .pub.](images/keys-01-keygen.png)
+
+*Today the default is an Ed25519 key. Then a passphrase, or none. Two files: the private key and the .pub.*
+
+It asks for a passphrase. And saves two files. As he said, the one without .pub is your private key.
+
+![The private key: only you can read it. The public key ends in .pub.](images/keys-02-files.png)
+
+*The private key: only you can read it. The public key ends in .pub.*
+
+The other one you can share. This is all of it.
+
+![One line: the type, the key, and a comment.](images/keys-03-pub.png)
+
+*One line: the type, the key, and a comment.*
+
+About that passphrase.
+
+And one thing he stressed.
+
+## Copying the key
+
+Then the whole class sent their key to his machine, with ssh-copy-id.
+
+![ssh-copy-id asks for the account's password once. And puts the public key in its authorized_keys.](images/keys-04-copyid.png)
+
+*ssh-copy-id asks for the account's password once. And puts the public key in its authorized_keys.*
+
+Once. And logged in again.
+
+![Next time, straight in. No password asked.](images/keys-05-nopass.png)
+
+*Next time, straight in. No password asked.*
+
+## Good passwords
+
+For the passwords you still need, he was strict.
+
+In the terminal, the tool pwgen makes them.
+
+![Three random passwords, 30 characters each.](images/keys-07-pwgen.png)
+
+*Three random passwords, 30 characters each.*
+
+These are the flags from his notes.
+
+**The flags in his notes**
+
+| Flag | Means |
+|---|---|
+| -y | at least one symbol |
+| -s | completely random, for machines |
+| -B | no look-alikes such as l and 1 |
+| -v | no vowels |
+| 30 | the length |
+
+He named one program and showed another.
+
+**Password managers**
+
+| Program | For |
+|---|---|
+| KeePassXC | one person, on the desktop; in Ubuntu's archive |
+| KeePassX | of the notes: stopped in 2021, KeePassXC took over |
+| Passbolt | teams, run on a server |
+
+On our machine.
+
+![KeePassXC is one apt install away.](images/keys-08-keepass.png)
+
+*KeePassXC is one apt install away.*
+
+## Keys you did not give
+
+Keys make logins easy, for you and also for anyone who manages to add one.
+
+## Your turn
+
+Now on your own machines.
+
+A short check. A cloud provider asks for your SSH key. Which file do you give?
+
+The one ending in .pub. Why put a passphrase on a key?
+
+So that a stolen key file is useless. Keys for machines, long random passwords for the rest. Next, files across machines.
+
+## Your turn
+
+1. Make a key with ssh-keygen, with a passphrase.
+2. Copy it to a second machine or account with ssh-copy-id.
+3. Log in, and see that no password is asked.
+4. Install pwgen and make three 30-character passwords.
+5. Put them in KeePassXC.
+
+## Check yourself
+
+1. A cloud provider asks for your SSH key. Which file do you give?
+
+   - id_ed25519
+   - id_ed25519.pub
+   - known_hosts
+   - authorized_keys
+
+   <details><summary>Answer</summary>id_ed25519.pub. The public key. The private one never leaves your machine.</details>
+
+2. Why put a passphrase on a key?
+
+   - SSH refuses keys without one
+   - a stolen key file is then useless
+   - it makes logins faster
+   - the server needs it
+
+   <details><summary>Answer</summary>a stolen key file is then useless. And ssh-agent asks for it only once per session.</details>
+
+## Sources
+
+- ssh-keygen(1), ssh-copy-id(1), ssh-agent(1)
+- OpenSSH 9.5 release notes
+- pwgen(1)
+- keepassx.org news, December 2021; keepassxc.org; passbolt.com

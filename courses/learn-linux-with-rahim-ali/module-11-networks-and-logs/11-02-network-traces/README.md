@@ -1,0 +1,162 @@
+# 11.2 Network traces of an incident
+
+*Every attack has to cross the network*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Where the evidence is
+
+This lesson is about the network.
+
+It keeps records the attacker cannot reach.
+
+Here is where they are.
+
+**Where network evidence lives**
+
+| Device | What it keeps |
+|---|---|
+| switch | which device is on which port (its CAM table); a mirror port for capturing |
+| router | routes, and flow records: who talked to whom, how much |
+| firewall | allowed and blocked connections, alerts, changes to its rules |
+| IDS or IPS | alerts on known attacks; an IPS can also block them |
+| web proxy | every site visited, by which machine |
+| login server | good and failed logins across the network |
+| DHCP server | which machine had which address, and when |
+
+A map tells you which ones to ask.
+
+## What to look for
+
+Here is what to look for.
+
+**What to look for**
+
+1. Scanning: one source, many ports or many machines.
+2. The first infection: a download just before the trouble.
+3. Moving sideways: logins from one inside machine to others.
+4. Command and control: a machine calling out at regular times.
+5. Data leaving: large transfers to somewhere new.
+
+Routers and switches record flows.
+
+**A flow record**
+
+| Field | Meaning |
+|---|---|
+| source and destination address | who talked to whom |
+| source and destination port | the destination port usually names the service |
+| protocol | TCP, UDP, ICMP |
+| packets, bytes | how much |
+| first and last seen | when |
+
+Two ports deserve attention.
+
+## A capture of our own
+
+Now a capture of our own.
+
+![Our own small incident, captured on the lab machine. Hash the capture first.](images/net-00-capture.png)
+
+*Our own small incident, captured on the lab machine. Hash the capture first.*
+
+Our first read fails. tshark is not allowed to open files in the home folder.
+
+![tshark may not open it, though anyone may read the file. The kernel says why: AppArmor's profile for tshark, lesson 8.5.](images/net-00b-denied.png)
+
+*tshark may not open it, though anyone may read the file. The kernel says why: AppArmor's profile for tshark, lesson 8.5.*
+
+The kernel log tells us why. On Ubuntu, tshark is fenced in by AppArmor, the guard we met in lesson 8.5. So we copy the capture to a working folder and check that the copy has the same hash. From here on we work on the copy, never on the original.
+
+![So we work on a copy in /tmp. Its hash matches the original.](images/net-00c-copy.png)
+
+*So we work on a copy in /tmp. Its hash matches the original.*
+
+First, who talked to whom.
+
+![tshark, Wireshark without the windows. Its conversations table reads like flow records.](images/net-01-conv.png)
+
+*tshark, Wireshark without the windows. Its conversations table reads like flow records.*
+
+Here is a scan.
+
+![One attempt on each of eleven ports in a row: a scan.](images/net-02-scan.png)
+
+*One attempt on each of eleven ports in a row: a scan.*
+
+Here are the web requests.
+
+![A file fetched over the web, with the date and time of each request. Then the same small request, again and again.](images/net-03-http.png)
+
+*A file fetched over the web, with the date and time of each request. Then the same small request, again and again.*
+
+Always with the real time.
+
+Look at the repeated request.
+
+![A little over two seconds apart, every time. People do not click that regularly; programs do.](images/net-03-http.png)
+
+*A little over two seconds apart, every time. People do not click that regularly; programs do.*
+
+Now follow the download.
+
+![Following the stream: the request as it was sent. And the answer: 200 OK, a Word file of 30 bytes.](images/net-05-follow.png)
+
+*Following the stream: the request as it was sent. And the answer: 200 OK, a Word file of 30 bytes.*
+
+And take the file out.
+
+![Every file sent over HTTP, taken out of the capture. The same hash as the file on the server: this is what was sent.](images/net-06-export.png)
+
+*Every file sent over HTTP, taken out of the capture. The same hash as the file on the server: this is what was sent.*
+
+One warning about names.
+
+Then we clean up.
+
+![The lab removed, the tools taken off again, and sudo locked.](images/net-07-clean.png)
+
+*The lab removed, the tools taken off again, and sudo locked.*
+
+## Your turn
+
+Now capture an incident of your own.
+
+A short check. One machine sent one attempt to each of hundreds of ports. What is it?
+
+That is a port scan. Requests to the same address, exactly every sixty seconds, all night. What do you suspect?
+
+Command and control. Know where the network keeps its records, and read them with the right time. Next, logs on Linux.
+
+## Your turn
+
+1. Capture your loopback while you fetch a file and run a loop that calls out every few seconds.
+2. Find the file's request and its time, and the loop's interval.
+3. Export the file from the capture and compare its hash.
+
+## Check yourself
+
+1. One machine sent one attempt to each of hundreds of ports. What is it?
+
+   - a backup
+   - a scan
+   - a software update
+   - a printer
+
+   <details><summary>Answer</summary>a scan. One source, many ports.</details>
+
+2. Requests to the same address, exactly every 60 seconds, all night. What do you suspect?
+
+   - a user browsing
+   - command and control
+   - a full disk
+   - nothing
+
+   <details><summary>Answer</summary>command and control. Programs call out on a timer; people do not.</details>
+
+## Sources
+
+- tshark and tcpdump manual pages
+- Wireshark User's Guide, name resolution
+- RFC 3954 (NetFlow version 9) and RFC 7011 (IPFIX)
+- Rahim's incident response programme, session 3.3

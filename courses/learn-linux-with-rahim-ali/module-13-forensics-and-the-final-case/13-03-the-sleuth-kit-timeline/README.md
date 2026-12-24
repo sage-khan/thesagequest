@@ -1,0 +1,121 @@
+# 13.3 The Sleuth Kit timeline
+
+*Every file time on a disk, in one sorted list*
+
+Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Times on a disk
+
+This lesson is about the Sleuth Kit timeline.
+
+A timeline lets you read a disk like a story.
+
+On ext4, each file carries four times.
+
+**Four times per file on ext4**
+
+| Letter | Time | Changes when |
+|---|---|---|
+| m | modified | the content is written |
+| a | accessed | the file is read, if the system records it |
+| c | changed | the inode changes: owner, permissions, times |
+| b | born | the file is created |
+
+And not all of them can be trusted.
+
+Three commands build the timeline.
+
+**Three commands**
+
+1. fls lists every name in the file system, deleted ones too.
+2. fls -r -m / writes all of them, with their times, to a body file.
+3. mactime -b sorts the body file into a timeline, here in UTC.
+
+## In the lab
+
+Now a practice disk.
+
+List the names.
+
+![fls reads the names straight from the image. A star marks a deleted file. Here its name is gone, so fls lists it as an orphan, by its inode: 16.](images/tsk-00-fls.png)
+
+*fls reads the names straight from the image. A star marks a deleted file. Here its name is gone, so fls lists it as an orphan, by its inode: 16.*
+
+Only the deleted ones.
+
+![With -d, only the deleted entries: our plan, known now by its inode number.](images/tsk-01-deleted.png)
+
+*With -d, only the deleted entries: our plan, known now by its inode number.*
+
+Write the body file.
+
+![The body file: one line per file, times as numbers.](images/tsk-02-body.png)
+
+*The body file: one line per file, times as numbers.*
+
+Then we sort it into a timeline.
+
+![mactime sorts them. Each line says which of m, a, c and b happened then.](images/tsk-03-timeline.png)
+
+*mactime sorts them. Each line says which of m, a, c and b happened then.*
+
+Next comes the file with the backdated times.
+
+![The note claims 2020 for modified and accessed. But changed and born say today. touch cannot set those.](images/tsk-04-backdated.png)
+
+*The note claims 2020 for modified and accessed. But changed and born say today. touch cannot set those.*
+
+The inode agrees.
+
+![istat shows the same four times from the inode itself.](images/tsk-05-istat.png)
+
+*istat shows the same four times from the inode itself.*
+
+Then clean up.
+
+![Lab files and tools removed.](images/tsk-06-clean.png)
+
+*Lab files and tools removed.*
+
+That gap is the finding.
+
+## Your turn
+
+Now build a timeline yourself.
+
+A short check. Which time can touch not set on ext4?
+
+Born. What does fls with minus m produce?
+
+A body file for mactime. A timeline does not lie, but each time in it can. Next, the final case.
+
+## Your turn
+
+1. Make an ext4 practice disk and put three files on it.
+2. Backdate one with touch, and delete another.
+3. Build the timeline with fls and mactime, and find both.
+
+## Check yourself
+
+1. Which time can touch -d not set on ext4?
+
+   - modified
+   - accessed
+   - born
+   - all of them
+
+   <details><summary>Answer</summary>born. Born and changed come from the system clock.</details>
+
+2. What does fls -m produce?
+
+   - a disk image
+   - a body file for mactime
+   - a report
+   - a hash
+
+   <details><summary>Answer</summary>a body file for mactime. mactime sorts it into a timeline.</details>
+
+## Sources
+
+- fls, mactime and istat manuals (The Sleuth Kit)
+- NIST SP 800-86, section 4.2.3: file modification, access and creation times
