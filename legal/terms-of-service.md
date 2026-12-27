@@ -28,7 +28,7 @@ else.
 
 ## Privacy
 
-See the [privacy policy for TikTok](tiktok-privacy-policy.md) and the [privacy policy for Facebook and Instagram](privacy-policy.md).
+See the [privacy policy for TikTok](farocast-app-privacy.md) and the [privacy policy for Facebook and Instagram](privacy-policy.md).
 
 ## Changes and contact
 
