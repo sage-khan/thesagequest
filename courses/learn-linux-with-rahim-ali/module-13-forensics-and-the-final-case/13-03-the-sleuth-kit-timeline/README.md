@@ -83,7 +83,7 @@ That gap is the finding.
 
 Now build a timeline yourself.
 
-A short check. Which time can touch not set on ext4?
+A short check. Which of these times can touch not set on ext4?
 
 Born. What does fls with minus m produce?
 
@@ -97,7 +97,7 @@ A body file for mactime. A timeline does not lie, but each time in it can. Next,
 
 ## Check yourself
 
-1. Which time can touch -d not set on ext4?
+1. Which of these times can touch -d not set on ext4?
 
    - modified
    - accessed

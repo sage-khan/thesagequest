@@ -8,7 +8,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest Y
 
 This lesson is about email as evidence.
 
-It is where most attacks begin.
+It is where many attacks begin.
 
 Here is how mail moves.
 
@@ -35,9 +35,9 @@ Here is the mailbox.
 
 Now open the headers of the first message.
 
-![Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top: who passed it on, to whom, and when. Below them, the fields the sender wrote: From, To, Subject, Date. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.](images/mail-01-headers.png)
+![Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top: who passed it on, to whom, and when. Below them, the sender's fields: From, To, Subject, Date. Postfix added Message-Id. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.](images/mail-01-headers.png)
 
-*Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top: who passed it on, to whom, and when. Below them, the fields the sender wrote: From, To, Subject, Date. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.*
+*Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top: who passed it on, to whom, and when. Below them, the sender's fields: From, To, Subject, Date. Postfix added Message-Id. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.*
 
 Now look at the last two lines. No server wrote them. Our own mail program added them, just by listing the mailbox. So work on a copy, never on the original. Remember who wrote what.
 
@@ -55,9 +55,9 @@ Decode it, and check it.
 
 Now the forged one.
 
-![Return-Path: the envelope sender, not the chief executive. Received: written by a local user's program on this machine. From: whatever the sender typed.](images/mail-04-spoof.png)
+![Return-Path: the envelope sender, not the chief executive. Received: written by Postfix here, taking it from local user 1000. From: whatever the sender typed.](images/mail-04-spoof.png)
 
-*Return-Path: the envelope sender, not the chief executive. Received: written by a local user's program on this machine. From: whatever the sender typed.*
+*Return-Path: the envelope sender, not the chief executive. Received: written by Postfix here, taking it from local user 1000. From: whatever the sender typed.*
 
 That is the lesson.
 
@@ -69,7 +69,7 @@ Mail is kept in different places.
 
 | Where | What |
 |---|---|
-| Outlook on Windows | a .pst file, usually in Documents\Outlook Files; readpst converts it on Linux |
+| Outlook on Windows | a .pst in Documents\Outlook Files, or an .ost for Exchange and 365; readpst converts it on Linux |
 | Linux mail servers | mbox, one file per mailbox; or Maildir, one file per message |
 | webmail | with the provider; on the laptop only traces in the browser's history and cache |
 

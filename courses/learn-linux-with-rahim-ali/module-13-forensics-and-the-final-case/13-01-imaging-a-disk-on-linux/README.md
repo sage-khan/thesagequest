@@ -17,7 +17,7 @@ An image can take more than one form.
 | Format | Holds |
 |---|---|
 | raw (.dd, .img) | every byte, nothing else; any tool can read it |
-| E01 | every byte, compressed, in segments, with case details and a hash inside |
+| E01 | every byte, optionally compressed, in segments, with case details and a hash inside |
 | AFF | an open format with its own case details |
 
 And every step in FTK Imager has a Linux match.
@@ -60,9 +60,9 @@ Read what it holds.
 
 Verify it.
 
-![ewfverify reads it again: the MD5 matches the one stored. No SHA-256 was stored. The one it calculates matches dcfldd's: success.](images/ewf-04-verify.png)
+![ewfverify reads it again: the MD5 matches the one stored. No SHA-256 was stored. Ours matches dcfldd's by eye; MD5 gives success.](images/ewf-04-verify.png)
 
-*ewfverify reads it again: the MD5 matches the one stored. No SHA-256 was stored. The one it calculates matches dcfldd's: success.*
+*ewfverify reads it again: the MD5 matches the one stored. No SHA-256 was stored. Ours matches dcfldd's by eye; MD5 gives success.*
 
 Compare the copies.
 

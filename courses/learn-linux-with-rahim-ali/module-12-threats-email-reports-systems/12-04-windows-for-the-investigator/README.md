@@ -96,11 +96,11 @@ Now we pull the stick out of the machine.
 
 *Pulled out: the disk is gone. The log records the moment it left.*
 
-The record stays.
+The record stays while the journal keeps it.
 
-![Every serial number the kernel has seen, with its time.](images/usb-05-history.png)
+![Every serial number seen since this boot; add -b all for older ones.](images/usb-05-history.png)
 
-*Every serial number the kernel has seen, with its time.*
+*Every serial number seen since this boot; add -b all for older ones.*
 
 Then clean up.
 

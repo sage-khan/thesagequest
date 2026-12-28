@@ -149,5 +149,5 @@ Another analyst. The report is built from the notes you took along the way. Next
 ## Sources
 
 - NIST SP 800-86, Guide to Integrating Forensic Techniques into Incident Response, section 3.4
-- NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide
+- NIST SP 800-61 Rev. 3 (2025), Incident Response Recommendations and Considerations for Cybersecurity Risk Management
 - Rahim's incident response programme, session 4.3
