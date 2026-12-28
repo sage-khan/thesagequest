@@ -41,7 +41,7 @@ If the machine is already off, look here.
 
 | Windows | Linux | Holds |
 |---|---|---|
-| hiberfil.sys | the hibernation image, in swap | all of memory, compressed |
+| hiberfil.sys | the hibernation image, in swap | most of memory, often compressed |
 | pagefile.sys, swapfile.sys | the swap partition or file | pages moved out of memory |
 | memory.dmp | /var/crash, with kdump | memory at a crash |
 

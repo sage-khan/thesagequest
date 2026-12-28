@@ -88,9 +88,9 @@ One step needs care.
 
 A small file still takes a whole block.
 
-![A note of 24 bytes takes eight sectors: 4,096 bytes.](images/fs-03-slack.png)
+![On ext4, a 24-byte note takes one 4,096-byte block.](images/fs-03-slack.png)
 
-*A note of 24 bytes takes eight sectors: 4,096 bytes.*
+*On ext4, a 24-byte note takes one 4,096-byte block.*
 
 The rest has a name.
 

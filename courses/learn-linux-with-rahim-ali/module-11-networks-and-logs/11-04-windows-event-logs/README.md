@@ -24,13 +24,13 @@ These are the numbers worth knowing.
 |---|---|---|
 | 4624, 4634 | a logon, a logoff | Security |
 | 4625 | a failed logon; many of them is guessing | Security |
-| 4648 | a logon with credentials typed in | Security |
+| 4648 | a logon with credentials named explicitly | Security |
 | 4672 | a logon given admin-level rights | Security |
 | 4688 | a program started, if that auditing is on | Security |
 | 4720 | a user account created | Security |
 | 4697, 7045 | a service installed | Security, System |
 | 5140 | a network share opened | Security |
-| 4769 | a Kerberos service ticket requested | Security |
+| 4769 | a Kerberos service ticket requested (domain controllers) | Security |
 | 1102 | the Security log was cleared | Security |
 
 A logon event also says how someone logged on.

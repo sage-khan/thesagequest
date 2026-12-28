@@ -34,7 +34,7 @@ There are two kinds of firmware.
 
 |   | BIOS | UEFI |
 |---|---|---|
-| partition table | MBR | GPT |
+| usual partition table | MBR | GPT, though UEFI also boots MBR |
 | where the start code is | the first sector | files in the EFI partition |
 | largest disk, with that table | 2 TiB | far larger |
 | checks what it starts | no | yes, with Secure Boot |

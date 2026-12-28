@@ -14,7 +14,7 @@ Here is what one does.
 
 1. Collects logs from every machine, as they are written.
 2. Keeps them on a machine the attacker has not reached.
-3. Puts them on one clock.
+3. Lines them up on one time scale.
 4. Matches events across machines, and raises alerts.
 
 The name says it.

@@ -8,7 +8,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest Y
 
 This lesson is about the network.
 
-It keeps records the attacker cannot reach.
+It keeps records the attacker usually cannot reach.
 
 Here is where they are.
 
@@ -100,9 +100,9 @@ Look at the repeated request.
 
 Now follow the download.
 
-![Following the stream: the request as it was sent. And the answer: 200 OK, a Word file of 30 bytes.](images/net-05-follow.png)
+![Following the stream: the request as it was sent. And the answer: 200 OK, 30 bytes labelled as Word.](images/net-05-follow.png)
 
-*Following the stream: the request as it was sent. And the answer: 200 OK, a Word file of 30 bytes.*
+*Following the stream: the request as it was sent. And the answer: 200 OK, 30 bytes labelled as Word.*
 
 And take the file out.
 
