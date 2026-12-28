@@ -42,7 +42,7 @@ Into slash etc slash shadow, which only root and the shadow group can read. Here
 
 *The start of a hash. $6$ is SHA-512, set by the lab's install file.*
 
-A password set the normal way today looks different. Let us make a new user, madni, and give that user a password with the command passwd. The typing stays invisible, and then we look at the start of its line in the shadow file. Dollar y dollar means yescrypt, the method Ubuntu uses today.
+A password set the normal way today looks different. Let us make a new user, trainee, and give that user a password with the command passwd. The typing stays invisible, and then we look at the start of its line in the shadow file. Dollar y dollar means yescrypt, the method Ubuntu uses today.
 
 **The start tells the method**
 

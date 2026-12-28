@@ -21,13 +21,13 @@ Rahim's class made a group called cybersecurity. Making a group changes the syst
 | group name | cybersecurity |
 | password | x, the real one sits in /etc/gshadow |
 | group id | 1001 |
-| members | madni, more names separated by commas |
+| members | trainee, more names separated by commas |
 
 The x stands for a group password. If a group has one, it is kept in slash etc slash G shadow, the same idea as the shadow file of users.
 
 ## Adding a member
 
-Now we make one more user with useradd. Then we put it into the group with user mod, -a, capital G, the group, then the user. Last, we look at the line of our group in the group file once more, to see what changed. The command useradd made a group called madni as well, so the last line is no longer ours. The grep command finds the line by name, and madni is in the last field. The command id shows the same from the side of the user. Do not drop the a. It means append. Without it, user mod takes the user out of every group you did not list, and that can include sudo.
+Now we make one more user with useradd. Then we put it into the group with user mod, -a, capital G, the group, then the user. Last, we look at the line of our group in the group file once more, to see what changed. The command useradd made a group called trainee as well, so the last line is no longer ours. The grep command finds the line by name, and trainee is in the last field. The command id shows the same from the side of the user. Do not drop the a. It means append. Without it, user mod takes the user out of every group you did not list, and that can include sudo.
 
 ## Who owns a file
 
@@ -47,7 +47,7 @@ On this disk a folder starts at four thousand ninety six bytes, one block. It ca
 
 ## Changing the owner
 
-To give the folder to madni and the cybersecurity group, use chown, change owner. User, a colon, group, then the folder. The folder now belongs to madni and the group. But look inside. The clips folder still belongs to student, since chown touches only the names you give it. Minus capital R goes through everything inside. No stars needed. Now all of it belongs to madni. Rahim said his developers met this problem all the time. Files moved to another server arrive with owners that mean nothing there, and the web server answers with permission denied. Fixing the owner is part of every deployment.
+To give the folder to trainee and the cybersecurity group, use chown, change owner. User, a colon, group, then the folder. The folder now belongs to trainee and the group. But look inside. The clips folder still belongs to student, since chown touches only the names you give it. Minus capital R goes through everything inside. No stars needed. Now all of it belongs to trainee. Rahim said his developers met this problem all the time. Files moved to another server arrive with owners that mean nothing there, and the web server answers with permission denied. Fixing the owner is part of every deployment.
 
 ## The group that matters most
 
@@ -57,9 +57,9 @@ One group deserves a regular look, because adding a name to it hands over the wh
 
 Now it is up to you. Make a group and a user, add the user with -a G, make a folder with a file inside, and give both away with chown.
 
-A short check. madni is in the sudo group, and you run user mod minus capital G cybersecurity, without the a. What happens?
+A short check. trainee is in the sudo group, and you run user mod minus capital G cybersecurity, without the a. What happens?
 
-The user madni is in cybersecurity only, and is no longer in sudo. And after chown on the Videos folder alone, who owns the files inside?
+The user trainee is in cybersecurity only, and is no longer in sudo. And after chown on the Videos folder alone, who owns the files inside?
 
 The same owner as before. Only minus capital R goes inside. Rights to groups, people into groups. In the next lesson we read and change the rights themselves.
 
@@ -72,18 +72,18 @@ The same owner as before. Only minus capital R goes inside. Rights to groups, pe
 
 ## Check yourself
 
-1. madni is in the sudo group. You run this. What happens?
+1. trainee is in the sudo group. You run this. What happens?
 
-   - madni is now in both groups
-   - madni is in cybersecurity only, and lost sudo
+   - trainee is now in both groups
+   - trainee is in cybersecurity only, and lost sudo
    - nothing, -a is assumed
    - an error
 
-   <details><summary>Answer</summary>madni is in cybersecurity only, and lost sudo. Without -a, -G replaces the list. Always -aG.</details>
+   <details><summary>Answer</summary>trainee is in cybersecurity only, and lost sudo. Without -a, -G replaces the list. Always -aG.</details>
 
 2. After this, who owns the files inside Videos?
 
-   - madni
+   - trainee
    - the same owner as before
    - root
    - nobody
