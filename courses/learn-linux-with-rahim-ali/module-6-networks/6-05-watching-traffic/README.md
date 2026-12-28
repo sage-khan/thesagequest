@@ -70,11 +70,11 @@ Plain web traffic shows the host and the page.
 
 *Plain HTTP: the host and the page asked for.*
 
-Encrypted traffic still shows the server's name.
+Without Encrypted Client Hello, encrypted traffic still shows the server's name.
 
-![Encrypted, yet the server name is in the clear.](images/ws-06-sni.png)
+![Without Encrypted Client Hello, the server name is in the clear.](images/ws-06-sni.png)
 
-*Encrypted, yet the server name is in the clear.*
+*Without Encrypted Client Hello, the server name is in the clear.*
 
 That one field answers a lot in an investigation.
 
@@ -149,7 +149,7 @@ The AppArmor profile is the reason, as we saw earlier. Capture to a file, hash i
    - the page text
    - nothing at all
 
-   <details><summary>Answer</summary>the server name. The server name travels in the TLS hello, before encryption starts.</details>
+   <details><summary>Answer</summary>the server name. The server name travels in the TLS hello, before encryption starts, unless the site uses Encrypted Client Hello.</details>
 
 2. Why did tshark refuse a file in the home folder?
 

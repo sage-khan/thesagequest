@@ -91,7 +91,7 @@ Our side took a port from Linux's own range.
 
 ## What to save first
 
-The command ip neigh shows the machines this one has talked to lately.
+The command ip neigh shows the machines on our own link that this one reached lately.
 
 ![The router, 10.0.2.2, and its hardware address.](images/addr-07-neigh.png)
 

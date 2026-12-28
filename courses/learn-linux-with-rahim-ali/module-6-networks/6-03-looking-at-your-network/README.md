@@ -120,7 +120,7 @@ A short check. netstat is not installed. What shows the routing table?
 
 The command ip route shows the routing table instead. The card shows promiscuity set to one. What does that suggest?
 
-That something captures all the traffic on it. The ip command shows the card, the address and the way out. Next, Netplan, NetworkManager, and a bridge for virtual machines.
+That something captures its traffic, or that the card is a bridge port. The ip command shows the card, the address and the way out. Next, Netplan, NetworkManager, and a bridge for virtual machines.
 
 ## Your turn
 
@@ -144,11 +144,11 @@ That something captures all the traffic on it. The ip command shows the card, th
 2. What does promiscuity 1 on a card suggest?
 
    - the card is down
-   - something is capturing all traffic on it
+   - something captures its traffic, or it is a bridge port
    - it has no address
    - it is the loopback
 
-   <details><summary>Answer</summary>something is capturing all traffic on it. Sniffers such as tcpdump switch the card into promiscuous mode.</details>
+   <details><summary>Answer</summary>something captures its traffic, or it is a bridge port. Sniffers such as tcpdump switch the card into promiscuous mode. A bridge does the same for its ports.</details>
 
 ## Sources
 
