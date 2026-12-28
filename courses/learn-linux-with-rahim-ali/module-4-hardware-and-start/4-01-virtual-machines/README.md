@@ -73,7 +73,7 @@ His last point. Clicking through an installer forty times is no way to build for
 | --name | the guest's name |
 | --memory 2048 | memory in MiB |
 | --vcpus 2 | processors |
-| --disk size=20 | a new disk, in GB |
+| --disk size=20 | a new disk, in GiB |
 | --cdrom ubuntu.iso | the installer to start from |
 
 ## Evidence from the outside

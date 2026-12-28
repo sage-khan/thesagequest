@@ -40,15 +40,15 @@ His manual named the program that keeps the clock right. On today's Ubuntu it is
 
 chrony asks Ubuntu's time servers, and checks their answers.
 
-![Ubuntu's time servers, with nts: the answers are signed, so nobody on the way can fake the time.](images/time-07-nts.png)
+![Ubuntu's time servers, with nts: the answers are authenticated, so nobody on the way can fake the time.](images/time-07-nts.png)
 
-*Ubuntu's time servers, with nts: the answers are signed, so nobody on the way can fake the time.*
+*Ubuntu's time servers, with nts: the answers are authenticated, so nobody on the way can fake the time.*
 
 chronyc tracking shows how well it is doing.
 
-![The server we follow now. Stratum 3: three steps from a reference clock. Off by three ten-thousandths of a second.](images/time-04-track.png)
+![The server we follow now. Stratum 3: two hops below a stratum 1 server. Off by three ten-thousandths of a second.](images/time-04-track.png)
 
-*The server we follow now. Stratum 3: three steps from a reference clock. Off by three ten-thousandths of a second.*
+*The server we follow now. Stratum 3: two hops below a stratum 1 server. Off by three ten-thousandths of a second.*
 
 How far it is from the source of time. And how far off our clock is. Its settings file is short.
 

@@ -70,7 +70,7 @@ The last two lines go to the kernel. To see the menu and choose for yourself, ch
 |---|---|
 | GRUB_TIMEOUT_STYLE=menu | shows the menu |
 | GRUB_TIMEOUT=5 | waits 5 seconds |
-| GRUB_DEFAULT=1 | starts the second entry |
+| GRUB_DEFAULT="1>2" | starts entry 2 inside menu 1, counting from 0 |
 | remove quiet splash | shows every start message |
 | sudo update-grub | writes grub.cfg again |
 
