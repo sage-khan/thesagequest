@@ -15,7 +15,7 @@ The oldest Unix shell is called sh. Bash came later, as a much bigger sh, and it
 | sh | the old Unix shell. On Ubuntu, /bin/sh is dash, a small and fast sh |
 | bash | the Bourne Again Shell, sh with much more. Your login shell |
 
-Your own shell is kept in a variable called SHELL. echo prints it. Slash bin slash bash. And slash bin slash sh still exists. On Ubuntu it points to dash, a small, fast sh that runs system scripts.
+Your login shell is kept in a variable called SHELL. echo prints it. Slash bin slash bash. And slash bin slash sh still exists. On Ubuntu it points to dash, a small, fast sh that runs system scripts.
 
 ## echo and variables
 

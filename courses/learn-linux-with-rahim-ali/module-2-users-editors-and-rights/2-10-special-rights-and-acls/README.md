@@ -16,7 +16,7 @@ Read, write and execute cover most cases. Three special bits cover a few importa
 | setgid, 2 | s in the group's x: on a folder, new files get the folder's group |
 | sticky, 1 | t in others' x: on a folder, only the owner of a file may delete it. /tmp |
 
-Look at the program that changes passwords. An s where the owner's x should be. This is setuid. Whoever runs passwd, it runs as its owner, root. That is how you can change your own password in slash etc slash shadow, a file only root may write. The second, setgid, puts an s in the group's place. On a folder, every new file inside gets the folder's group, which helps a team share one folder. And the third. Look at slash tmp, the folder for temporary files. Everyone may write here, but there is a t at the end. The sticky bit. In this folder, only the owner of a file may delete it, so users cannot remove each other's files. In numbers, these bits form a fourth digit in front of the usual three. Four for setuid, two for setgid, one for sticky.
+Look at the program that changes passwords. An s where the owner's x should be. This is setuid. Whoever runs passwd, it runs as its owner, root. That is how you can change your own password in slash etc slash shadow, a file only root may write. The second, setgid, puts an s in the group's place. On a folder, every new file inside gets the folder's group, which helps a team share one folder. And the third. Look at slash tmp, the folder for temporary files. Everyone may write here, but there is a t at the end. The sticky bit. In this folder, a file may be deleted only by its owner, the folder's owner or root, so users cannot remove each other's files. In numbers, these bits form a fourth digit in front of the usual three. Four for setuid, two for setgid, one for sticky.
 
 ## Rahim's virtual machine
 
@@ -87,7 +87,7 @@ The sticky bit. Rights for one more user, without opening the door to all. Next,
    - the sticky bit, the t
    - an access list
 
-   <details><summary>Answer</summary>the sticky bit, the t. On a folder with t, only the owner of a file may delete it.</details>
+   <details><summary>Answer</summary>the sticky bit, the t. On a folder with t, only the file's owner, the folder's owner and root may delete it.</details>
 
 ## Sources
 

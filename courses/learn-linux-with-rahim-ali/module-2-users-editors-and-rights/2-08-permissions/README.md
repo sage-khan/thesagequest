@@ -59,7 +59,7 @@ Most admins start with six four four for files and seven five five for folders a
 
 ## The last digit
 
-Watch the last digit most closely, the one for everyone else. A two in it means anyone may write.
+Watch the last digit most closely, the one for everyone else. If it holds a two, as two, three, six and seven do, anyone may write.
 
 ## Your turn
 

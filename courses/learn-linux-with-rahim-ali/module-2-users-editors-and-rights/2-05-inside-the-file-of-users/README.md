@@ -95,7 +95,7 @@ To change any field later, use usermod. Rahim liked to keep numbers in series, f
 
 *usermod changed field 3 to 3000 and field 5 to two parts.*
 
-The comment now has two parts, split by a comma. usermod refuses while that user still runs a program, because the running program holds the old number. userdel -r removes the user and the home folder.
+The comment now has two parts, split by a comma. usermod refuses to change the name, the number or the home folder while that user still runs a program. userdel -r removes the user and the home folder.
 
 ![userdel -r takes the home folder too. The warning only says there was no mail, and the 0 says no line for rahim is left.](images/users3-10-userdel.png)
 

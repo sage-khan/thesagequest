@@ -43,7 +43,7 @@ Every file and folder has an owner and a group. L S -l shows both. The rights fi
 | 4096 | the size in bytes. A folder starts at one block, 4 KB |
 | date and name | last change, and the name |
 
-A folder starts at four thousand ninety six bytes, one block on the disk. It can grow when it holds many names.
+On this disk a folder starts at four thousand ninety six bytes, one block. It can grow when it holds many names.
 
 ## Changing the owner
 

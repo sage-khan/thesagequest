@@ -12,7 +12,7 @@ Rahim used his own name for the examples, so we will too. First a folder. M K di
 
 M V moves a file. Give it the file and the folder it should go to. Rahim dot text now lives in Documents. And if the second name is not a folder, M V moves the file to that name. copy dot text became notes dot text. That is how you rename in the terminal.
 
-His class was told there is no rename command. There is one, for changing many names at once, but M V is the one you will use every day.
+His class was told there is no rename command. A fresh Ubuntu has none, though one can be added for changing many names at once. M V is the one you will use every day.
 
 ## Deleting
 
