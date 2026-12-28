@@ -20,9 +20,9 @@ On a fresh machine, the tools are missing.
 
 Two packages bring them.
 
-![build-essential and git bring the compiler, make and git.](images/src-01-tools.png)
+![build-essential and git; a git checkout also needs autoconf and automake.](images/src-01-tools.png)
 
-*build-essential and git bring the compiler, make and git.*
+*build-essential and git; a git checkout also needs autoconf and automake.*
 
 Then git brings the source. His example was cmatrix.
 
@@ -143,7 +143,7 @@ A short check. Which step writes the Makefile?
 
 configure writes it, and make reads it. In the case of the xz library, where was the backdoor hidden?
 
-In the tarball of the release, among its build scripts. Configure checks, make compiles, make install copies. Next, talking to the web with curl, wget and REST.
+Its trigger hid in the release tarball's build scripts, and its payload in test files in git. Configure checks, make compiles, make install copies. Next, talking to the web with curl, wget and REST.
 
 ## Your turn
 
@@ -165,11 +165,11 @@ In the tarball of the release, among its build scripts. Configure checks, make c
 2. Where was the xz backdoor hidden?
 
    - in the git history only
-   - in the release tarball's build scripts
+   - its trigger in the tarball, its payload in git
    - in the Ubuntu installer
    - in ssh itself
 
-   <details><summary>Answer</summary>in the release tarball's build scripts. The tarballs carried a build script that was not in git.</details>
+   <details><summary>Answer</summary>its trigger in the tarball, its payload in git. The tarballs carried a build script that was not in git, and it pulled the payload out of test files that were.</details>
 
 ## Sources
 

@@ -124,9 +124,9 @@ For an investigation, timing matters.
 
 In our lab, we reset it all.
 
-![Cluster reset, packages gone, swap back, sudo locked.](images/kube-14-clean.png)
+![Cluster reset, packages gone, swap back; forwarding still on.](images/kube-14-clean.png)
 
-*Cluster reset, packages gone, swap back, sudo locked.*
+*Cluster reset, packages gone, swap back; forwarding still on.*
 
 ## Your turn
 
@@ -134,7 +134,7 @@ Now build one of your own.
 
 A short check. Why do we turn swap off for kubeadm?
 
-Swap must be off, or the kubelet refuses to start. Who should see the join token?
+By default the kubelet refuses to start while swap is on. Who should see the join token?
 
 Only the people adding machines, and only for a short time. A cluster has more doors than a single machine. Next, closing the doors.
 

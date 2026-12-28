@@ -93,9 +93,9 @@ One line in his notes needs a warning.
 
 Here is why.
 
-![Root inside, reading the host's password file.](images/docker-09-root.png)
+![Root inside, counting the host's shadow file.](images/docker-09-root.png)
 
-*Root inside, reading the host's password file.*
+*Root inside, counting the host's shadow file.*
 
 Attackers know this too.
 
