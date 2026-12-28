@@ -60,7 +60,7 @@ What if you made a mess and want to leave without saving? Open the file again an
 | :q | leaves, if nothing has changed |
 | :q! | leaves and throws the changes away |
 
-One warning from his notes. Write w q, never q w. In the terminal, once you have quit, there is nothing left to save. And colon x does the same as w q.
+One warning from his notes. Write w q, never q w. In the terminal, once you have quit, there is nothing left to save. Colon x also writes and quits, but it writes only when something has changed.
 
 ## What vi leaves behind
 

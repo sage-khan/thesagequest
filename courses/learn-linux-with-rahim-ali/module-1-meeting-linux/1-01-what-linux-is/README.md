@@ -56,7 +56,7 @@ It is not only on computers like ours. Every phone that runs Android has a Linux
 
 ## Hands on, ask your machine
 
-Now let us ask our own machine. Open a terminal. First, which kernel is running? uname, minus s. It says Linux. Now the version of the kernel, uname -r. And which distribution is built around it? That is written in a small text file, slash etc slash os release. That is Ubuntu, with its version. Same kernel family, its own name and its own choices. And the teletype from nineteen sixty-nine? Type T T Y. Slash dev slash pts, and a number. P T S means pseudo teletype. The paper is gone, but the name stayed.
+Now let us ask our own machine. Open a terminal. First, which kernel is running? uname, minus s. It says Linux. Now the version of the kernel, uname -r. And which distribution is built around it? That is written in a small text file, slash etc slash os release. That is Ubuntu, with its version. Same kernel family, its own name and its own choices. And the teletype from nineteen sixty-nine? Type T T Y. Slash dev slash pts, and a number. P T S stands for pseudo terminal, a terminal made by software. The paper is gone, but the idea stayed.
 
 **Four questions for your machine**
 

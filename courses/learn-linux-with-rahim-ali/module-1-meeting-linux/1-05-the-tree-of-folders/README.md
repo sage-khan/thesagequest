@@ -63,7 +63,7 @@ You are in /home/student/shop. Where does cd .. take you?
 
 To /home/student, one step up. And which command also shows the files whose name starts with a dot?
 
-It is ls -a. And remember that a hidden file is only out of the way. It is not protected. Take one thing with you from this lesson. The folder in the window and the folder in the terminal are the same folder. In the next lesson we look at paths, the full address and the short way.
+It is ls -a. And remember that a hidden file is only out of the way. It is not protected. Take one thing with you from this lesson. The folder in the window and the folder in the terminal are the same folder. In the next lesson we meet the users of the system.
 
 ## Your turn
 

@@ -6,13 +6,13 @@ Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest Y
 
 ## The window and the listener
 
-Most people meet Linux through a black window with a blinking cursor. It looks like one thing. It is two. The window is the terminal. It shows text and passes on what you type. GNOME Terminal is one, Konsole is another. They are called terminal emulators, because they play the part of the old terminals we met in the last lesson.
+Most people meet Linux through a black window with a blinking cursor. It looks like one thing. It is two. The window is the terminal. It shows text and passes on what you type. Ubuntu's own Terminal app is one, Konsole is another. They are called terminal emulators, because they play the part of the old terminals we met in the last lesson.
 
 **Two programs, one black window**
 
 |   | What it is |
 |---|---|
-| Terminal | the window. It shows text and passes on your keys. GNOME Terminal, Konsole |
+| Terminal | the window. It shows text and passes on your keys. Ubuntu's Terminal app (Ptyxis), Konsole |
 | Shell | the program inside it. It reads your command and asks the kernel to run it. bash |
 
 Inside the window runs the shell. It reads your command, finds the program, and asks the kernel to run it. On Ubuntu the shell is called bash. So the shell sits between you and the kernel. Every command you type passes through it.
@@ -70,7 +70,7 @@ Now it is up to you. Run date, whoami and uptime. Look at your locale. Ask type 
 
 A short check now. Which of these is the shell, do you think?
 
-Bash. GNOME Terminal and Konsole are windows. Bash is the program inside that reads your commands. And when type says that cd is a shell builtin, what does it mean?
+Bash. The Terminal app and Konsole are windows. Bash is the program inside that reads your commands. And when type says that cd is a shell builtin, what does it mean?
 
 Cd is part of bash itself. There is no separate program for it. Command not found means the program is not on the machine yet. In the next lesson we become root for a moment and install it.
 
@@ -86,12 +86,12 @@ Cd is part of bash itself. There is no separate program for it. Command not foun
 
 1. Which of these is the shell?
 
-   - GNOME Terminal
+   - the Terminal app
    - bash
    - the kernel
    - Konsole
 
-   <details><summary>Answer</summary>bash. GNOME Terminal and Konsole are windows. Bash is the program inside the window that reads your commands.</details>
+   <details><summary>Answer</summary>bash. The Terminal app and Konsole are windows. Bash is the program inside the window that reads your commands.</details>
 
 2. type cd answers: cd is a shell builtin. What does that mean?
 
