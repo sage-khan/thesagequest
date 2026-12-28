@@ -64,8 +64,8 @@ These are the flags from his notes.
 |---|---|
 | -y | at least one symbol |
 | -s | completely random, for machines |
-| -B | no look-alikes such as l and 1 |
-| -v | no vowels |
+| -B | no look-alikes, weaker; the manual advises against it |
+| -v | no vowels, weaker |
 | 30 | the length |
 
 He named one program and showed another.
@@ -96,7 +96,7 @@ A short check. A cloud provider asks for your SSH key. Which file do you give?
 
 The one ending in .pub. Why put a passphrase on a key?
 
-So that a stolen key file is useless. Keys for machines, long random passwords for the rest. Next, files across machines.
+So that a stolen key file is hard to use. Keys for machines, long random passwords for the rest. Next, files across machines.
 
 ## Your turn
 
@@ -120,11 +120,11 @@ So that a stolen key file is useless. Keys for machines, long random passwords f
 2. Why put a passphrase on a key?
 
    - SSH refuses keys without one
-   - a stolen key file is then useless
+   - a stolen key file is then hard to use
    - it makes logins faster
    - the server needs it
 
-   <details><summary>Answer</summary>a stolen key file is then useless. And ssh-agent asks for it only once per session.</details>
+   <details><summary>Answer</summary>a stolen key file is then hard to use. And with ssh-add you type it only once per session.</details>
 
 ## Sources
 

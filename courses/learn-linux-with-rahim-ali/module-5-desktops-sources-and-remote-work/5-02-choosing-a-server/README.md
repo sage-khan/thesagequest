@@ -40,7 +40,7 @@ Ours is Debian's. His lecture also covered the Red Hat family. The commands diff
 
 **The same job in two families**
 
-| Debian, Ubuntu | Fedora, RHEL, AlmaLinux |
+| Debian, Ubuntu | Fedora (RHEL, AlmaLinux: add EPEL first) |
 |---|---|
 | apt search htop | dnf search htop |
 | sudo apt install htop | sudo dnf install htop |

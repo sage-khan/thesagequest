@@ -33,7 +33,7 @@ Then the release. Then the components. And the key that must have signed it. He 
 | Ubuntu | Debian |
 |---|---|
 | main: supported by Canonical | main: free software |
-| restricted: drivers that are not free | non-free-firmware: firmware |
+| restricted: closed drivers and tools | non-free-firmware: firmware |
 | universe: free, kept by the community | contrib: free, but needs something not free |
 | multiverse: licences that limit it | non-free: not free software |
 
@@ -41,7 +41,7 @@ Then the release. Then the components. And the key that must have signed it. He 
 
 Then he added a source that Ubuntu does not have.
 
-As he said, apt checks a signature before it trusts a package. The signature is PGP, from Pretty Good Privacy.
+As he said, apt checks a signature before it trusts a package. The signature is OpenPGP, the standard that grew out of Pretty Good Privacy.
 
 ![aptchain](images/aptchain-3.png)
 

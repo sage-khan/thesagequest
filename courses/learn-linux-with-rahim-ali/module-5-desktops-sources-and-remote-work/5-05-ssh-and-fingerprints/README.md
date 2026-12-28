@@ -127,7 +127,7 @@ His lecture ended with two settings. Note the first one: it must say no.
 
 | In sshd_config | What it does |
 |---|---|
-| PasswordAuthentication no | keys only, once your key works |
+| PasswordAuthentication no | keys only, once your key works; check sshd_config.d and sshd -T |
 | PermitRootLogin no | no root at all; the default already refuses root passwords |
 | sudo systemctl restart ssh | reads the file again |
 

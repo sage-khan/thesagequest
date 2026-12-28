@@ -76,9 +76,9 @@ And it is gone.
 
 Then came his assignment. A script that mounts the folder, zips it, and lets go.
 
-![A key of its own, with no passphrase: cron has no agent to ask. The time in the name, in capitals: %H, %M, %S. Then let go of the mount.](images/files-09-script.png)
+![A key of its own, no passphrase, limited by restrict on the far side. The time in the name, in capitals: %H, %M, %S. Then let go of the mount.](images/files-09-script.png)
 
-*A key of its own, with no passphrase: cron has no agent to ask. The time in the name, in capitals: %H, %M, %S. Then let go of the mount.*
+*A key of its own, no passphrase, limited by restrict on the far side. The time in the name, in capitals: %H, %M, %S. Then let go of the mount.*
 
 The date goes into the name. And the mount is released. Run it once by hand.
 
