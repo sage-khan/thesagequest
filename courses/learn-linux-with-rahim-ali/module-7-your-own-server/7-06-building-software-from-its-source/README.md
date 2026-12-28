@@ -143,7 +143,7 @@ A short check. Which step writes the Makefile?
 
 configure writes it, and make reads it. In the case of the xz library, where was the backdoor hidden?
 
-Its trigger hid in the release tarball's build scripts, and its payload in test files in git. Configure checks, make compiles, make install copies. Next, talking to the web with curl, wget and REST.
+Its trigger hid in the build scripts of the release archive, and its payload in test files in git. Configure checks, make compiles, make install copies. Next, talking to the web with curl, wget and REST.
 
 ## Your turn
 

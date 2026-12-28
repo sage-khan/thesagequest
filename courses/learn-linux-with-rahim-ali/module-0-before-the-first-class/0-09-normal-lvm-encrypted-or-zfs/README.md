@@ -88,6 +88,12 @@ If this is your first Linux, on a desktop at home, we recommend no encryption.
 
 If it is a laptop and it leaves the house, encrypt it with a passphrase. LVM is useful on a server, when you know that disks will be added. And ZFS is for a second machine, when you want to learn it, and you have a good backup. You cannot change this later with a click. You would install again. So take one more minute now.
 
+## Running or switched off
+
+Encryption changes the work of an investigator in the same way as the work of a thief. Switched off, the disk is unreadable to both of them. While the computer runs, the key sits in its memory, and the disk is open.
+
+So an investigator who finds an encrypted laptop still running does not pull the plug first. A copy of the open files, made right then, may be the only one anyone can read.
+
 ## Your turn
 
 Now I want you to write one sentence about what a thief would find on your computer. Then open this page in a virtual machine, choose, and look at the list on the last page. Go back, choose another one, and compare.
@@ -98,7 +104,7 @@ Your laptop is encrypted, it is on, and you are logged in. A thief takes it out 
 
 No, not at all. The disk is open while you work. So lock the screen when you stand up. One disk with ZFS reports a damaged file. Can it repair the file?
 
-Normally not. It found the damage, but the second copy is missing. That is what your backup is for. When in doubt, take the simple one, and make a backup. In the next lesson we divide the disk by hand.
+Normally not. It found the damage, but the second copy is missing. That is what your backup is for. When in doubt, take the simple one, and make a backup. The lesson after this one divides the disk by hand.
 
 ## Your turn
 
@@ -132,3 +138,6 @@ Normally not. It found the damage, but the second copy is missing. That is what 
 - OpenZFS documentation: FAQ, Ubuntu Root on ZFS
 - Ubuntu Server documentation: LVM
 - the installer itself, version 26.04.1
+- man cryptsetup-luksSuspend
+- NIST SP 800-86, section 5.2.2
+- RFC 3227
