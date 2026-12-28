@@ -89,7 +89,7 @@ Now plan your first steps.
 
 A short check. A phone is found. What comes first?
 
-After that, cut the phone off from every radio network. Which phase comes after collection?
+First, cut the phone off from every radio network. Which phase comes after collection?
 
 Examination. Scope first, live data before the plug, and notes from the first minute. Next, what disappears first.
 

@@ -49,10 +49,9 @@ The report lists the chances to stop it.
 
 | Step | What happened | A chance missed |
 |---|---|---|
-| delivery | phishing email to the contractor | trained staff, real-time anti-malware |
-| exploitation | the contractor's login used | a second factor for suppliers |
+| delivery | phishing, then the stolen login | trained staff, a second factor |
 | installation | from billing into card terminals | keep sensitive systems apart |
-| detection | alerts at each install, none acted on | follow up every alert |
+| exploitation | alerts at each install, none acted on | follow up every alert |
 | the way out | data sent out by FTP for two weeks | allow only known destinations |
 
 The hardest one to read.

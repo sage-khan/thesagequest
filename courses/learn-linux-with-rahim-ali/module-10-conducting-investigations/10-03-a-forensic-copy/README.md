@@ -17,8 +17,8 @@ These were Rahim's steps.
 1. Protect the original from writes.
 2. Hash it: the value before.
 3. Copy every bit into an image file.
-4. Hash the image: the value after.
-5. The two must match. Write both down.
+4. Hash the image, then the original again.
+5. All three must match. Write them down.
 
 The first step needs a tool of its own.
 
