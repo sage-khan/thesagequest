@@ -22,7 +22,7 @@ His notes wrote case one with a bracket. The word case appears only once, at the
 
 ## Doing it again
 
-for walks through a list, one item at a time. do opens the body, done closes it. while keeps going as long as its test is true. until is the other side of it. It keeps going as long as its test is false, so you need no not equal sign. And break leaves a loop at once. No semicolon after it is needed. As he put it, this is not C plus plus. One, two, three, and out at four. The four shapes side by side.
+for walks through a list, one item at a time. do opens the body, done closes it. while keeps going as long as its test is true. until is the other side of it. It keeps going as long as its test is false, so you need no not equal sign. And break leaves a loop at once. On a line of its own, it needs no semicolon. As he put it, this is not C plus plus. One, two, three, and out at four. The four shapes side by side.
 
 **Three loops and a way out**
 

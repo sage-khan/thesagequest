@@ -68,7 +68,7 @@ Every file of tree, listed. And the tool itself. tree draws a folder and everyth
 
 ## Checking what is installed
 
-The package system also remembers what each file should look like. On a machine you suspect, that is a quick way to find a program someone swapped.
+The package system also remembers what each file should look like. On a machine you suspect, that is a quick first look for a swapped program, though an intruder with root can change that record too.
 
 ## Your turn
 

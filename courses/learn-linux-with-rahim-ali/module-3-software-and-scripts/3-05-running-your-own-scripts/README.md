@@ -16,7 +16,7 @@ Dot slash means this folder. Try to run it. Permission denied. A new file has no
 
 ## A command for everyone
 
-Why can you type ls from any folder, but not rolls? Because bash looks for commands in the folders of PATH. slash user slash local slash bin is in that list and is empty on a fresh system. It is there for your own commands. He copied his script into it with sudo. Refused, exactly as in his class. The copy belongs to root, and only root has x. You fall under others, with read only. Seven five five, and it runs for everyone. He warned against seven seven seven. On a web server, that lets anyone in the world write into your files.
+Why can you type ls from any folder, but not rolls? Because bash looks for commands in the folders of PATH. slash user slash local slash bin is in that list and is empty on a fresh system. It is there for your own commands. He copied his script into it with sudo. Refused, exactly as in his class. The copy belongs to root, and only root has x. You fall under others, with read only. Seven five five, and it runs for everyone. He warned against seven seven seven. On a web server, that lets every account on the machine write into your files, the web server's own account too.
 
 **From a file to a command**
 
