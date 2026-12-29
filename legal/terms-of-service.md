@@ -1,8 +1,8 @@
-# Terms of service of the SageQuest publishing app
+# Terms of service of TheSageQuest, the SageQuest publishing app
 
 Last updated on 27 December 2026.
 
-These terms cover "Farocast SageQuest" and "thsagequest", the apps SageQuest uses to publish its own videos and posts on
+These terms cover "TheSageQuest" (TikTok) and "thsagequest" (Facebook and Instagram), the apps SageQuest uses to publish its own videos and posts on
 TikTok, Facebook and Instagram. SageQuest is the channel of Muhammad Danyal "Sage" Khan.
 
 ## Who may use the apps

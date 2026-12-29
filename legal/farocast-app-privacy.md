@@ -1,8 +1,8 @@
-# Privacy policy of the SageQuest publishing app on TikTok
+# Privacy policy of TheSageQuest, the SageQuest publishing app on TikTok
 
 Last updated on 27 December 2026.
 
-SageQuest is the channel of Muhammad Danyal "Sage" Khan. Its TikTok app, named "Farocast SageQuest", has one job. It
+SageQuest is the channel of Muhammad Danyal "Sage" Khan. Its TikTok app, named "TheSageQuest", has one job. It
 publishes SageQuest's own videos on the @thesagequest TikTok account from Farocast, the publishing desk SageQuest runs on its
 own computer, and it reads how those videos are doing. The app is not offered to anyone else, and nobody signs in to it
 except SageQuest.
