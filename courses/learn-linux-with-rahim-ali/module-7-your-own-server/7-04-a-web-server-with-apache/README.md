@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md).
 Every machine in this course has been a server of some kind. Now it serves web pages. In class, Rahim stopped on one point that few people talk about.
 
 > **The folder a web server reads from is read by the whole world**  
-> Rahim's warning in class: never 777 there, or anyone can write to your site.
+> Rahim warned the class never to use 777 there, or anyone can write to your site.
 
 ## Installing Apache
 
@@ -174,7 +174,7 @@ Do these in your practice machine, not on a computer you depend on.
    - 644
    - 600
 
-   <details><summary>Answer</summary>644. 644: the owner writes, everyone reads, nobody runs it.</details>
+   <details><summary>Answer</summary>644. With 644 the owner writes, everyone reads, and nobody runs it.</details>
 
 2. What does a2ensite do?
 

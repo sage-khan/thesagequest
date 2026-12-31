@@ -95,7 +95,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
     ```
 
     The third one in slow motion. The inner `eval` runs after `$LEN` has become 7, so its braces count from 7 down to 0, and
-    the escaped `\${` survives as text: the inner part prints `${WORD:7:1} ${WORD:6:1} ... ${WORD:0:1}`. The outer `eval`
+    the escaped `\${` survives as text, so the inner part prints `${WORD:7:1} ${WORD:6:1} ... ${WORD:0:1}`. The outer `eval`
     expands those eight pieces into the letters L A N I M R E T, and `tr -d ' '` removes the spaces between them. Nobody
     writes code like this for work; `rev` or the loop is what you would use. The point of the puzzle is to see, step by
     step, the order in which the shell does its expansions, which the bash manual lists under "Shell Expansions".

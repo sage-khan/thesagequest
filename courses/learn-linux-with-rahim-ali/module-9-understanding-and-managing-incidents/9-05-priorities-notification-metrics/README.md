@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 9](../README.md).
 Some incidents come together, and the team is small. Rahim was clear about this.
 
 > **Not all incidents are equal. Treat them all alike and the team burns out**  
-> Rahim's warning. NIST says the same: never first come, first served.
+> Rahim's warning, and NIST agrees that it is never first come, first served.
 
 NIST rates three things.
 
@@ -79,7 +79,7 @@ And when nobody answers the phone?
 From the first call, the incident is tracked.
 
 > **Every incident gets its own number, and every action goes under it**  
-> Rahim: who did what and when is recorded from the first minute. The trail of lesson 9.3 hangs on that number.
+> For Rahim, who did what and when is recorded from the first minute. The trail of lesson 9.3 hangs on that number.
 
 ## Who must be told
 
@@ -94,7 +94,7 @@ Then comes notification.
 
 In the European Union, the law sets a clock.
 
-> **In the EU: tell the regulator without undue delay, and where feasible within 72 hours**  
+> **In the EU you tell the regulator without undue delay, and where feasible within 72 hours**  
 > GDPR Article 33, unless the breach is unlikely to put people at risk. If late, the notice must give the reasons.
 
 And sometimes the people themselves must hear it.
@@ -124,7 +124,7 @@ Finally, numbers.
 Read them with care.
 
 > **Fewer incidents can mean better defences, not a lazier team**  
-> NIST: read the count together with the other measures.
+> NIST advises reading the count together with the other measures.
 
 And collect only what you will use.
 
@@ -159,7 +159,7 @@ Do these in your practice machine, not on a computer you depend on.
    - one week
    - one month
 
-   <details><summary>Answer</summary>72 hours. Article 33: 72 hours from becoming aware, where feasible.</details>
+   <details><summary>Answer</summary>72 hours. Article 33 gives 72 hours from becoming aware, where feasible.</details>
 
 ## Read and practise more
 

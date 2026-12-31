@@ -126,9 +126,9 @@ A dump is a copy of one moment. Replication keeps a copy current.
 
 On the primary, two settings.
 
-![The primary: number 1, and a binary log.](images/dbx-08-repcnf.png)
+![The primary gets number 1, and a binary log.](images/dbx-08-repcnf.png)
 
-*The primary: number 1, and a binary log.*
+*The primary gets number 1, and a binary log.*
 
 Our setup differs from his class in one way.
 
@@ -196,9 +196,9 @@ The binary log is worth a look of its own.
 
 And the files. That folder surprised us.
 
-![New on 26.04: /var/lib/mariadb, no longer /var/lib/mysql.](images/dbx-19-news.png)
+![New on 26.04 is /var/lib/mariadb, no longer /var/lib/mysql.](images/dbx-19-news.png)
 
-*New on 26.04: /var/lib/mariadb, no longer /var/lib/mysql.*
+*New on 26.04 is /var/lib/mariadb, no longer /var/lib/mysql.*
 
 So remember the new place.
 

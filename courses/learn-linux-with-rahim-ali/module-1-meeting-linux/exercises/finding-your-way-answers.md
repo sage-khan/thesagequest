@@ -55,5 +55,5 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md).
     ls -l ~/music/percussion/drums/tabla
     ```
 
-    The file is 74 bytes: three lines of text, each ending in a new line. Your number is the same, since the script writes the
+    The file is 74 bytes, i.e. three lines of text, each ending in a new line. Your number is the same, since the script writes the
     same words on every machine.

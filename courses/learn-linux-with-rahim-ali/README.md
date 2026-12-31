@@ -273,7 +273,8 @@ losing Windows.
 
 ## Credits
 
-Teaching, course plan and case studies: Rahim Ali. Script, slides, filming, editing, lab files and these notes: Sage Khan.
+Rahim Ali did the teaching and wrote the course plan and the case studies. Sage Khan wrote the script, slides, lab files and
+these notes, and did the filming and editing.
 Each lesson lists its own sources at the end of its notes.
 
 Course content after the teaching of the late Rahim Ali. Notes and pictures (c) 2026 Muhammad Danyal Khan (SageQuest).

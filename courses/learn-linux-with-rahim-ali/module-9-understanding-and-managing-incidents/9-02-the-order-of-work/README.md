@@ -8,12 +8,12 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 9](../README.md).
 
 Incidents differ, but the work follows an order. Every incident follows the same general path.
 
-> **Every incident follows the same path: noticed, analysed, contained, brought back to normal, and learned from**  
-> It starts the first time someone sees a sign: an alert from a tool, or a call from outside.
+> **Every incident follows the same path. It is noticed, analysed, contained, brought back to normal, and learned from**  
+> It starts the first time someone sees a sign, such as an alert from a tool or a call from outside.
 
 And Rahim warned against making it up as you go.
 
-> **Rahim: a plan made during the incident can destroy the evidence**  
+> **Rahim's lesson was that a plan made during the incident can destroy the evidence**  
 > Without agreed steps, people guess, and guesses reboot machines and wipe logs. The plan is written before.
 
 ## Three ways to name the steps
@@ -106,7 +106,7 @@ And these people take part.
 One more thing about playbooks.
 
 > **A playbook is a guide, not a cage**  
-> Rahim's point: the team may go beyond it when the incident needs it, and the playbook is updated after each use.
+> Rahim's point was that the team may go beyond it when the incident needs it, and the playbook is updated after each use.
 
 You have already written one.
 

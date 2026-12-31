@@ -3,7 +3,7 @@
 Part of [Learn Linux with Rahim Ali](../README.md), [Module 9](./README.md). Goes with lesson [9.1](9-01-what-an-incident-is/).
 
 Rahim began his incident response programme with a short test, so that he knew what his class already brought with them. This is
-our version of it, in our own words, for the same ground: response teams and plans, evidence, logs, memory, Windows traces and
+our version of it, in our own words, for the same ground, which covers response teams and plans, evidence, logs, memory, Windows traces and
 reports. Do it before lesson 9.1, without notes and without searching. Then check yourself with [the answers](self-check-answers.md),
 which say for every question which lesson teaches it.
 

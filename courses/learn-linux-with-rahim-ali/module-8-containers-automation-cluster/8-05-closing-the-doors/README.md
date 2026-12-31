@@ -8,7 +8,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 8](../README.md).
 
 This lesson changes the files a system trusts most. So first, Rahim's rule.
 
-> **Rahim: always copy a config file before you change it**  
+> **Rahim's advice was to always copy a config file before you change it**  
 > If things go south, you go back. Every step in this lesson changes a file the system trusts.
 
 ## The firewall and the bans
@@ -81,7 +81,7 @@ This is written in the manual.
 And keep the rule narrow.
 
 > **Give a tool account one command, not all of them**  
-> NOPASSWD: ALL for an automation user is a root password nobody has to type. MITRE ATT&CK names that rule as a weak setting attackers abuse.
+> "NOPASSWD: ALL" for an automation user is a root password nobody has to type. MITRE ATT&CK names that rule as a weak setting attackers abuse.
 
 One more correction from his notes.
 
@@ -120,7 +120,7 @@ We add a user, and ask the audit log.
 One field matters most.
 
 > **auid is the account that logged in. It stays the same through sudo**  
-> That is what makes the audit log useful after an incident: sudo changes uid, not auid.
+> That is what makes the audit log useful after an incident, because sudo changes uid, not auid.
 
 And keep the system updated.
 

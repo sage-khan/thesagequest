@@ -27,9 +27,9 @@ First, a word on DBML, a small language for database designs.
 
 Here is our design for the print shop of this course.
 
-![A table, its columns and their rules. When the row was made, filled in by the server. The link: each order points to a customer.](images/dbml-03-file.png)
+![A table, its columns and their rules. When the row was made, filled in by the server. The link makes each order point to a customer.](images/dbml-03-file.png)
 
-*A table, its columns and their rules. When the row was made, filled in by the server. The link: each order points to a customer.*
+*A table, its columns and their rules. When the row was made, filled in by the server. The link makes each order point to a customer.*
 
 One column records when a row was made. And one line links the two tables. About the editor his class used.
 

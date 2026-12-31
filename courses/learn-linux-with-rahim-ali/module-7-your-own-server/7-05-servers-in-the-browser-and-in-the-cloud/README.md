@@ -33,9 +33,9 @@ Open it in a browser, and the first thing you meet is a warning.
 
 Firefox explains why.
 
-![Firefox explains: the certificate is self-signed. The error code says the same.](images/cockpit-04-advanced.png)
+![Firefox explains that the certificate is self-signed. The error code says the same.](images/cockpit-04-advanced.png)
 
-*Firefox explains: the certificate is self-signed. The error code says the same.*
+*Firefox explains that the certificate is self-signed. The error code says the same.*
 
 Its error code says the same. That is worth understanding.
 
@@ -63,7 +63,7 @@ Rahim's class added one more package.
 His lecture went one step further, to a server you do not own at all.
 
 > **The cloud is somebody else's computers, rented by the hour and set up in minutes**  
-> NIST's definition: on-demand network access to a shared pool of computing resources, released again with minimal effort.
+> NIST defines it as on-demand network access to a shared pool of computing resources, released again with minimal effort.
 
 You can rent at three levels.
 

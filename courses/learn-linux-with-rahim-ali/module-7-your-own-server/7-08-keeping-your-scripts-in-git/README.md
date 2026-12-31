@@ -8,7 +8,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md).
 
 By now you have written many scripts. Here is how to keep them safe. In class, git appeared only once.
 
-> **In class, git was how source arrived: git clone, from GitHub, GitLab or the company's own server**  
+> **In class, source arrived by git clone, from GitHub, GitLab or the company's own server**  
 > The same tool keeps your own work. Each saved state is a commit, with who, when and why.
 
 ## The first commits
@@ -38,9 +38,9 @@ Now change the script, and ask git what changed.
 
 Commit again, and the log tells the story.
 
-![log lists every commit: who, when, why.](images/git-04-log.png)
+![log lists every commit with who, when and why.](images/git-04-log.png)
 
-*log lists every commit: who, when, why.*
+*log lists every commit with who, when and why.*
 
 That is the whole everyday cycle.
 

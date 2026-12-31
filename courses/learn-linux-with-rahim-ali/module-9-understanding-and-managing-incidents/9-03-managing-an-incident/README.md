@@ -22,13 +22,13 @@ So four things must be in place.
 
 A profile can be as plain as what top shows on a normal day.
 
-![Lesson 4.6: load and uptime. Write down what a normal day looks like. And which processes are usually at the top.](images/proc-02-top.png)
+![Lesson 4.6 showed load and uptime. Write down what a normal day looks like. And which processes are usually at the top.](images/proc-02-top.png)
 
-*Lesson 4.6: load and uptime. Write down what a normal day looks like. And which processes are usually at the top.*
+*Lesson 4.6 showed load and uptime. Write down what a normal day looks like. And which processes are usually at the top.*
 
 NIST adds one more.
 
-> **NIST adds one more: checksums of the important files, taken while they are known to be good**  
+> **NIST adds checksums of the important files, taken while they are known to be good**  
 > Lesson 0.2 checked a download with sha256sum. A changed sum later is a sign worth following.
 
 Then the logs, and how long they are kept.
@@ -37,14 +37,14 @@ Then the logs, and how long they are kept.
 
 *Logins and sudo go to auth.log. Nearly everything else to syslog.*
 
-![Lesson 4.8: logrotate decides how long each log lives. That is the retention rule, written down.](images/time-11-lrd.png)
+![As lesson 4.8 showed, logrotate decides how long each log lives. That is the retention rule, written down.](images/time-11-lrd.png)
 
-*Lesson 4.8: logrotate decides how long each log lives. That is the retention rule, written down.*
+*As lesson 4.8 showed, logrotate decides how long each log lives. That is the retention rule, written down.*
 
 Why keep them so long?
 
 > **Many incidents are found weeks or months later. The logs must still be there**  
-> NIST SP 800-61: older entries may show the first probing, or an earlier attack of the same kind.
+> NIST SP 800-61 notes that older entries may show the first probing, or an earlier attack of the same kind.
 
 And the clocks.
 
@@ -60,7 +60,7 @@ And the clocks.
 Now a report comes in.
 
 > **A slow computer is a support case until there is a sign of more**  
-> Rahim's point: start with plain troubleshooting, as in lesson 8.3. Sending a security responder to every slow machine wastes the team.
+> Rahim's point was to start with plain troubleshooting, as in lesson 8.3. Sending a security responder to every slow machine wastes the team.
 
 And one more question at the start.
 
@@ -79,7 +79,7 @@ From then on, every step goes into a trail.
 But collect with care.
 
 > **More data is not a better investigation**  
-> Too much of it buries the cause. Collect what answers the two questions: how bad, and how?
+> Too much of it buries the cause. Collect what answers the two questions, how bad and how.
 
 ## Seeing the signs
 
@@ -90,7 +90,7 @@ Tools help detect an attack.
 
 People help more than you would think.
 
-> **The best sensor is often a person who says: this looks wrong**  
+> **The best sensor is often a person who says "this looks wrong"**  
 > Rahim asked for users who are trained to notice and to report, not only for better tools.
 
 And whatever you collect follows the rules.
@@ -118,7 +118,7 @@ You have already met many of them.
 The skill is putting them together.
 
 > **One sign proves little. Several, lined up in time, prove an attack**  
-> NIST calls it event correlation: the firewall has the address, the application has the user name, the host shows whether it worked.
+> NIST calls it event correlation. The firewall has the address, the application has the user name, and the host shows whether it worked.
 
 And then looking wider.
 

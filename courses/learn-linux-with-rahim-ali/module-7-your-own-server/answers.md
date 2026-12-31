@@ -22,7 +22,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 ## Lesson 7.4
 
-7. **c**, 644. 644: the owner writes, everyone reads, nobody runs it.
+7. **c**, 644. With 644 the owner writes, everyone reads, and nobody runs it.
 
 8. **b**, makes a link in sites-enabled. It links the site's file into sites-enabled. A reload makes it live.
 

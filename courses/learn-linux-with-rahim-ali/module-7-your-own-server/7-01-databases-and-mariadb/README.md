@@ -19,7 +19,7 @@ Rahim began his database day with the kinds of databases. Three kinds came up in
 Redis was his example of raw speed.
 
 > **Redis keeps its data in memory, so a lookup never waits for the disk**  
-> It can also save to disk. His example: checking logins against a user list held in memory.
+> It can also save to disk. His example was checking logins against a user list held in memory.
 
 One correction to the list he gave.
 
@@ -67,14 +67,14 @@ Under its new name, it starts with a warning.
 
 If you run it anyway, answer yes to keep root local.
 
-![Keep root local: answer yes. Its own answer: it may have done nothing.](images/db-07-remote.png)
+![To keep root local, answer yes. Its own answer admits it may have done nothing.](images/db-07-remote.png)
 
-*Keep root local: answer yes. Its own answer: it may have done nothing.*
+*To keep root local, answer yes. Its own answer admits it may have done nothing.*
 
 And read what it says after each answer. So why is it no longer needed?
 
 > **On Debian and Ubuntu, MariaDB starts secure. The script is no longer needed**  
-> Debian's README: it listens on localhost only, root logs in by Unix socket without a password, and there is no test database.
+> Debian's README says it listens on localhost only, root logs in by Unix socket without a password, and there is no test database.
 
 One change to his class.
 
@@ -107,9 +107,9 @@ In MariaDB, an account is a name and a place.
 
 We made all three.
 
-![anyone: from everywhere. office from one network, reader from here only.](images/db-10-hosts.png)
+![anyone may log in from everywhere. office from one network, reader from here only.](images/db-10-hosts.png)
 
-*anyone: from everywhere. office from one network, reader from here only.*
+*anyone may log in from everywhere. office from one network, reader from here only.*
 
 Each with its own place. One detail to sharpen from his class.
 

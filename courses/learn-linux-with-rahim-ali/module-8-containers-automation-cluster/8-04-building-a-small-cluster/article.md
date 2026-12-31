@@ -21,7 +21,7 @@ swapon --show; free -h | head -2
 sudo swapoff -a
 ```
 
-The machine had a 4 GB swap file, /swap.img, and after swapoff the list was empty. His reason was that Kubernetes uses up all memory and swap, and that on Linux the kernel treats the two as one. The documentation gives another. "The default behavior of a kubelet is to fail to start if swap memory is detected on a node" (Kubernetes, Installing kubeadm) [1]. The kubelet can be told to tolerate swap with failSwapOn: false, and even then its default behaviour, NoSwap, means "your workloads don't use any swap" (Kubernetes, Swap memory management) [2]. swapoff -a lasts until the next restart. To keep it off, the same page says to disable swap "in config files like /etc/fstab" [1].
+The machine had a 4 GB swap file, /swap.img, and after swapoff the list was empty. His reason was that Kubernetes uses up all memory and swap, and that on Linux the kernel treats the two as one. The documentation gives another. "The default behavior of a kubelet is to fail to start if swap memory is detected on a node" (Kubernetes, Installing kubeadm) [1]. The kubelet can be told to tolerate swap with `failSwapOn: false`, and even then its default behaviour, NoSwap, means "your workloads don't use any swap" (Kubernetes, Swap memory management) [2]. swapoff -a lasts until the next restart. To keep it off, the same page says to disable swap "in config files like /etc/fstab" [1].
 
 ## containerd, Not Docker
 

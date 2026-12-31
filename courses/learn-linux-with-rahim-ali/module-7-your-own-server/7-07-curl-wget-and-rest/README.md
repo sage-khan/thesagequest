@@ -8,13 +8,13 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md).
 
 A browser is one way to talk to a web server. The terminal is another. Rahim kept a short note on this.
 
-> **Rahim's notes: curl can GET and POST to any API, straight from the terminal**  
+> **Rahim's notes say curl can GET and POST to any API, straight from the terminal**  
 > The same requests a browser or an app makes, but you see every part of them.
 
 First, what the two tools are for.
 
 > **curl and wget are programs that speak HTTP, not protocols themselves**  
-> curl shows and sends anything: headers, methods, data. wget fetches files and whole sites, and can resume a broken download with -c
+> curl shows and sends anything, such as headers, methods and data. wget fetches files and whole sites, and can resume a broken download with -c
 
 On our lab machine, only one of them was there.
 

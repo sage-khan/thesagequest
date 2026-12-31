@@ -22,8 +22,8 @@ What was taken.
 
 And how Target found out.
 
-> **Target learned of the breach from outside: the Department of Justice, on 12 December**  
-> Lesson 9.2: the first sign can be a call from someone else. Cards used between 27 November and 18 December were affected.
+> **Target learned of the breach from outside, from the Department of Justice on 12 December**  
+> As lesson 9.2 said, the first sign can be a call from someone else. Cards used between 27 November and 18 December were affected.
 
 ## The kill chain
 
@@ -71,13 +71,13 @@ The hardest one to read.
 
 Why might that happen?
 
-> **One reason the report suggests: if a system alarms all day, a real alarm looks like noise**  
+> **The report suggests one reason. If a system alarms all day, a real alarm looks like noise**  
 > The alert was called simply malware.binary. Tuning alerts so that each one matters is part of the work.
 
 And the timing was chosen.
 
 > **The data left during shop hours, to hide among the busy traffic**  
-> Between 10 in the morning and 6 in the evening, by the analysis the report cites. Lesson 6.5: knowing normal traffic is how you notice.
+> Between 10 in the morning and 6 in the evening, by the analysis the report cites. Lesson 6.5 made the point that knowing normal traffic is how you notice.
 
 One more fact.
 

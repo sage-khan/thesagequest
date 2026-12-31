@@ -94,9 +94,9 @@ Guard that file.
 
 The node is not ready yet.
 
-![NotReady: no pod network yet.](images/kube-08-notready.png)
+![NotReady, as there is no pod network yet.](images/kube-08-notready.png)
 
-*NotReady: no pod network yet.*
+*NotReady, as there is no pod network yet.*
 
 Add flannel, and wait.
 

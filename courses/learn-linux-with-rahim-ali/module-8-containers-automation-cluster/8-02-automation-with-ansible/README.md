@@ -13,8 +13,8 @@ Setting up one server by hand is fine. Setting up many is not. The reason is sim
 
 Rahim chose Ansible for his class.
 
-> **Ansible needs nothing on the servers it manages: only SSH and Python**  
-> Rahim's notes: agentless, written in Python, free, with a paid edition. It logs in with the accounts the servers already have.
+> **Ansible needs nothing on the servers it manages, only SSH and Python**  
+> Rahim's notes describe it as agentless, written in Python, free, with a paid edition. It logs in with the accounts the servers already have.
 
 One line in his notes mixes up two tools.
 
@@ -31,15 +31,15 @@ In the lab, Ansible comes from Ubuntu's own archive.
 
 Two small files describe the work. First, where.
 
-![The inventory: which machines, and how to reach them. The playbook: what each machine should look like.](images/ansible-02-files.png)
+![The inventory says which machines, and how to reach them. The playbook describes what each machine should look like.](images/ansible-02-files.png)
 
-*The inventory: which machines, and how to reach them. The playbook: what each machine should look like.*
+*The inventory says which machines, and how to reach them. The playbook describes what each machine should look like.*
 
 Then what. Before changing anything, check that every host answers.
 
-![The host in the group answers: pong.](images/ansible-03-ping.png)
+![The host in the group answers pong.](images/ansible-03-ping.png)
 
-*The host in the group answers: pong.*
+*The host in the group answers pong.*
 
 A single command can go to all of them.
 
@@ -51,15 +51,15 @@ A single command can go to all of them.
 
 Now run the playbook.
 
-![First run: two things changed.](images/ansible-05-run1.png)
+![On the first run, two things changed.](images/ansible-05-run1.png)
 
-*First run: two things changed.*
+*On the first run, two things changed.*
 
 And run it again.
 
-![Second run: nothing left to change.](images/ansible-06-run2.png)
+![The second run finds nothing left to change.](images/ansible-06-run2.png)
 
-*Second run: nothing left to change.*
+*The second run finds nothing left to change.*
 
 That difference is the point.
 
@@ -91,13 +91,13 @@ One setting decides whether you trust the right machine.
 
 Rahim's rule was firm.
 
-> **Rahim: never turn host key checking off in production**  
+> **Rahim warned never to turn host key checking off in production**  
 > The key proves you reach the real server. Without it, a machine in the middle receives your commands and passwords.
 
 And his warning was right.
 
 > **His notes also called Ansible a hacking tool. MITRE agrees**  
-> ATT&CK T1072: whoever controls the deployment tool controls every machine it reaches. Guard its keys like root's password.
+> Under ATT&CK T1072, whoever controls the deployment tool controls every machine it reaches. Guard its keys like root's password.
 
 Finally, where playbooks live.
 

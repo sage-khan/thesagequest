@@ -30,4 +30,4 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 9. **c**, low. Encryption keeps the data safe, so the class drops.
 
-10. **b**, 72 hours. Article 33: 72 hours from becoming aware, where feasible.
+10. **b**, 72 hours. Article 33 gives 72 hours from becoming aware, where feasible.

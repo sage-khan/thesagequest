@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md).
 Most of the time, a package is enough. Sometimes it is not. Rahim gave his class four reasons to build from source.
 
 > **Open source means you can build the program yourself, when no package has the version you need**  
-> Rahim's reasons: a custom driver, new hardware, a tool too new for the distribution, or your own program on your server.
+> Rahim's reasons were a custom driver, new hardware, a tool too new for the distribution, or your own program on your server.
 
 ## The tools and the source
 
@@ -79,9 +79,9 @@ The make command compiles. Our first try stopped with an error.
 
 One function was missing when the pieces were joined. So which library has it? A quick look inside each one tells us.
 
-![nm lists what a library holds. Plain ncurses: none. ncursesw, the wide-character ncurses, has it.](images/src-06c-which.png)
+![nm lists what a library holds. Plain ncurses does not have it. ncursesw, the wide-character ncurses, has it.](images/src-06c-which.png)
 
-*nm lists what a library holds. Plain ncurses: none. ncursesw, the wide-character ncurses, has it.*
+*nm lists what a library holds. Plain ncurses does not have it. ncursesw, the wide-character ncurses, has it.*
 
 Only the wide-character version of ncurses was there. So we ran configure again and told it to link that one.
 

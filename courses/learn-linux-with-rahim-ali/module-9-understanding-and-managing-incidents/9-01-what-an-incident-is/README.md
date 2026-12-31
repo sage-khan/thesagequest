@@ -8,7 +8,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 9](../README.md).
 
 This is the part Rahim built the whole course for. Responding when something has happened.
 
-> **Rahim built the Linux course for this part: responding when something has happened**  
+> **Rahim built the Linux course for this part, the response when something has happened**  
 > Everything from Parts 1 to 8 comes back here, as the tools of an investigation.
 
 ## What counts as an incident
@@ -20,7 +20,7 @@ He started with one idea.
 
 The American standards body, NIST, puts it like this.
 
-> **NIST: an occurrence that actually or imminently puts at risk the confidentiality, integrity or availability of information**  
+> **NIST calls it an occurrence that actually or imminently puts at risk the confidentiality, integrity or availability of information**  
 > Or one that breaks the law, a security policy or the rules of acceptable use. NIST SP 800-61 Revision 3, April 2025.
 
 It also separates three words.
@@ -56,8 +56,8 @@ His class listed seven kinds. Each leaves traces you have already learned to rea
 
 And in every one of them, two questions come first.
 
-> **Two questions in every incident: how bad is it, and how did it happen?**  
-> The first decides who is called and how fast. The second decides where you look: the computer, the network, the devices around them.
+> **Every incident raises two questions. How bad is it, and how did it happen?**  
+> The first decides who is called and how fast. The second decides whether you look at the computer, the network or the devices around them.
 
 ## Why manage incidents
 
@@ -73,7 +73,7 @@ Why manage incidents at all? He gave four reasons.
 Preparation pays off.
 
 > **A prepared response means fewer incidents, smaller ones, and faster recovery**  
-> That is the aim NIST gives its guide: prepare, reduce the number and impact, and detect, respond and recover better.
+> That is the aim NIST gives its guide, namely to prepare, reduce the number and impact, and detect, respond and recover better.
 
 And one habit starts every case.
 

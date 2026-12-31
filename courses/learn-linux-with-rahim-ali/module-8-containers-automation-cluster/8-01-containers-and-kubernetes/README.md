@@ -59,32 +59,32 @@ And from the host. And a cgroup, limiting memory.
 One more thing about where a container writes.
 
 > **A container writes to a thin layer of its own. Remove the container and that layer is gone**  
-> The image stays. In class: save work as a new image, or keep data in a volume.
+> The image stays. In class, work was saved as a new image, or data kept in a volume.
 
 ## Investigating a container
 
 Now we look at a small incident.
 
 > **Now someone changes the running site and leaves a file in /tmp**  
-> An investigator asks four questions: what changed, what did it log, when did it start, and can I keep a copy?
+> An investigator asks four questions. What changed, what did it log, when did it start, and can I keep a copy?
 
 First, what changed.
 
-![docker diff: A added, C changed. The page we changed. And the file dropped into /tmp.](images/docker-05-diff.png)
+![In docker diff, A means added and C changed. The page we changed. And the file dropped into /tmp.](images/docker-05-diff.png)
 
-*docker diff: A added, C changed. The page we changed. And the file dropped into /tmp.*
+*In docker diff, A means added and C changed. The page we changed. And the file dropped into /tmp.*
 
 Then what it logged.
 
-![docker logs: what the container printed.](images/docker-06-logs.png)
+![docker logs shows what the container printed.](images/docker-06-logs.png)
 
-*docker logs: what the container printed.*
+*docker logs shows what the container printed.*
 
 Then when it started, and from what.
 
-![docker inspect: when it was made, from which image.](images/docker-07-inspect.png)
+![docker inspect tells when it was made, and from which image.](images/docker-07-inspect.png)
 
-*docker inspect: when it was made, from which image.*
+*docker inspect tells when it was made, and from which image.*
 
 And before anything is removed, a copy.
 
@@ -104,7 +104,7 @@ The images are still there.
 
 One line in his notes needs a warning.
 
-> **His notes added the student to the docker group. Docker's own docs: that grants root-level privileges**  
+> **His notes added the student to the docker group. Docker's own docs warn that this grants root-level privileges**  
 > Anyone who can run docker can mount the host's files into a container as root.
 
 Here is why.
@@ -132,14 +132,14 @@ His class also used a compose file.
 
 In the lab, a smaller one.
 
-![A compose file describes the service: image, port, and a folder to serve.](images/docker-11-compose.png)
+![A compose file describes the service by its image, its port, and a folder to serve.](images/docker-11-compose.png)
 
-*A compose file describes the service: image, port, and a folder to serve.*
+*A compose file describes the service by its image, its port, and a folder to serve.*
 
-Then the bigger question: what happens at scale?
+Then comes the bigger question. What happens at scale?
 
-> **A few containers you start by hand. Thousands need a manager: Kubernetes**  
-> It starts, connects, restarts and spreads containers over many machines. Rahim: this is an introduction, not a full course.
+> **A few containers you start by hand. Thousands need a manager, and that is Kubernetes**  
+> It starts, connects, restarts and spreads containers over many machines. Rahim called this an introduction, not a full course.
 
 His class tried it on one machine.
 

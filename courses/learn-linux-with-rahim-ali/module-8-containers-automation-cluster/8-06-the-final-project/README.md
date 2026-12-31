@@ -51,7 +51,7 @@ Its certificate is the machine's own.
 
 That part of his exercise was never in a lesson of its own, so here it is.
 
-> **Two commands give Apache HTTPS: a2enmod ssl and a2ensite default-ssl**  
+> **Two commands, a2enmod ssl and a2ensite default-ssl, give Apache HTTPS**  
 > They use the test certificate of the ssl-cert package. A public site needs one from an authority such as Let's Encrypt, which first checks that you control the domain.
 
 Now the backup.
@@ -60,22 +60,22 @@ Now the backup.
 
 *Database and web files, with a checksum file. Both checksums match.*
 
-And its checksums. Then the real test: restore it.
+And its checksums. Then comes the real test, which is to restore it.
 
-![Restored into a scratch database: the same three orders.](images/final-03-restore.png)
+![Restored into a scratch database, it shows the same three orders.](images/final-03-restore.png)
 
-*Restored into a scratch database: the same three orders.*
+*Restored into a scratch database, it shows the same three orders.*
 
 That step is the one most people skip.
 
 > **A backup you have never restored is a hope, not a backup**  
-> Rahim's cron case study copied files every minute. Ours adds the two checks that make a copy trustworthy: a checksum and a restore.
+> Rahim's cron case study copied files every minute. Ours adds a checksum and a restore, the two checks that make a copy trustworthy.
 
 Two timers keep it going.
 
-![Two timers: the backup each night, the check every five minutes.](images/final-04-timers.png)
+![Two timers run the backup each night and the check every five minutes.](images/final-04-timers.png)
 
-*Two timers: the backup each night, the check every five minutes.*
+*Two timers run the backup each night and the check every five minutes.*
 
 And both leave a trail.
 
@@ -105,7 +105,7 @@ Not enough to pass. Read the failures, fix them one by one, and check again.
 
 Some parts of his exercise need a server on the internet.
 
-> **Two parts of his exercise need a real server: a domain name and a certificate from Let's Encrypt**  
+> **Two parts of his exercise, a domain name and a certificate from Let's Encrypt, need a real server**  
 > Do them when you rent one. Avoid panels whose installer runs as root straight from the internet, as lesson 7.7 showed.
 
 In our lab, we removed it all.
