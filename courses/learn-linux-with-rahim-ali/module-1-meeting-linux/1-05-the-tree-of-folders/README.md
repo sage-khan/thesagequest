@@ -206,6 +206,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Finding your way around a tree of folders](../exercises/finding-your-way.md) (exercises with answers)
 
 ## Sources
 

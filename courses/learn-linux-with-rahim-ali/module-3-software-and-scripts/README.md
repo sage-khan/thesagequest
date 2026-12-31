@@ -96,6 +96,16 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 4. Find the most expensive trip per minute, with its line number.
 5. Look at that line and decide whether to believe it.
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Exercises**
+
+- [What the shell fills in before a command runs](exercises/expansions.md), lesson 3.2
+- [Functions, loops and a little game](exercises/functions-and-input.md), lessons 3.3 and 3.4
+- [A morning of New York taxis: pipes, filters and joins](exercises/nyc-taxi-trips.md), lessons 3.6 and 3.10
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

@@ -69,11 +69,11 @@ again after lesson 13.5 and compare.
     - b) act on its own to repair an attacked machine
     - c) raise an alert when a rule matches
     - d) gather logs from many machines in one place
-17. Which of these is not one of the parts of the Elastic Stack?
-    - a) Kibana
-    - b) Elasticsearch
-    - c) Logreply
-    - d) Logstash
+17. Why do the machines of a network send their logs to a separate collector?
+    - a) a collector writes the logs faster than the machine itself
+    - b) an intruder on one machine cannot erase the copies on the collector
+    - c) the logs take less space on a collector
+    - d) the machines no longer need their clocks set
 18. True or false? The same incident report can be sent to the board, to the technical team and to a regulator without changes.
 19. True or false? An incident report should leave out how the attacker got in, since that belongs only in the forensic report.
 20. Which of these does not belong in a forensic report?

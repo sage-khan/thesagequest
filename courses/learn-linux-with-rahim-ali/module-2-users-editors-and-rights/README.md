@@ -89,6 +89,15 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 3. Open it for nobody alone with setfacl -m, and read it back with getfacl.
 4. Remove the entry with setfacl -x.
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Exercises**
+
+- [Building and clearing a tree of folders](exercises/building-and-clearing.md), lesson 2.3
+- [Picking files by pattern](exercises/wildcards.md), lesson 2.3
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

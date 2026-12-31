@@ -161,6 +161,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Functions, loops and a little game](../exercises/functions-and-input.md) (exercises with answers)
 
 ## Sources
 

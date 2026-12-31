@@ -7,7 +7,8 @@ For the questions in [the self-check](self-check.md). The lesson named after eac
 1. **a.** The coordinator and the analysts work every incident. Lawyers, press officers and managers are called in when a case
    needs them, which makes them the extended team. Lessons 9.2 and 9.3.
 2. **False.** A team that has to buy its tools during an incident loses the first hours, and the first hours decide how much is
-   lost. The jump kit, a clean analysis machine and the software are ready beforehand. Lesson 9.2.
+   lost. The tools, a clean machine to analyse on and the people to call are made ready beforehand, which is what the
+   preparation phase is for. Lesson 9.2.
 3. **d.** Pulling a cable or blocking at the edge is quick and easy to check. Cutting machines off while they keep running and share
    infrastructure with others is the hardest to do without gaps, and the easiest to get wrong. Lessons 9.3 and 10.1.
 4. **c.** Reading the file breaks confidentiality, changing rows breaks integrity, and encrypting the server breaks availability.
@@ -22,7 +23,7 @@ For the questions in [the self-check](self-check.md). The lesson named after eac
 9. **d.** Running processes, open connections and typed commands live in memory and are gone when the power goes. Lessons 10.2 and
    10.9.
 10. **c.** Owner, parent and linked addresses are part of reading the connections. Looking for a rootkit that hides processes is a
-    check of its own. Lesson 10.9.
+    check of its own. Lesson 10.9, and lesson 10.4 for rootkits.
 11. **False.** Those files may be the malware itself. Save them only on an isolated analysis machine, and never open them on your own
     computer. Lesson 10.4.
 12. **d.** A hex view, email recovery and file details are standard in forensic suites, Autopsy included. Lesson 13.2.
@@ -33,7 +34,8 @@ For the questions in [the self-check](self-check.md). The lesson named after eac
     once trouble started. Lesson 11.3.
 16. **b.** A SIEM collects, keeps, searches and alerts. Repairing a machine is the work of people, or of a separate automation system
     that someone set up for it. Lesson 11.5.
-17. **c.** Elasticsearch stores and searches, Logstash collects and shapes, Kibana shows. There is no Logreply. Lesson 11.5.
+17. **b.** An intruder who gets root on one machine can erase its logs there, but not the copies already sent to another
+    machine. Lesson 11.5.
 18. **False.** The board needs the impact and the decisions, the technical team needs the timeline and the indicators, and a
     regulator needs what the law asks for. Write for each reader. Lesson 12.3.
 19. **False.** The root cause is the part that stops the next incident, so it belongs in the incident report. Lesson 12.3.

@@ -156,6 +156,8 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Building and clearing a tree of folders](../exercises/building-and-clearing.md) (exercises with answers)
+- [Picking files by pattern](../exercises/wildcards.md) (exercises with answers)
 
 ## Sources
 

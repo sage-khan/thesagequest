@@ -225,6 +225,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>uniq merges only neighbouring lines. Sort first: sort | uniq -c.</details>
 
+## Read and practise more
+
+- [A morning of New York taxis: pipes, filters and joins](../exercises/nyc-taxi-trips.md) (exercises with answers)
+
 ## Sources
 
 - man grep, man uniq, man cut, man tr (manpages.ubuntu.com); his notes and manual 2.2

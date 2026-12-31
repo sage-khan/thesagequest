@@ -265,6 +265,7 @@ Do these in your practice machine, not on a computer you depend on.
 
 ## Read and practise more
 
+- [A morning of New York taxis: pipes, filters and joins](../exercises/nyc-taxi-trips.md) (exercises with answers)
 - Rahim's case study [NYC taxi trips](../../rahim-ali/case-studies.md#nyc-taxi-trips)
 
 ## Sources

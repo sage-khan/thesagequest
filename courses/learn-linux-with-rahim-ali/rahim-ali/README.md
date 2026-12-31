@@ -1,4 +1,4 @@
-# Rahim's own material
+# Rahim's Own Material
 
 Part of [Learn Linux with Rahim Ali](../README.md).
 
@@ -10,8 +10,11 @@ marked and left for you to choose.
 |---|---|
 | [course-outline.md](course-outline.md) | His plan for an eight-week course, the outline this course follows |
 | [case-studies.md](case-studies.md) | The tasks he set his class, each with the lesson that prepares you for it |
+| [class-notes.md](class-notes.md) | My notes from his class, step by step, with every address and password left for you to set |
 
 The outline is from 2021. Lesson 1.1 puts a few of its claims more carefully, for example on whether Linux needs anti-virus software.
 
-His long manuals and the exercise sheets he handed out followed published books, so they are not copied here. The lessons teach
-the same topics in our own words and pictures, in his order.
+His long manuals and the exercise sheets he handed out followed published books, and his incident response slides were built on
+them too, so none of those are copied here. Their topics are all in the course, written afresh, with our own examples and our
+own sample data. The lessons and their articles teach them in his order, and each module page lists the reading and exercise
+sheets that go with it.

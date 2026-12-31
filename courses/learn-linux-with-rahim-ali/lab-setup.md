@@ -1,11 +1,11 @@
-# Lab set-up
+# Lab Set-up
 
 Part of [Learn Linux with Rahim Ali](README.md).
 
 Every command in this course was run on a real machine, and every picture in the notes was taken from its screen. Your results
 will match ours most closely if your practice machine is set up the same way.
 
-## The machine
+## The Machine
 
 | | In our lab | What you need at least |
 |---|---|---|
@@ -16,7 +16,7 @@ will match ours most closely if your practice machine is set up the same way.
 | Computer name | `linux-lab` | any name |
 | Password | chosen at install, never shown | your own, written as `YOUR_PASSWORD` in these notes |
 
-## Setting it up
+## Setting It Up
 
 1. Download the Ubuntu 26.04 LTS desktop image and check its fingerprint (lesson 0.2).
 2. Make a virtual machine with at least 4 GB of memory and 25 GB of disk (lesson 0.13 on Windows, lesson 4.1 on Linux). If you
@@ -25,7 +25,7 @@ will match ours most closely if your practice machine is set up the same way.
 4. After the first start, install the updates (lesson 0.11).
 5. Take a snapshot of the clean machine and call it `clean`. When a lesson leaves things behind, go back to it.
 
-## Before each lesson
+## Before Each Lesson
 
 Some lesson notes begin with **Get ready**. Paste those lines into the terminal of your practice machine; they make the folders
 and files the lesson starts from, and remove what an earlier try left behind.
@@ -33,7 +33,7 @@ and files the lesson starts from, and remove what an earlier try left behind.
 Every lab in the course runs on this one machine. Where Rahim's class used a second computer (the copy of a database in 7.2, the
 cluster in 8.4), the lesson shows how to do it on the same machine.
 
-## Keep it a practice machine
+## Keep It a Practice Machine
 
 The security lessons (Modules 8 to 13) open ports, add accounts and, in the final case, break into the machine on purpose. Run them
 only on a virtual machine made for the course, never on a computer that holds your own files or faces the internet, and go back to

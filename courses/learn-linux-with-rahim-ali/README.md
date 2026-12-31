@@ -8,36 +8,46 @@ done on Linux.
 
 *Dedicated to my late mentor, Rahim Ali.*
 
-## About the course
+## Why This Course
 
 Rahim Ali taught Linux in Karachi in the winter of 2021 to 2022, and I filmed his classes. He was my mentor and my co-author on
-*Open for Business*. He passed away in December 2025. He had written and planned far more than he could teach in those weeks:
-an eight-week Linux course, a manual and an incident response programme. This course follows the order in which he taught, adds
-the parts he planned, and corrects what has changed since.
+*Open for Business*, and he passed away in December 2025. He had written and planned far more than he could teach in those
+weeks: an eight-week Linux course, a manual and an incident response programme. This course follows the order in which he
+taught, adds the parts he planned, and corrects what has changed since.
 
-## How to use this course
+## How to Work Through It
 
-Work through it in this order, because each step uses what the one before it taught.
+Take it in order, because each step uses what the one before it taught.
 
 1. Set up a practice machine first. [Lab set-up](lab-setup.md) says what you need, and Module 0 shows every screen of it.
 2. Take the modules in order, and the lessons inside each module in order. For each lesson:
    - watch the video, then open the lesson's notes in its folder;
-   - if the notes begin with **Get ready**, paste those lines into your practice machine, so you start from the same files we did;
+   - if the notes begin with "Get ready", paste those lines into your practice machine, so you start from the same files we did;
    - type the commands yourself as you read, and look at what each one prints before you go on;
-   - do the tasks under **Your turn**;
-   - answer **Check yourself**, and open each answer only after you have chosen.
-3. Finish every module with its quiz, `quiz.md` in the module folder. Write your answers down, then compare them with `answers.md`.
-4. Rahim's own [case studies](rahim-ali/case-studies.md) come after the lesson that prepares you for each one.
-5. After Module 8, build the final Linux project (lesson 8.6). Its scripts build a model server, mark yours out of 40 and take
+   - do the tasks under "Your turn", and answer "Check yourself" before you open the answers;
+   - read the lesson's article, `article.md` in the same folder, for the longer story behind the video and more exercises,
+     with their answers in `article-answers.md` where a lesson has them.
+3. Each module lists its extra reading and exercise sheets on its own page. The exercise sheets come with an answers file
+   beside them; try every task before you open it.
+4. Finish every module with its quiz, `quiz.md` in the module folder. Write your answers down, then compare them with
+   `answers.md`.
+5. Rahim's own [case studies](rahim-ali/case-studies.md) come after the lesson that prepares you for each one, and the notes
+   of that lesson point to them.
+6. After Module 8, build the final Linux project (lesson 8.6). Its scripts build a model server, mark yours out of 40 and take
    everything away again. 28 points pass, as in Rahim's class.
-6. After Module 13, open the final case (lesson 13.4). A script breaks into your own practice machine, and you find out how.
+7. Module 9 opens with a [self-check](module-9-understanding-and-managing-incidents/self-check.md). Do it before the incident
+   response part of the course, to see where you stand.
+8. After Module 13, open the final case (lesson 13.4). A script breaks into your own practice machine, and you find out how.
 
-## Three ways to watch
+My own notes from Rahim's class, cleaned up into steps you can follow, are in [rahim-ali/class-notes.md](rahim-ali/class-notes.md).
+They are rougher than the lessons, and closer to the way he taught on the day.
 
-- **Live**: Rahim's class as filmed, one long film with chapters. His students' faces are hidden.
-- **Lessons**: each lesson on its own, with slides, demonstrations on a real machine, a task and a short quiz. Each lesson
-  has a playlist with its live passage, its parts and its Shorts.
-- **Full**: the live passages and the lessons together, in class order.
+## Three Ways to Watch
+
+The first is the live class as filmed, one long film with chapters, with his students' faces hidden. Then there are the lessons,
+each on its own, with slides, demonstrations on a real machine, a task and a short quiz; every lesson has a playlist with its
+live passage, its parts and its Shorts. The third, the full version, puts the live passages and the lessons together in class
+order.
 
 The videos are on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 

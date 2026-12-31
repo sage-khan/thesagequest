@@ -213,6 +213,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [What the shell fills in before a command runs](../exercises/expansions.md) (exercises with answers)
 - Rahim's case study [NYC taxi trips](../../rahim-ali/case-studies.md#nyc-taxi-trips)
 
 ## Sources

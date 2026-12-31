@@ -49,6 +49,14 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 3. Print the path of the place where you are now.
 4. Go up two levels and list what is there, hidden files too.
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Exercises**
+
+- [Finding your way around a tree of folders](exercises/finding-your-way.md), lesson 1.5
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).
