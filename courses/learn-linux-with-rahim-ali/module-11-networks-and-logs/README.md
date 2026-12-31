@@ -44,6 +44,14 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 
 Files for it: [11-05-a-small-siem-with-rsyslog/files](11-05-a-small-siem-with-rsyslog/files/)
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Reading**
+
+- [Networks and logs as evidence](reading/networks-and-logs-as-evidence.md), lessons 11.2 and 11.3 and 11.4 and 11.5
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

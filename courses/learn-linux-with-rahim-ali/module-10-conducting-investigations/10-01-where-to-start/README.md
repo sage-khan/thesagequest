@@ -144,6 +144,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Evidence, from the first look to a clean machine](../reading/evidence-from-scene-to-clean-machine.md) (reading)
 
 ## Sources
 

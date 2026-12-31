@@ -50,6 +50,10 @@ Written material for this module, beyond the lesson notes. Each says which lesso
 
 - [Self-check before the incident response modules](self-check.md)
 
+**Reading**
+
+- [Incident response, from the plan to the lessons learned](reading/from-plan-to-lessons-learned.md), lessons 9.1 and 9.2 and 9.3
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

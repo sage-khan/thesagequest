@@ -136,6 +136,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Networks and logs as evidence](../reading/networks-and-logs-as-evidence.md) (reading)
 
 ## Sources
 

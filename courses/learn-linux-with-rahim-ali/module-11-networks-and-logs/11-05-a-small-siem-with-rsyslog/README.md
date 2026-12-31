@@ -127,6 +127,7 @@ The [files](files/) folder holds [`30-lab-siem.conf`](files/30-lab-siem.conf) an
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Networks and logs as evidence](../reading/networks-and-logs-as-evidence.md) (reading)
 
 ## Sources
 

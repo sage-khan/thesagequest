@@ -176,6 +176,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Incident response, from the plan to the lessons learned](../reading/from-plan-to-lessons-learned.md) (reading)
 
 ## Sources
 

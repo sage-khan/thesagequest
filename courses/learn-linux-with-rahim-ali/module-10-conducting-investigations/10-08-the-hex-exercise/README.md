@@ -138,6 +138,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Disks, file systems and memory for the investigator](../reading/disks-files-and-memory.md) (reading)
 
 ## Sources
 

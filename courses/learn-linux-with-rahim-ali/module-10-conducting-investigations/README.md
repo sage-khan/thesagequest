@@ -70,6 +70,15 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 2. Capture the VM's memory from the host, and hash the capture.
 3. Run Volatility's banners, and find your text in the capture.
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Reading**
+
+- [Disks, file systems and memory for the investigator](reading/disks-files-and-memory.md), lessons 10.6 and 10.7 and 10.8 and 10.9
+- [Evidence, from the first look to a clean machine](reading/evidence-from-scene-to-clean-machine.md), lessons 10.1 and 10.2 and 10.3 and 10.4 and 10.5
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

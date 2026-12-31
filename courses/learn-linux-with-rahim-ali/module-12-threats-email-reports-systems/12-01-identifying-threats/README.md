@@ -168,6 +168,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Threats, email and the written report](../reading/threats-email-and-reports.md) (reading)
 
 ## Sources
 

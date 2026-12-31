@@ -42,6 +42,14 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 2. It saves each output to its own file in a case folder, with the time in UTC.
 3. It ends by hashing every file. Run it, and check the hashes on another machine.
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Reading**
+
+- [Threats, email and the written report](reading/threats-email-and-reports.md), lessons 12.1 and 12.2 and 12.3
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).
