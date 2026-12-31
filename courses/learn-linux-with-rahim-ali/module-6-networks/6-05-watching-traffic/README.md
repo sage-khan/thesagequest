@@ -2,13 +2,11 @@
 
 *tcpdump, tshark and Wireshark, from a live look to a saved capture*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Seeing packets
 
-Rahim's work notes have two lines here. Install Wireshark, then run it.
-
-Before the window, the tools around it.
+Rahim's work notes have two lines here. Install Wireshark, then run it. Before the window, the tools around it.
 
 **Three tools, one capture format**
 
@@ -32,6 +30,9 @@ While it runs, the card is in promiscuous mode.
 
 That is the trace a capture leaves behind.
 
+> **Promiscuity rises while a capture runs, and falls when it ends**  
+> tcpdump -p leaves the card alone. Lesson 6.3 showed how to look for it.
+
 ## A capture as evidence
 
 For an investigation, write the packets to a file.
@@ -41,6 +42,9 @@ For an investigation, write the packets to a file.
 *186 packets into a file. -Z student: the file is ours, not root's.*
 
 And treat that file like any other evidence.
+
+> **A capture is evidence. Hash it as soon as it is written**  
+> sha256sum lab.pcap, the same as any saved file in lesson 6.2.
 
 On Ubuntu today, a surprise. tshark will not read the file.
 
@@ -55,6 +59,9 @@ The kernel log names the reason.
 *The kernel log says why: AppArmor, profile tshark.*
 
 So keep captures where tshark is allowed to look.
+
+> **On Ubuntu 26.04, tshark may open only your own files in /tmp, /var/tmp or ~/tmp**  
+> Keep captures in ~/tmp, or feed one in: tshark -r - < lab.pcap.
 
 ## Asking the capture questions
 
@@ -77,6 +84,9 @@ Without Encrypted Client Hello, encrypted traffic still shows the server's name.
 *Without Encrypted Client Hello, the server name is in the clear.*
 
 That one field answers a lot in an investigation.
+
+> **HTTPS hides the page, but the hello usually names the server**  
+> The TLS Client Hello carries the server name, unless Encrypted Client Hello (RFC 9849) hides it. A capture shows where a machine went, even when it cannot show what it read.
 
 And files that went over plain HTTP can be pulled out.
 
@@ -116,23 +126,20 @@ His incident response notes set the time to date and time first. His notes went 
 
 One change to his habit.
 
+> **Rahim ran sudo wireshark. Run the window as yourself instead**  
+> Wireshark's own advice: only dumpcap needs privileges to capture. The rest of Wireshark is far safer as a normal user.
+
 When we were done, we cleaned up.
 
 ![Capture deleted, tools removed, card back to normal, sudo locked.](images/ws-09-gone.png)
 
 *Capture deleted, tools removed, card back to normal, sudo locked.*
 
-## Your turn
-
-Now in a virtual machine of your own.
-
-A short check. A site uses HTTPS. What can the capture still show?
-
-The server name. Why did tshark refuse the file in the home folder?
-
-The AppArmor profile is the reason, as we saw earlier. Capture to a file, hash it, then ask it questions. Next, databases.
+Capture to a file, hash it, then ask it questions. Next, databases.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Install tcpdump and tshark.
 2. Capture into ~/tmp/lab.pcap with -Z and your own user name while you open one web page.
@@ -166,3 +173,7 @@ The AppArmor profile is the reason, as we saw earlier. Capture to a file, hash i
 - tshark and Wireshark manuals
 - Wireshark wiki: capture privileges
 - AppArmor profile for tshark and the user-tmp abstraction
+
+---
+
+Previous: [6.4 Netplan, NetworkManager and a bridge](../../module-6-networks/6-04-netplan-networkmanager-and-a-bridge/) · Next: [7.1 Databases and MariaDB](../../module-7-your-own-server/7-01-databases-and-mariadb/)

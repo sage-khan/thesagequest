@@ -2,7 +2,7 @@
 
 *Partitions, mount points, and the words that the installer uses*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The idea
 
@@ -11,6 +11,14 @@ In the last lesson we skipped one page, the one about the disk. To answer it, we
 ![house](images/house-3.png)
 
 A new disk is one empty space.
+
+**The same disk, three times**
+
+| Disk | Parts, from the start of the disk |
+|---|---|
+| New and empty | free space (500 GB) |
+| Windows | EFI; MSR; Windows, drive C:; recovery |
+| Ubuntu, the normal way | EFI (about 1 GB); / (the rest, ext4) |
 
 A computer with Windows usually has a small partition for starting, a big one that you know as drive C, and one for recovery. And this is what Ubuntu makes when you let it do the work. A small partition for starting, and one big partition for everything else. Only two.
 
@@ -35,7 +43,20 @@ The newer kind is GPT. It has room for many partitions, and it keeps a second co
 
 Windows gives every partition a letter. Linux has no letters. It hangs every partition into one tree of folders, and the place where it hangs is called the mount point.
 
+> **Linux hangs every partition into one tree of folders**  
+> The folder where a partition appears is its mount point. The slash is the first one, and it is always needed.
+
 The big partition is mounted at the slash. It holds the system, and most folders are simply a part of it.
+
+**Two partitions, one tree**
+
+```
+/    partition 2, the system
+  boot/efi/    partition 1, small, read by the firmware
+  etc/    still partition 2
+  home/    partition 2, or a partition of its own
+  usr/    still partition 2
+```
 
 The small partition is mounted deeper in the tree, at /boot/efi. When you open this folder, you are on another partition, and you do not even notice. And home may lie on the big partition, or on one of its own.
 
@@ -64,25 +85,30 @@ With a separate home you can install a new system later and keep your files. But
 
 ## Names
 
-One more thing, the names. An older disk, or a USB stick, is called sda, then sdb, and so on. The partitions get a number.
+One more thing, the names. Older disks and USB sticks are called sda, then sdb, and so on. The partitions get a number.
 
 The fast disks in new laptops have a longer name. nvme0n1 is the disk, and p2 at the end is its second partition.
 
 These names can change when you plug in another stick. So Linux writes a long number into each partition, the UUID, and it uses this number to find it.
 
+> **Names can change. The long number does not**  
+> Plug in one more stick, and sda may become sdb. Linux therefore finds a partition by its UUID, which is written into the partition itself.
+
+## Only a few bytes
+
+The list at the start of the disk is nothing magic. It is a few bytes, and you can read them. Here is the end of the first sector of a small test disk with an MBR.
+
+![At byte 446 the list of partitions begins. Each entry has 16 bytes. The first sector always ends with 55 AA.](images/mbr-01-hex.png)
+
+*At byte 446 the list of partitions begins. Each entry has 16 bytes. The first sector always ends with 55 AA.*
+
+At byte four hundred forty-six the list of partitions begins. Each entry is sixteen bytes long, and there is room for four of them. And the sector always ends with two bytes, fifty-five and AA. Investigators read a damaged disk at this level, byte by byte, and so will we, in the part about forensics.
+
+Know your disk by its size, and your partitions by their use. In the next lesson we look at the choices that confuse everybody. Normal, LVM, encrypted, or ZFS.
+
 ## Your turn
 
-Now I want you to look at your own disk. Start Ubuntu from the stick, only to try it. Open a terminal and type lsblk. Find the disk of your computer, and draw its partitions on paper. This command only looks, it changes nothing.
-
-## Check yourself
-
-What is a mount point?
-
-It is the folder where a partition appears in the tree. You want to install the system again and keep your files. What helps?
-
-A separate home that you do not format. And a backup before it, because one wrong tick is enough. Know your disk by its size, and your partitions by their use. In the next lesson we look at the choices that confuse everybody. Normal, LVM, encrypted, or ZFS.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Start Ubuntu from the stick and choose Try Ubuntu.
 2. Open a terminal and type lsblk.
@@ -115,3 +141,8 @@ A separate home that you do not format. And a backup before it, because one wron
 - Ubuntu documentation: Advanced disk setup
 - Microsoft: UEFI/GPT-based hard drive partitions
 - Linux kernel documentation: Swap and hibernation
+- util-linux, include/pt-mbr.h
+
+---
+
+Previous: [0.7 The installer, screen by screen](../../module-0-before-the-first-class/0-07-the-installer-screen-by-screen/) · Next: [0.9 Normal, LVM, encrypted or ZFS](../../module-0-before-the-first-class/0-09-normal-lvm-encrypted-or-zfs/)

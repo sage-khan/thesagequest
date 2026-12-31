@@ -2,17 +2,43 @@
 
 *Load a driver, remove it, and watch what happens*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+cd
+```
 
 ## The kernel's window
 
-Rahim opened this class in slash proc. lscpu reads much of its answer from there.
+Rahim opened this class in slash proc. lscpu reads much of its answer from there. The time since start, in seconds. Then the processor, and the memory.
 
-The time since start, in seconds. Then the processor, and the memory. And the file is empty. Zero bytes. The kernel writes the answer at the moment you read it. He made a point for investigators here.
+```bash
+cat /proc/uptime
+grep -m1 "model name" /proc/cpuinfo
+head -2 /proc/meminfo
+```
+
+And the file is empty. Zero bytes. The kernel writes the answer at the moment you read it.
+
+```bash
+ls -l /proc/uptime
+```
+
+He made a point for investigators here.
+
+> **/proc is the kernel talking, and it is gone at shutdown**  
+> Nothing in it is stored on the disk. An investigator who switches the machine off first loses all of it.
 
 ## Drivers as modules
 
 Then he turned to drivers. Rahim compared modules to plug-ins, each one calling the next.
+
+> **In Linux, a driver is usually a module the kernel loads when a device needs it**  
+> Modules are written in C, and since Linux 6.1 also in Rust. Windows passes requests down a stack of drivers too.
 
 Our lab machine lists them with lsmod.
 
@@ -99,17 +125,11 @@ The kernel counts them per processor. And lspci lists the hardware that drivers 
 
 *The hardware this machine sees. It is a virtual machine, so QEMU and Red Hat's virtual devices show up.*
 
-## Your turn
-
-Now look at the modules on your own machine.
-
-A short check. An ordinary user types rmmod usbhid. Think about what happens.
-
-Operation not permitted. And why use modprobe rather than insmod?
-
-It loads what the module needs as well. List with lsmod, read with modinfo, load with modprobe. Next, how Linux starts.
+List with lsmod, read with modinfo, load with modprobe. Next, how Linux starts.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Count the loaded modules on your machine.
 2. Find which modules use snd, or another busy one.
@@ -120,6 +140,10 @@ It loads what the module needs as well. List with lsmod, read with modinfo, load
 ## Check yourself
 
 1. An ordinary user types this. What happens?
+
+   ```
+   rmmod usbhid
+   ```
 
    - the keyboard stops at once
    - Operation not permitted
@@ -143,3 +167,7 @@ It loads what the module needs as well. List with lsmod, read with modinfo, load
 - docs.kernel.org: The /proc filesystem; Rust
 - kernelnewbies: Linux 6.1
 - Microsoft Learn: Driver stacks
+
+---
+
+Previous: [4.1 Virtual machines](../../module-4-hardware-and-start/4-01-virtual-machines/) · Next: [4.3 How Linux starts](../../module-4-hardware-and-start/4-03-how-linux-starts/)

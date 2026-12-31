@@ -2,13 +2,14 @@
 
 *Log in without typing a password, and make the ones you need strong*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Keys instead of passwords
 
-Typing a password for every server gets old fast. Rahim showed the better way.
+Typing a password for every server gets old fast. Rahim showed the better way. A pair of keys.
 
-A pair of keys.
+> **A key pair: a private key you keep, a public key you give away**  
+> The server holds your public key. Only your private key can answer its challenge.
 
 One command makes them.
 
@@ -30,7 +31,13 @@ The other one you can share. This is all of it.
 
 About that passphrase.
 
+> **A good passphrase makes a stolen key file hard to use**  
+> In class it stayed empty. With one, ssh-add asks for it once, and the agent logs you in as before.
+
 And one thing he stressed.
+
+> **A cloud server asks for your key: give it the .pub, never the private one**  
+> Rahim's rule, and the one that matters most.
 
 ## Copying the key
 
@@ -49,6 +56,9 @@ Once. And logged in again.
 ## Good passwords
 
 For the passwords you still need, he was strict.
+
+> **Where you still need a password, make it long and random**  
+> His advice: at least 30 characters, kept in a password manager, pasted in, never memorised.
 
 In the terminal, the tool pwgen makes them.
 
@@ -88,17 +98,14 @@ On our machine.
 
 Keys make logins easy, for you and also for anyone who manages to add one.
 
-## Your turn
+> **An extra line in authorized_keys is a door that needs no password**  
+> ssh-keygen -lf ~/.ssh/authorized_keys prints a fingerprint for every key in it. Compare them with the keys you know you gave out. MITRE ATT&CK T1098.004.
 
-Now on your own machines.
-
-A short check. A cloud provider asks for your SSH key. Which file do you give?
-
-The one ending in .pub. Why put a passphrase on a key?
-
-So that a stolen key file is hard to use. Keys for machines, long random passwords for the rest. Next, files across machines.
+Keys for machines, long random passwords for the rest. Next, files across machines.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make a key with ssh-keygen, with a passphrase.
 2. Copy it to a second machine or account with ssh-copy-id.
@@ -132,3 +139,7 @@ So that a stolen key file is hard to use. Keys for machines, long random passwor
 - OpenSSH 9.5 release notes
 - pwgen(1)
 - keepassx.org news, December 2021; keepassxc.org; passbolt.com
+
+---
+
+Previous: [5.5 SSH and fingerprints](../../module-5-desktops-sources-and-remote-work/5-05-ssh-and-fingerprints/) · Next: [5.7 Files across machines](../../module-5-desktops-sources-and-remote-work/5-07-files-across-machines/)

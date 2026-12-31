@@ -2,21 +2,80 @@
 
 *From a few lines in a file to a command of your own*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+sudo rm -f /usr/local/bin/rolls; cd; rm -f rolls.sh
+```
 
 ## A script of our own
 
-Today everything we learned goes into a file. Rahim's first script printed numbers in a loop. The first line, hash and exclamation mark, names the program that will read the file. Here it is bash.
+Today everything we learned goes into a file. Rahim's first script printed numbers in a loop.
+
+```bash
+nano rolls.sh
+```
+
+The first line, hash and exclamation mark, names the program that will read the file. Here it is bash.
+
+> **The first line names the program that reads the file**  
+> #!/bin/bash: bash reads it. #!/usr/bin/perl: Perl. #!/usr/bin/python3: Python. The two characters #! are called the shebang.
 
 Save with Ctrl and O, leave with Ctrl and X.
 
+```bash
+cat rolls.sh
+```
+
 ## Allowed to run
 
-Dot slash means this folder. Try to run it. Permission denied. A new file has no x. You can still hand it to bash. Five numbers. Now give yourself the right to run it.
+Dot slash means this folder. Try to run it.
+
+```bash
+./rolls.sh
+```
+
+Permission denied. A new file has no x. You can still hand it to bash.
+
+```bash
+bash rolls.sh
+```
+
+Five numbers. Now give yourself the right to run it.
+
+```bash
+chmod u+x rolls.sh
+./rolls.sh
+```
 
 ## A command for everyone
 
-Why can you type ls from any folder, but not rolls? Because bash looks for commands in the folders of PATH. slash user slash local slash bin is in that list and is empty on a fresh system. It is there for your own commands. He copied his script into it with sudo. Refused, exactly as in his class. The copy belongs to root, and only root has x. You fall under others, with read only. Seven five five, and it runs for everyone. He warned against seven seven seven. On a web server, that lets every account on the machine write into your files, the web server's own account too.
+Why can you type ls from any folder, but not rolls? Because bash looks for commands in the folders of PATH.
+
+```bash
+echo $PATH
+```
+
+slash user slash local slash bin is in that list and is empty on a fresh system. It is there for your own commands. He copied his script into it with sudo.
+
+```bash
+sudo cp rolls.sh /usr/local/bin/rolls
+ls -l /usr/local/bin/rolls
+rolls
+```
+
+Refused, exactly as in his class. The copy belongs to root, and only root has x. You fall under others, with read only.
+
+```bash
+sudo chmod 755 /usr/local/bin/rolls
+rolls
+```
+
+Seven five five, and it runs for everyone. He warned against seven seven seven. On a web server, that lets every account on the machine write into your files, the web server's own account too.
 
 **From a file to a command**
 
@@ -31,11 +90,27 @@ Why can you type ls from any folder, but not rolls? Because bash looks for comma
 
 ## How random is random
 
-A student asked where the numbers come from. He guessed the temperature of the processor. Let us test it. The same two numbers. RANDOM is a formula. Give it the same seed and the same sequence comes back.
+A student asked where the numbers come from. He guessed the temperature of the processor. Let us test it.
+
+```bash
+RANDOM=42; echo $RANDOM $RANDOM
+RANDOM=42; echo $RANDOM $RANDOM
+```
+
+The same two numbers. RANDOM is a formula. Give it the same seed and the same sequence comes back.
+
+> **$RANDOM is a formula, not a thermometer**  
+> A number from 0 to 32767. Give it the same seed and the same numbers come back. Fine for a game, never for a password or a key.
 
 ## Scripts and programs
 
-He also opened files in slash user slash bin with nano and found strange symbols. Those are compiled programs, made for the processor, not for people. Do not save anything there. Some files there are scripts, though. Look at the first line of debconf. Perl reads it. His notes called slash user slash bin slash perl a Perl script. It is the other way round. perl is the compiled program that reads Perl scripts.
+He also opened files in slash user slash bin with nano and found strange symbols. Those are compiled programs, made for the processor, not for people. Do not save anything there. Some files there are scripts, though. Look at the first line of debconf.
+
+```bash
+head -1 /usr/bin/debconf
+```
+
+Perl reads it. His notes called slash user slash bin slash perl a Perl script. It is the other way round. perl is the compiled program that reads Perl scripts.
 
 **Script or program?**
 
@@ -51,17 +126,14 @@ To look inside a compiled program, he named Ghidra, a reverse engineering tool f
 
 Your own scripts can do serious work. Here is one investigators rely on.
 
-## Your turn
+> **Investigators carry a script that saves the state of a machine in one go**  
+> It writes the time in UTC, who is logged in, the processes and the connections into a case folder, then a sha256sum of every file, so nobody can change them unseen later.
 
-Now it is up to you. Write the script, run it three ways, put it in PATH, and test the random numbers.
-
-A short check. After sudo cp, the copy shows r w x, r, r, owned by root. Can you run it?
-
-You cannot. Only the owner has x. And RANDOM equals forty two, then two numbers, twice. What do you see?
-
-The same numbers both times. Write it, allow it, put it in PATH. Next, the tools that work on text.
+Write it, allow it, put it in PATH. Next, the tools that work on text.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write rolls.sh in nano and run it with bash.
 2. Make it executable and run it with ./rolls.sh.
@@ -73,6 +145,10 @@ The same numbers both times. Write it, allow it, put it in PATH. Next, the tools
 
 1. After sudo cp, the copy shows this. You are not root. Can you run it?
 
+   ```
+   -rwxr--r-- root root
+   ```
+
    - yes, x is there
    - no, x is for the owner only
    - only with ./
@@ -81,6 +157,10 @@ The same numbers both times. Write it, allow it, put it in PATH. Next, the tools
    <details><summary>Answer</summary>no, x is for the owner only. The owner, root, has x. You fall under others, with r only. 755 fixes it.</details>
 
 2. You run this line twice in a row. What do you see?
+
+   ```
+   RANDOM=42; echo $RANDOM
+   ```
 
    - two different numbers
    - the same number twice
@@ -92,3 +172,7 @@ The same numbers both times. Write it, allow it, put it in PATH. Next, the tools
 ## Sources
 
 - bash manual: RANDOM; man chmod; Ghidra README (github.com/NationalSecurityAgency/ghidra)
+
+---
+
+Previous: [3.4 Case, loops and functions](../../module-3-software-and-scripts/3-04-case-loops-functions/) · Next: [3.6 Text tools](../../module-3-software-and-scripts/3-06-text-tools/)

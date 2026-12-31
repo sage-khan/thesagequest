@@ -2,7 +2,7 @@
 
 *Ten small commands that tell you where you are, who you are and what your machine is doing*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## What draws the screen
 
@@ -147,17 +147,14 @@ The name and what it does. Then every option, the short form with one dash and t
 
 The same commands serve an investigator, who has to prove later which machine they looked at.
 
-## Your turn
+> **An examiner writes down the hardware before touching anything else**  
+> Memory, disks, and the make and serial number of the machine. sudo dmidecode -t system reads them from the firmware, so the notes prove which machine was examined.
 
-Now it is up to you. Is your machine busy? Find your kernel version and the code name. Check memory and disk. Stop a sleep with Ctrl C, and run a command again from history.
-
-A short check. Uptime shows zero point five, one point two, two point four. What is happening?
-
-The load is going down. The first number is the last minute, and it is the smallest. And which command shows the free space on the disks?
-
-d f -h. Free shows memory. When you are lost, ask the machine, and read the manual. In the next lesson we walk through the folders of Linux.
+When you are lost, ask the machine, and read the manual. In the next lesson we walk through the folders of Linux.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Run uptime and nproc. Is your machine busy?
 2. Find your kernel version and the code name of your distribution.
@@ -190,3 +187,7 @@ d f -h. Free shows memory. When you are lost, ask the machine, and read the manu
 - man uptime (load averages for the past 1, 5 and 15 minutes)
 - man uname, man free, man df, man lsb_release, man bash (history, !n)
 - man man
+
+---
+
+Previous: [1.3 Root, sudo and packages](../../module-1-meeting-linux/1-03-root-sudo-packages/) · Next: [1.5 The tree of folders](../../module-1-meeting-linux/1-05-the-tree-of-folders/)

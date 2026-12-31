@@ -2,13 +2,14 @@
 
 *Who logged in, what ran, what changed*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 11](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Logs as evidence
 
-This lesson is about logs on Linux.
+This lesson is about logs on Linux. The work starts before any incident.
 
-The work starts before any incident.
+> **Decide what to log, and for how long, before anything happens**  
+> Rahim: the incident team should help write the logging policy, because they know which logs answer which questions.
 
 Rahim listed what makes logs hold up later.
 
@@ -24,6 +25,9 @@ Rahim listed what makes logs hold up later.
 
 And one warning.
 
+> **Logs on a broken-into machine may have been changed. Copy them off early, and hash the copies**  
+> Keep a chain of custody for each copy, as for any evidence. Lesson 10.2. Sending logs to another machine as they are written is better still: lesson 11.5.
+
 Here is where to look on Ubuntu.
 
 **Where to look on Ubuntu**
@@ -38,6 +42,9 @@ Here is where to look on Ubuntu.
 ## Our own tracks
 
 Now we make some tracks to find.
+
+> **On the lab machine we break in a little ourselves, then look for our own tracks**  
+> Wrong sudo passwords, a new user, a scheduled job, and a new service that starts at boot.
 
 First, the failed attempts.
 
@@ -77,6 +84,9 @@ And everything that changed.
 
 Remember these three.
 
+> **A new user, a scheduled job and a service are three easy ways back in**  
+> Check all three on every machine you investigate. Lessons 4.7 and 5.4.
+
 Who logged in? On this Ubuntu, the old tool for that is not even installed, so auth.log is where the sign-ins are.
 
 ![last is not installed on this Ubuntu. The package wtmpdb provides it.](images/logs-06-last.png)
@@ -95,17 +105,11 @@ And clean up.
 
 *User, job and service removed, and sudo locked.*
 
-## Your turn
-
-Now make your own tracks, and find them.
-
-A short check. Where does Ubuntu record each command run with sudo?
-
-In auth.log, in slash var slash log. Why copy logs off a broken-into machine early?
-
-Because the intruder may change or delete them. Mark the time, follow the tracks, copy the logs off. Next, Windows event logs, read on Linux.
+Mark the time, follow the tracks, copy the logs off. Next, Windows event logs, read on Linux.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Touch a marker file, then add a user, a cron job and a service.
 2. Find each one in auth.log, the journal, and with find -newer.
@@ -135,3 +139,7 @@ Because the intruder may change or delete them. Mark the time, follow the tracks
 
 - journalctl, sudo, useradd and find manual pages
 - Rahim's incident response programme, session 3.4
+
+---
+
+Previous: [11.2 Network traces of an incident](../../module-11-networks-and-logs/11-02-network-traces/) · Next: [11.4 Windows event logs, read on Linux](../../module-11-networks-and-logs/11-04-windows-event-logs/)

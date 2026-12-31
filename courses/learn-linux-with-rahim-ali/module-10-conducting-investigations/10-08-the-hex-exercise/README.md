@@ -2,13 +2,14 @@
 
 *A book inside a disk, and a change no clock shows*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why bytes
 
-Rahim set this lesson as an exercise.
+Rahim set this lesson as an exercise. The point of it is simple.
 
-The point of it is simple.
+> **Tools show you files. The disk holds bytes. Learn to read the bytes yourself**  
+> Rahim set this as an exercise. This is our version of it, done step by step.
 
 ## A book inside a disk
 
@@ -41,7 +42,13 @@ Then where it ends, and prove it.
 
 The hash settles it.
 
+> **Same hash: the range holds exactly the book, byte for byte**  
+> Without the hash, a range is only a claim.
+
 Write the answer the way Rahim asked.
+
+> **Write a range as its first and last byte, both counted**  
+> Rahim's form: 0x10-0x1f,0x30-0x4b. A file in pieces needs one range for each piece.
 
 ## Hidden bytes and a quiet change
 
@@ -60,6 +67,9 @@ First, a sentence where no file points.
 *Searching every file finds nothing. Searching the image finds it, 7 MiB in.*
 
 Remember this.
+
+> **Unused space is not empty space**  
+> Lesson 10.7: deleted files, slack, and anything written there on purpose.
 
 Now the note, written before we start.
 
@@ -81,7 +91,13 @@ And again after the change.
 
 This is the lesson.
 
+> **The time did not change. The hash did**  
+> A file's time is written by the system, and only when the system is asked. A hash taken earlier is what shows the change. Lesson 10.3.
+
 And this is the rule.
+
+> **On evidence you never do this. You do it here to know what to look for**  
+> A change like this is invisible without a hash recorded before it.
 
 Then we clean up.
 
@@ -89,17 +105,11 @@ Then we clean up.
 
 *The image removed, and sudo locked.*
 
-## Your turn
-
-Now do the exercise yourself.
-
-A short check. How do you prove a range holds the whole book?
-
-The hash of those bytes matches the book's hash. A note was changed in the image. What shows it?
-
-A hash of the image taken before. Trust the bytes and the hash, not the clock. Next, memory.
+Trust the bytes and the hash, not the clock. Next, memory.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make your own image with a text from the public domain, and give its byte range with a hash as proof.
 2. Write a sentence into unused space and find it again.
@@ -129,3 +139,7 @@ A hash of the image taken before. Trust the bytes and the hash, not the clock. N
 
 - Rahim's digital forensics exercise on disk images and hex
 - GNU General Public License v3, as shipped in Ubuntu
+
+---
+
+Previous: [10.7 File systems by hand](../../module-10-conducting-investigations/10-07-file-systems-by-hand/) · Next: [10.9 Memory](../../module-10-conducting-investigations/10-09-memory/)

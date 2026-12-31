@@ -2,13 +2,14 @@
 
 *Hash, copy, hash again*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why a copy
 
-Evidence is examined on a copy, never on the original.
+Evidence is examined on a copy, never on the original. And the copy must be proven identical.
 
-And the copy must be proven identical.
+> **We never examine the original. We examine a copy that is proven identical**  
+> Rahim taught it with FTK Imager on Windows. On Linux the same steps take a few commands.
 
 These were Rahim's steps.
 
@@ -21,6 +22,9 @@ These were Rahim's steps.
 5. All three must match. Write them down.
 
 The first step needs a tool of its own.
+
+> **A write-blocker lets the computer read a disk and never write to it**  
+> NIST SP 800-86: hardware blockers are the surest; software ones depend on the system they run on.
 
 ## Copying with dd
 
@@ -50,6 +54,9 @@ Copy it.
 
 Two options matter here.
 
+> **noerror keeps going past a bad block. sync fills the gap with zeros, so every later byte stays in its place**  
+> From the dd manual, which also says that for failing disks, tools such as GNU ddrescue save more.
+
 Then hash the copy.
 
 ![The hash after, and the hash before. Every character matches.](images/image-04-posthash.png)
@@ -59,6 +66,9 @@ Then hash the copy.
 ## Copying with ddrescue
 
 Disks that fail need a gentler tool.
+
+> **For a failing disk, GNU ddrescue copies the good parts first, then goes back for the rest**  
+> Its mapfile records what was read. Stop it, start it again, and it carries on from there.
 
 Here it is.
 
@@ -77,6 +87,9 @@ And the result.
 *Two tools, two images, one hash.*
 
 One warning from its manual.
+
+> **Never copy a disk that is mounted read-write. Better: not mounted at all**  
+> The ddrescue manual's own warning. A mounted file system keeps changing under the copy.
 
 ## Opening the image
 
@@ -126,17 +139,11 @@ Then we clean up.
 
 *Everything removed again, and sudo locked.*
 
-## Your turn
-
-Now make your own image.
-
-A short check. How do you prove the image is identical?
-
-The same hash, before and after. Which tool copies the good parts of a failing disk first?
-
-For damaged disks, ddrescue is the tool to use. Hash, copy, hash again, and write it down. Next, first steps of malware analysis.
+Hash, copy, hash again, and write it down. Next, first steps of malware analysis.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make a small disk file with a file system, as in the lesson.
 2. Attach it read-only, hash it, image it with dd and with ddrescue.
@@ -169,3 +176,7 @@ For damaged disks, ddrescue is the tool to use. Hash, copy, hash again, and writ
 - GNU ddrescue manual
 - losetup(8), blockdev(8), Ubuntu
 - Rahim's incident response programme, session 2.2 and the imaging practical
+
+---
+
+Previous: [10.2 What disappears first](../../module-10-conducting-investigations/10-02-what-disappears-first/) · Next: [10.4 First steps of malware analysis](../../module-10-conducting-investigations/10-04-first-steps-of-malware-analysis/)

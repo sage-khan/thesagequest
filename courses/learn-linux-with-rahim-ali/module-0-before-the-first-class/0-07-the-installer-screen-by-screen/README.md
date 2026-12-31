@@ -2,11 +2,14 @@
 
 *Every question it asks, and a good answer*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The idea
 
 Many people are afraid of this step. They think that one wrong click will erase the computer. So let us begin with the good news. Nothing is written to your disk until you press install on the last page. Before that, the installer only asks questions, and you can go back as often as you like.
+
+> **Nothing is written to your disk until you press Install on the last page**  
+> Until then the Back button is free. Go back as often as you like.
 
 ## The first pages
 
@@ -98,19 +101,26 @@ Scroll down. Every part of every disk is listed. Unchanged means that it stays a
 
 *Now it works alone. Leave the stick in until it asks you to remove it.*
 
+## The clock
+
+The time zone from the installer comes back much later in this course. Every line in every log takes its time from this clock.
+
+> **Every log line takes its time from this clock**  
+> A wrong time zone, or a clock that drifts, moves every event by minutes or hours. Investigators check the clock before they trust a timeline.
+
+After the installation, timedatectl shows the same moment twice, as local time and as universal time.
+
+![The same moment, as local time and as UTC. The time zone chosen in the installer.](images/time-01-tdc.png)
+
+*The same moment, as local time and as UTC. The time zone chosen in the installer.*
+
+Here is the zone you chose. When an investigator lines up events from several computers, a wrong zone shifts them by hours, so look at it once now.
+
+So read the last page to its end, and then press install. In the next lesson we open the page that we have skipped, and look at how a disk is divided.
+
 ## Your turn
 
-Now I want you to try it, and this exercise is safe. Go through all the pages up to the last one. Find the word unchanged. Then press back three times, and close the installer.
-
-## Check yourself
-
-From which moment on is your disk changed?
-
-From the moment you press install on the last page. Not earlier. And why did we test the keyboard?
-
-Because on another layout the signs lie in other places, and then your password is not the one you think. So read the last page to its end, and then press install. In the next lesson we open the page that we have skipped, and look at how a disk is divided.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Start the installer, or a virtual machine with the Ubuntu image.
 2. Go forward page by page, up to Ready to install.
@@ -141,3 +151,9 @@ Because on another layout the signs lie in other places, and then your password 
 - Ubuntu documentation: Install Ubuntu Desktop
 - Ubuntu 26.04 release notes
 - the installer itself, version 26.04.1
+- NIST SP 800-86, section 4.2.3
+- man timedatectl
+
+---
+
+Previous: [0.6 Starting from the stick](../../module-0-before-the-first-class/0-06-starting-from-the-stick/) · Next: [0.8 How a disk is divided](../../module-0-before-the-first-class/0-08-how-a-disk-is-divided/)

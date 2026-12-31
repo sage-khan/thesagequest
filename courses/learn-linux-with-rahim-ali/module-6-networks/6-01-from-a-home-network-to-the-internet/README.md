@@ -2,13 +2,11 @@
 
 *LAN and WAN, private addresses, VLANs, a DMZ and a VPN*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Networks by size
 
-Rahim's outline for this week starts with the internet protocol. First, where our machine sits.
-
-Networks have names by their size.
+Rahim's outline for this week starts with the internet protocol. First, where our machine sits. Networks have names by their size.
 
 **Networks by size**
 
@@ -40,6 +38,9 @@ Here is the address of our machine.
 
 It starts with ten, so it is private.
 
+> **10.0.2.15 is a private address. Nobody on the internet can reach it directly**  
+> Three blocks are kept for private networks: 10/8, 172.16/12 and 192.168/16 (RFC 1918). The router swaps them for its public address with NAT.
+
 Where do packets go? Everything that is not local goes to the router.
 
 ![default: everything else goes to the router, 10.0.2.2. Our own LAN, 10.0.2.0/24, reached directly.](images/nets-01-addr.png)
@@ -53,6 +54,9 @@ Machines on our own network are reached directly. The router answers.
 *The router answers. And through it, a web site on the internet.*
 
 And through it we reach a web site. So our lab is a small home network.
+
+> **Our lab machine sits in a small home network of its own**  
+> QEMU plays the router: firewall and DHCP at 10.0.2.2, DNS at 10.0.2.3. Nothing gets in from outside, and ping goes no further than the router, unless the host allows ping sockets.
 
 ## From home to the office
 
@@ -76,17 +80,11 @@ The tag is the 802.1Q standard. It appears next to the card it belongs to. Then 
 
 *The new interface rides on enp0s3.*
 
-## Your turn
-
-Now look at your own network.
-
-A short check. Which of these addresses is private?
-
-One nine two one six eight, one of the three private blocks. Where does a company put its public web server?
-
-In the DMZ, behind the firewall and apart from the LAN. The LAN inside, the WAN outside, a firewall between them, and the VPN to come in. Next, addresses, ports and packets.
+The LAN inside, the WAN outside, a firewall between them, and the VPN to come in. Next, addresses, ports and packets.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Find your address, your router and your own LAN with ip -br addr and ip route.
 2. Check whether your address is in one of the three private blocks.
@@ -119,3 +117,7 @@ In the DMZ, behind the firewall and apart from the LAN. The LAN inside, the WAN 
 - ip-link(8); QEMU documentation: network emulation
 - NIST SP 800-41r1: firewalls and firewall policy
 - NIST SP 800-77r1: guide to IPsec VPNs
+
+---
+
+Previous: [5.10 Names and addresses: DNS and DHCP](../../module-5-desktops-sources-and-remote-work/5-10-names-and-addresses/) · Next: [6.2 Addresses, ports, packets](../../module-6-networks/6-02-addresses-ports-packets/)

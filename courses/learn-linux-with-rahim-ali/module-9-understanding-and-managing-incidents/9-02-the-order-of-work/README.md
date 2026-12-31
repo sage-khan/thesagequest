@@ -2,15 +2,19 @@
 
 *NIST, SANS and CSF 2.0 side by side*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 9](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## One path for every incident
 
-Incidents differ, but the work follows an order.
+Incidents differ, but the work follows an order. Every incident follows the same general path.
 
-Every incident follows the same general path.
+> **Every incident follows the same path: noticed, analysed, contained, brought back to normal, and learned from**  
+> It starts the first time someone sees a sign: an alert from a tool, or a call from outside.
 
 And Rahim warned against making it up as you go.
+
+> **Rahim: a plan made during the incident can destroy the evidence**  
+> Without agreed steps, people guess, and guesses reboot machines and wipe logs. The plan is written before.
 
 ## Three ways to name the steps
 
@@ -27,7 +31,13 @@ In 2012, NIST described four phases.
 
 In the same year, a handbook by SANS used six steps.
 
+> **SANS divides the same work into six phases**  
+> Patrick Kral's Incident Handler's Handbook, 2012. Many teams use it. The names differ, the work does not.
+
 A small correction to his slides.
+
+> **His playbook slide listed eradication twice and left out recovery**  
+> Removing the cause is not the end. Recovery brings systems back, and then checks that they stay clean.
 
 In 2025, NIST redrew the picture with the six functions of its Cybersecurity Framework.
 
@@ -54,6 +64,9 @@ NIST also shows how the old phases fit the new functions.
 | post-incident activity | improvement, within Identify |
 
 Why the change?
+
+> **NIST redrew the picture because recovery now takes weeks or months, not a day or two**  
+> So response is part of everyday risk management, and a lesson is shared as soon as it is learned, not after the end.
 
 ## Plan, people and playbook
 
@@ -92,19 +105,19 @@ And these people take part.
 
 One more thing about playbooks.
 
+> **A playbook is a guide, not a cage**  
+> Rahim's point: the team may go beyond it when the incident needs it, and the playbook is updated after each use.
+
 You have already written one.
 
-## Your turn
+> **The print shop's playbook from lesson 8.6 fits on one page**  
+> Write the time, decide fault or incident, copy the logs, contain, restore from a checked backup, report.
 
-Now map your playbook to the framework.
-
-A short check. Which functions make up incident response itself?
-
-Detect, Respond and Recover. Which document holds the steps for one kind of incident?
-
-The playbook. The order of work is decided before the incident, not during it. Next comes managing an incident.
+The order of work is decided before the incident, not during it. Next comes managing an incident.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Take the playbook of lesson 8.6 and mark each line with its CSF 2.0 function.
 2. Find the one function it does not cover, and write two lines for it.
@@ -135,3 +148,7 @@ The playbook. The order of work is decided before the incident, not during it. N
 - NIST SP 800-61 Rev. 2 (2012) and Rev. 3 (April 2025), Table 1
 - NIST Cybersecurity Framework 2.0, CSWP 29 (26 February 2024)
 - SANS Incident Handler's Handbook, P. Kral (2012)
+
+---
+
+Previous: [9.1 What an incident is](../../module-9-understanding-and-managing-incidents/9-01-what-an-incident-is/) · Next: [9.3 Managing an incident](../../module-9-understanding-and-managing-incidents/9-03-managing-an-incident/)

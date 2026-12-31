@@ -2,11 +2,14 @@
 
 *The account that can do anything, how to borrow its power for one command, and where programs come from*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The account that can do anything
 
 Every Linux system has one account that can do everything. It is called root.
+
+> **Root can do anything, and never asks**  
+> Delete the wrong folder as root and it is gone. There is no undo and no question first.
 
 Root can delete any file, change any setting and stop any program. And it never asks you first. If you remove the wrong folder as root, it is gone, and there is no undo. That is why we do not work as root. We work as a normal user, and borrow the power of root only when we need it.
 
@@ -118,17 +121,11 @@ And there is the month. Four apt commands carry you a long way. Update, search, 
 | sudo apt install ncal | fetches the package and installs it |
 | sudo apt remove ncal | takes it off again |
 
-## Your turn
-
-Now it is up to you. Try Date and date. Try to open the folder of root, first without sudo, then with it. Update the lists and install ncal.
-
-A short check. When you type sudo apt install ncal, whose password does sudo want?
-
-Your own. Only users that the system trusts may use sudo. And what does sudo apt update install?
-
-Nothing. It only fetches the new lists. Upgrade installs the new versions. Borrow root for one command, never more. In the next lesson we look around our own system.
+Borrow root for one command, never more. In the next lesson we look around our own system.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Type Date with a capital D, then date. Read both answers.
 2. Try ls /root, then sudo ls /root.
@@ -162,3 +159,7 @@ Nothing. It only fetches the new lists. Upgrade installs the new versions. Borro
 - man apt
 - Ubuntu package ncal, packages.ubuntu.com/resolute/ncal
 - Debian packages use .deb, Red Hat .rpm
+
+---
+
+Previous: [1.2 Terminal and shell](../../module-1-meeting-linux/1-02-terminal-and-shell/) · Next: [1.4 Looking at your own system](../../module-1-meeting-linux/1-04-looking-at-your-system/)

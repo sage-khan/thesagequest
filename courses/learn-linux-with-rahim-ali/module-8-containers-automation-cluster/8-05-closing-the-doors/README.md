@@ -2,13 +2,14 @@
 
 *Firewall, bans, sudo rules, AppArmor and an audit trail*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 8](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Before you touch anything
 
-This lesson changes the files a system trusts most.
+This lesson changes the files a system trusts most. So first, Rahim's rule.
 
-So first, Rahim's rule.
+> **Rahim: always copy a config file before you change it**  
+> If things go south, you go back. Every step in this lesson changes a file the system trusts.
 
 ## The firewall and the bans
 
@@ -38,6 +39,9 @@ It reads the log and acts on it. The bans it makes show up in this list.
 
 And one check is worth making on every server.
 
+> **Installed is not the same as working. Check that the jail is on**  
+> In the case study at the end of this course, fail2ban was installed and never switched on for SSH. fail2ban-client status sshd answers in one line.
+
 ## Who may use sudo
 
 Now a sudo rule for an automation account. First, a mistake.
@@ -47,6 +51,9 @@ Now a sudo rule for an automation account. First, a mistake.
 *One missing colon. visudo refuses it.*
 
 That check matters.
+
+> **A broken sudo rule can lock every admin out. Check it with visudo first**  
+> His class made the file with touch and edited it directly. visudo -cf checks a file before it goes in.
 
 Fixed, and checked again.
 
@@ -68,9 +75,18 @@ Does it work? Rename it, and ask again.
 
 This is written in the manual.
 
+> **sudo skips files in sudoers.d whose names contain a dot**  
+> So editor backups never become rules. It also means a rule named .conf never works, and nothing warns you.
+
 And keep the rule narrow.
 
+> **Give a tool account one command, not all of them**  
+> NOPASSWD: ALL for an automation user is a root password nobody has to type. MITRE ATT&CK names that rule as a weak setting attackers abuse.
+
 One more correction from his notes.
+
+> **His notes said 755 for everything on deployment. Folders 755, files 644**  
+> 755 on a file makes it a program anyone may run. Lesson 7.4 showed the defaults.
 
 ## Fences and a trail
 
@@ -103,6 +119,9 @@ We add a user, and ask the audit log.
 
 One field matters most.
 
+> **auid is the account that logged in. It stays the same through sudo**  
+> That is what makes the audit log useful after an incident: sudo changes uid, not auid.
+
 And keep the system updated.
 
 ![Updates waiting, and automatic security updates on.](images/doors-12-updates.png)
@@ -125,17 +144,11 @@ In our lab, we removed it all again.
 
 *All removed again, sudo locked.*
 
-## Your turn
-
-Now close the doors on a machine of your own.
-
-A short check. You save a sudo rule as web dot conf. What happens?
-
-sudo skips that file, because the name has a dot. Which field shows who logged in, even after sudo?
-
-It is the auid field, which keeps the login user. Close what you do not need, check what you closed, and keep a trail. Next, the final project.
+Close what you do not need, check what you closed, and keep a trail. Next, the final project.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Turn on ufw with SSH limited, and read the rules back.
 2. Write a sudo rule for one command, check it with visudo -cf, install it with mode 0440.
@@ -166,3 +179,7 @@ It is the auid field, which keeps the login user. Close what you do not need, ch
 - ufw(8), jail.conf(5), fail2ban-client(1), auditctl(8), ausearch(8), aa-status(8), sudoers(5) and visudo(8), Ubuntu 26.04; sudo-rs sudoers(5)
 - Ubuntu Server documentation: AppArmor, firewalls
 - MITRE ATT&CK T1110, T1548.003, T1686
+
+---
+
+Previous: [8.4 Building a small cluster](../../module-8-containers-automation-cluster/8-04-building-a-small-cluster/) · Next: [8.6 The final project](../../module-8-containers-automation-cluster/8-06-the-final-project/)

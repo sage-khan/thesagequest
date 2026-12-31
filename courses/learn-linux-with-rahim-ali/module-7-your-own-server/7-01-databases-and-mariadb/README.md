@@ -2,13 +2,11 @@
 
 *Kinds of databases, a MariaDB server, and who may log in from where*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Kinds of databases
 
-Rahim began his database day with the kinds of databases.
-
-Three kinds came up in his class.
+Rahim began his database day with the kinds of databases. Three kinds came up in his class.
 
 **Kinds of databases from his class**
 
@@ -20,7 +18,13 @@ Three kinds came up in his class.
 
 Redis was his example of raw speed.
 
+> **Redis keeps its data in memory, so a lookup never waits for the disk**  
+> It can also save to disk. His example: checking logins against a user list held in memory.
+
 One correction to the list he gave.
+
+> **Hadoop is not a database. It spreads work on large data over many machines**  
+> Apache calls it a framework for distributed processing of large data sets.
 
 ## A MariaDB server
 
@@ -44,6 +48,9 @@ One line in its settings decides that.
 
 He made this point himself.
 
+> **Out of the box, only this machine can reach the database**  
+> As Rahim said in class. Opening it to the network is a choice you make in the configuration.
+
 ## The secure installation script
 
 Next, his class ran the secure installation script.
@@ -66,7 +73,13 @@ If you run it anyway, answer yes to keep root local.
 
 And read what it says after each answer. So why is it no longer needed?
 
+> **On Debian and Ubuntu, MariaDB starts secure. The script is no longer needed**  
+> Debian's README: it listens on localhost only, root logs in by Unix socket without a password, and there is no test database.
+
 One change to his class.
+
+> **Rahim let root in from outside for the exercise. Keep root local**  
+> Make a separate account for remote work, with only the rights it needs.
 
 ## Accounts by host
 
@@ -100,6 +113,9 @@ We made all three.
 
 Each with its own place. One detail to sharpen from his class.
 
+> **localhost means on this machine, and that includes an SSH session on it**  
+> Rahim said only someone at the machine itself. Anyone who logs in to the server counts too.
+
 For an investigator, one query matters here.
 
 ![Accounts that may come from any address.](images/db-11-anywhere.png)
@@ -107,6 +123,9 @@ For an investigator, one query matters here.
 *Accounts that may come from any address.*
 
 Here is why.
+
+> **After a break-in, look for accounts nobody remembers making**  
+> Creating an account is a known way to keep access (MITRE ATT&CK T1136). An account at '%' deserves a question.
 
 ## Passwords and files
 
@@ -123,6 +142,9 @@ The catch is the history.
 *And it stays in the history, readable.*
 
 So the rule is simple.
+
+> **Never type the password after -p**  
+> MariaDB's manual calls it insecure. His work notes hold such a line too; we do not show it. Investigators grep histories for it.
 
 Use an option file instead.
 
@@ -153,17 +175,11 @@ When we were done, we cleaned up.
 
 *Demo accounts gone, option file gone, sudo locked.*
 
-## Your turn
-
-Now in a virtual machine of your own.
-
-A short check. What does reader at localhost allow?
-
-Logins on this machine only. Where should a password go instead of after minus p?
-
-In an option file only you can read. Keep the database local, keep root local, and know every account. Next, the database exercise.
+Keep the database local, keep root local, and know every account. Next, the database exercise.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Install mariadb-server and check what it listens on with ss -tln.
 2. Log in with sudo mariadb and note your connection id.
@@ -198,3 +214,7 @@ In an option file only you can read. Keep the database local, keep root local, a
 - Ubuntu package list: mariadb-client-compat
 - Redis, Apache Cassandra and Apache Hadoop documentation
 - MITRE ATT&CK T1136 Create Account
+
+---
+
+Previous: [6.5 Watching traffic](../../module-6-networks/6-05-watching-traffic/) · Next: [7.2 The database exercise](../../module-7-your-own-server/7-02-the-database-exercise/)

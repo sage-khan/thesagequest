@@ -2,13 +2,14 @@
 
 *Normal first, then triage, a trail and the signs*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 9](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Normal first
 
-Managing an incident starts long before the incident.
+Managing an incident starts long before the incident. Rahim put it simply.
 
-Rahim put it simply.
+> **You can only see what is abnormal if you know what is normal**  
+> A user says the server is slow. Slow compared with what? Without a record of its usual speed, nobody can say.
 
 So four things must be in place.
 
@@ -27,6 +28,9 @@ A profile can be as plain as what top shows on a normal day.
 
 NIST adds one more.
 
+> **NIST adds one more: checksums of the important files, taken while they are known to be good**  
+> Lesson 0.2 checked a download with sha256sum. A changed sum later is a sign worth following.
+
 Then the logs, and how long they are kept.
 
 ![Logins and sudo go to auth.log. Nearly everything else to syslog.](images/svc-12-varlog.png)
@@ -39,17 +43,29 @@ Then the logs, and how long they are kept.
 
 Why keep them so long?
 
+> **Many incidents are found weeks or months later. The logs must still be there**  
+> NIST SP 800-61: older entries may show the first probing, or an earlier attack of the same kind.
+
 And the clocks.
 
 ![Kept in step over the network.](images/time-01-tdc.png)
 
 *Kept in step over the network.*
 
+> **Three logs that say 00:07:01 tell one story. Logs that say 00:07, 00:10 and 11:07 tell three**  
+> NIST's own example of why every clock follows the same time source.
+
 ## Triage and the trail
 
 Now a report comes in.
 
+> **A slow computer is a support case until there is a sign of more**  
+> Rahim's point: start with plain troubleshooting, as in lesson 8.3. Sending a security responder to every slow machine wastes the team.
+
 And one more question at the start.
+
+> **Ask how often it happens. If it is not happening now, set things up to catch it next time**  
+> A longer journal, a capture ready to start, a note of when the user saw it.
 
 From then on, every step goes into a trail.
 
@@ -62,15 +78,30 @@ From then on, every step goes into a trail.
 
 But collect with care.
 
+> **More data is not a better investigation**  
+> Too much of it buries the cause. Collect what answers the two questions: how bad, and how?
+
 ## Seeing the signs
 
 Tools help detect an attack.
 
+> **An intrusion detection system watches events and warns of attempts to get in**  
+> His slide wrote incident detection system. The standard name, in NIST's glossary, is intrusion detection system.
+
 People help more than you would think.
+
+> **The best sensor is often a person who says: this looks wrong**  
+> Rahim asked for users who are trained to notice and to report, not only for better tools.
 
 And whatever you collect follows the rules.
 
+> **Collect only what the policy allows, and keep it so that it can be proven unchanged**  
+> If it may go to court, its integrity has to be shown. Hashes, lesson 10.3, do that.
+
 NIST names two kinds of sign.
+
+> **A precursor says an attack may come. An indicator says one may have happened**  
+> NIST SP 800-61. A port scan is a precursor. A new account nobody made is an indicator.
 
 You have already met many of them.
 
@@ -86,7 +117,13 @@ You have already met many of them.
 
 The skill is putting them together.
 
+> **One sign proves little. Several, lined up in time, prove an attack**  
+> NIST calls it event correlation: the firewall has the address, the application has the user name, the host shows whether it worked.
+
 And then looking wider.
+
+> **Once you know one sign of the attack, look for it on every other machine**  
+> The same file name, hash or address. Lesson 8.2 ran one command on many machines at once.
 
 ## After the incident
 
@@ -103,17 +140,14 @@ When it is over, the team asks these questions.
 
 And keeps what it collected.
 
-## Your turn
+> **Everything collected is kept as the retention rule says, unless the case needs it longer**  
+> A legal case can require evidence to be kept beyond the usual time.
 
-Now write down what normal looks like on your machine.
-
-A short check. A user reports a slow laptop, nothing else. What comes first?
-
-Plain troubleshooting. A new account nobody created is a precursor, or an indicator?
-
-An indicator. Normal first, then the signs, then the trail they leave. Next, a breach that came through a supplier.
+Normal first, then the signs, then the trail they leave. Next, a breach that came through a supplier.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write the normal profile of your lab machine: uptime, load, top processes, listening ports.
 2. Find how long your system keeps auth.log, and where that is set.
@@ -144,3 +178,7 @@ An indicator. Normal first, then the signs, then the trail they leave. Next, a b
 - NIST SP 800-61 Rev. 2 (2012), sections 3.2.2, 3.2.4, 3.4.1
 - NIST glossary: intrusion detection system; indicators of compromise
 - Rahim's incident response programme, session 1.3
+
+---
+
+Previous: [9.2 The order of work](../../module-9-understanding-and-managing-incidents/9-02-the-order-of-work/) · Next: [9.4 A breach through a supplier](../../module-9-understanding-and-managing-incidents/9-04-a-breach-through-a-supplier/)

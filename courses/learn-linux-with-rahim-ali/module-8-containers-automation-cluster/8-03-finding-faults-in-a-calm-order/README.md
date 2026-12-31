@@ -2,15 +2,19 @@
 
 *Symptom, guess, test, fix, and write it down*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 8](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Like a doctor
 
-When something breaks, the hardest part is staying calm.
+When something breaks, the hardest part is staying calm. Rahim compared it to medicine.
 
-Rahim compared it to medicine.
+> **Rahim: troubleshoot like a doctor. Symptoms first, then a guess you can test**  
+> Ask what the patient feels, make the best guess, test it, and check. A guess you cannot test is not a step forward.
 
 And he kept coming back to one habit.
+
+> **The answer is usually written on the screen. Read the whole error**  
+> His own words in class: whatever your problem is, it is written right there.
 
 Put together, that gives an order to follow.
 
@@ -71,7 +75,13 @@ And the notes, written as we went.
 
 There were two causes, one behind the other.
 
+> **The cause was a chain: a missing folder, then a forgotten test server**  
+> Stopping at the first cause would have left the second one waiting. After a fix, test again.
+
 Now a harder question.
+
+> **Fault or incident? Ask whether someone made it happen on purpose**  
+> A forgotten test server is a fault. The same open port opened by a stranger is an incident, and the notes become evidence.
 
 And how serious is it?
 
@@ -86,7 +96,13 @@ And how serious is it?
 
 Rahim also told his class about a sudo bug.
 
+> **His class heard of a sudo bug from about a year before. It was in sudo, not the kernel**  
+> CVE-2021-3156, published 26 January 2021: any local user could become root. Fixed in sudo 1.9.5p2 and 1.8.32, released together that day.
+
 Which adds one more question to every check.
+
+> **So part of every check: is the system up to date?**  
+> apt list --upgradable shows what is waiting. Lesson 3.1 covers updates.
 
 In our lab, we removed it all again.
 
@@ -94,17 +110,11 @@ In our lab, we removed it all again.
 
 *Service, folder and notes gone, sudo locked.*
 
-## Your turn
-
-Now break and fix a service of your own.
-
-A short check. A service fails. What do you read first?
-
-Its status and its own log lines. Which command names the program holding a port?
-
-ss with the p option. Read the error, change one thing, test, and write it down. Next, building a small cluster.
+Read the error, change one thing, test, and write it down. Next, building a small cluster.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write a service with a missing working folder, start it, and find the cause from its log.
 2. Then take its port with another program, and find who holds it with ss -p.
@@ -135,3 +145,7 @@ ss with the p option. Read the error, change one thing, test, and write it down.
 - systemctl, systemd.service, journalctl and ss manual pages, Ubuntu 26.04
 - Qualys, 26 January 2021: CVE-2021-3156 heap-based overflow in sudo; sudo.ws advisory; NVD
 - NIST SP 800-61 Rev. 2 (2012), Table 3-2; NIST SP 800-61 Rev. 3 (2025)
+
+---
+
+Previous: [8.2 Automation with Ansible](../../module-8-containers-automation-cluster/8-02-automation-with-ansible/) · Next: [8.4 Building a small cluster](../../module-8-containers-automation-cluster/8-04-building-a-small-cluster/)

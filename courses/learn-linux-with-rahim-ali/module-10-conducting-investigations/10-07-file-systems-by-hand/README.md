@@ -2,13 +2,14 @@
 
 *What deleting really does*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Clusters and FAT
 
-This lesson takes file systems apart by hand.
+This lesson takes file systems apart by hand. First, one word to get right.
 
-First, one word to get right.
+> **A file system records where each file is. It hands out space in clusters**  
+> A cluster is one or more sectors. Rahim kept repeating it: the sector belongs to the disk, the cluster to the file system.
 
 A FAT32 file system has three parts.
 
@@ -40,9 +41,18 @@ These fields matter most.
 
 One of them can matter in a case.
 
+> **The serial number is written when the drive is formatted. It can help tie a USB stick to a case**  
+> Rahim's point. The label is less reliable: it is easy to change.
+
 Next comes the table that gives FAT its name.
 
+> **The FAT is a chain: each cluster of a file points to the next**  
+> 0 means free. From 0x0FFFFFF8 up means the end of the file; FAT32 uses only 28 of the 32 bits.
+
 And files can be in pieces.
+
+> **The clusters of one file need not sit side by side**  
+> That is fragmentation. The chain still finds every piece, as long as it is intact.
 
 ## An entry, and deleting it
 
@@ -66,6 +76,9 @@ Thirty-two bytes, laid out like this.
 
 Now we delete the file.
 
+> **Deleting changes one byte of the name**  
+> The first letter becomes E5, and the file's clusters are marked free in the FAT. The data stays until something is written over it.
+
 And look again.
 
 ![After rm: E5 in place of the N. Everything else in the entry is still there. And the text of the file is still on the disk.](images/fs-02-deleted.png)
@@ -84,6 +97,9 @@ Rahim taught how to bring it back.
 
 One step needs care.
 
+> **The first letter is lost. Never present a guess as a fact**  
+> Rahim's warning: a wrong letter can change the meaning of a name, or bias the case.
+
 ## Slack
 
 A small file still takes a whole block.
@@ -94,9 +110,15 @@ A small file still takes a whole block.
 
 The rest has a name.
 
+> **The space between the end of a file and the end of its cluster is slack**  
+> Rahim's point: on a used disk, slack can still hold pieces of an older file, until it is written over.
+
 ## A lost partition table
 
 Now we lose the partition table.
+
+> **A lost partition table does not mean lost data**  
+> The table only says where partitions start. The file systems are still there, and they can be found.
 
 Wipe it.
 
@@ -138,6 +160,9 @@ And the copy can repair the original.
 
 NTFS works differently.
 
+> **In NTFS everything is a file, even the list of all files: the master file table, $MFT**  
+> Each record is usually 1,024 bytes and starts with FILE. A damaged record says BAAD.
+
 Here are its records.
 
 ![NTFS, at byte 3 of the boot sector. The first records of the MFT, 1,024 bytes apart, each starting with FILE.](images/fs-11-ntfs.png)
@@ -146,6 +171,9 @@ Here are its records.
 
 And deleting leaves them for a while.
 
+> **When a file is deleted, NTFS marks its record free. The record stays until it is reused**  
+> Microsoft's documentation. Rahim's slide said the record is zeroed; his own lecture 7 had it right.
+
 The ext4 file system has its own signature, and keeps names too.
 
 ![53 EF at byte 1080: ext4's signature, the first thing a recovery tool looks for. In angle brackets: note.txt, deleted, its name still in the folder.](images/fs-10-ext.png)
@@ -153,6 +181,9 @@ The ext4 file system has its own signature, and keeps names too.
 *53 EF at byte 1080: ext4's signature, the first thing a recovery tool looks for. In angle brackets: note.txt, deleted, its name still in the folder.*
 
 SSDs change all of this.
+
+> **TRIM tells an SSD which blocks are free. The drive can then erase them on its own**  
+> Bell and Boddington 2010 showed SSDs destroying recoverable data with no command from the computer.
 
 On Ubuntu, a systemd timer does that job.
 
@@ -177,17 +208,11 @@ Then we clean up.
 
 *The lab files removed, and sudo locked.*
 
-## Your turn
-
-Now take a file system apart yourself.
-
-A short check. What does FAT do to the name of a deleted file?
-
-It replaces the first byte with E5. How did we find the partition without a table?
-
-From the FAT32 signature in its boot sector. Deleting hides. Overwriting destroys, and so can an SSD on its own. Next, the hex exercise.
+Deleting hides. Overwriting destroys, and so can an SSD on its own. Next, the hex exercise.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make a FAT32 image, write two files and delete one. Find its entry with E5.
 2. Overwrite sector 0, then find the partition again and rebuild the table.
@@ -221,3 +246,7 @@ From the FAT32 signature in its boot sector. Deleting hides. Overwriting destroy
 - fstrim(8), Ubuntu
 - Bell and Boddington 2010, Journal of Digital Forensics, Security and Law 5(3)
 - Rahim's incident response programme, session 2.6, and digital forensics lecture 7
+
+---
+
+Previous: [10.6 The computer system for an investigator](../../module-10-conducting-investigations/10-06-the-computer-system-for-an-investigator/) · Next: [10.8 The hex exercise](../../module-10-conducting-investigations/10-08-the-hex-exercise/)

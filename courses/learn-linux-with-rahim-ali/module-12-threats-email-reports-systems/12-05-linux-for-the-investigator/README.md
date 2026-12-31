@@ -2,15 +2,19 @@
 
 *Where Linux keeps its evidence, and where you learned it*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## One page
 
-This lesson is about Linux, for the investigator.
+This lesson is about Linux, for the investigator. None of it is new.
 
-None of it is new.
+> **You have already met every place Linux keeps its evidence. Here they are on one page**  
+> Each row names the lesson to go back to.
 
 First, the order of work.
+
+> **Collect what disappears first: memory, connections, processes. Then the disk**  
+> Rahim's order, lesson 10.2. A reboot loses the first three.
 
 Who was on the machine.
 
@@ -72,17 +76,14 @@ And the files themselves.
 
 Whatever you run, keep the output.
 
-## Your turn
+> **Run every command on a copy where you can, and save each output with its hash**  
+> Lesson 12.3: the report is built from those files.
 
-Now put it in a script.
-
-A short check. Where would you look for a key that lets an attacker log in without a password?
-
-The authorized keys file, in the user's ssh folder. What do you collect first?
-
-Memory. Every lesson so far was also a lesson in where to look. Next, imaging a disk on Linux.
+Every lesson so far was also a lesson in where to look. Next, imaging a disk on Linux.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write a script that runs the commands from this lesson.
 2. It saves each output to its own file in a case folder, with the time in UTC.
@@ -112,3 +113,7 @@ Memory. Every lesson so far was also a lesson in where to look. Next, imaging a 
 
 - The lessons of this course, Modules 1 to 12
 - Rahim's incident response programme
+
+---
+
+Previous: [12.4 Windows for the investigator](../../module-12-threats-email-reports-systems/12-04-windows-for-the-investigator/) · Next: [13.1 Imaging a disk on Linux](../../module-13-forensics-and-the-final-case/13-01-imaging-a-disk-on-linux/)

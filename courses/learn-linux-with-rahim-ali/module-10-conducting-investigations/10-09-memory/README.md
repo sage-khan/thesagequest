@@ -2,13 +2,14 @@
 
 *What is in it, and how it is read*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## What memory holds
 
-This lesson is about memory.
+This lesson is about memory. Rahim had a picture for it.
 
-Rahim had a picture for it.
+> **RAM is the computer's kitchen table: everything in use is laid out on it**  
+> Rahim's picture. A disk is the cupboard; memory shows what was being done when you arrived.
 
 Here is what it can hold.
 
@@ -22,9 +23,15 @@ Here is what it can hold.
 
 But there is a cost.
 
+> **Capturing memory changes it. No two captures are the same**  
+> Rahim: you change evidence when you collect RAM. So write down what you ran, and when. Lesson 10.2: memory comes first.
+
 ## How memory works
 
 Memory is organised in pages.
+
+> **Memory is handed out in pages of 4 KB. Programs see virtual addresses; a capture holds physical ones**  
+> A tool has to translate one into the other, which is why it must know the system.
 
 And the processor runs in two modes.
 
@@ -76,6 +83,9 @@ Now capture the memory, and hash it.
 
 Then read it with Volatility.
 
+> **Volatility 3 reads memory captures. Most of its Linux plugins need a symbol table for the exact kernel**  
+> The table is built from the kernel's debugging symbols. On the day we checked, Ubuntu had published them only up to 7.0.0-44. Our lab runs 7.0.0-48.
+
 The first plugin works.
 
 ![banners needs no symbols. It finds which kernel was running.](images/mem-03-banner.png)
@@ -90,6 +100,9 @@ The second does not.
 
 That is a lesson in itself.
 
+> **Check that you can get the symbols before you depend on the tool**  
+> With them, Volatility lists processes, bash history and connections from the capture. Without them, you still have the bytes.
+
 The bytes still answer our question.
 
 ![The bytes are enough for this: the note is in the capture. Where it sits in the capture.](images/mem-05-grep.png)
@@ -98,23 +111,20 @@ The bytes still answer our question.
 
 One warning from building this lab. If you type the note itself into a search on the suspect machine, your search sits in memory too, and the capture finds your own words. So on the lab machine we searched with a pattern that matches the note but never spells it out.
 
+> **Search with a pattern that cannot find itself**  
+> What you type on the suspect machine sits in its memory too. 47[1]1 matches 4711, but the typed command never contains it.
+
 And the capture outlives the program.
 
 ![Stop the program, and the note is gone from the machine. Only the capture still has it.](images/mem-06-gone.png)
 
 *Stop the program, and the note is gone from the machine. Only the capture still has it.*
 
-## Your turn
-
-Now capture memory yourself.
-
-A short check. Why did the process list fail?
-
-That exact kernel had no symbol table. Where can memory survive on a machine that is already off?
-
-In the hibernation image, swap and crash dumps. Capture memory first, hash it, and know your tool's limits. This ends Part 10.
+Capture memory first, hash it, and know your tool's limits. This ends Part 10.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Start a program that holds a text only in memory.
 2. Capture the VM's memory from the host, and hash the capture.
@@ -148,3 +158,7 @@ In the hibernation image, swap and crash dumps. Capture memory first, hash it, a
 - Linux kernel documentation: swsusp
 - Ubuntu Server documentation: kernel crash dump
 - Rahim's incident response programme, session 2.7
+
+---
+
+Previous: [10.8 The hex exercise](../../module-10-conducting-investigations/10-08-the-hex-exercise/) · Next: [11.1 First-line response, as a role play](../../module-11-networks-and-logs/11-01-first-line-response-role-play/)

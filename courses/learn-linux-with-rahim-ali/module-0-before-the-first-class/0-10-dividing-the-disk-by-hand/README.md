@@ -2,7 +2,7 @@
 
 *Manual installation, Windows beside Linux, and the mistakes that cost people their files*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Before you begin
 
@@ -56,6 +56,9 @@ The slash is the only partition that you must make yourself. As soon as it is th
 
 One small tick needs your full attention. Format erases the partition. A new partition needs it. But an old home, or a Windows partition, must never have it.
 
+> **The tick under Format erases the partition**  
+> A new partition needs it. An old /home or a Windows partition must never have it.
+
 Then comes the last page. Read every line. The partition with your files must say unchanged.
 
 ![Read every line. Your own files must be on a line that says Unchanged.](images/man-22-review-end.png)
@@ -75,6 +78,9 @@ Do you want to keep Windows? Make a backup, and start Windows once more, to see 
 
 Turn BitLocker off and wait until the disk is fully decrypted. Keep the recovery key on paper. Turn off fast startup. With it, Windows does not shut down fully. It saves part of itself to the disk, and keeps the disk marked as in use. Then the installer offers to install alongside Windows. It takes the largest partition, and that can be the one with your photos. So look first. And if there is room for a second disk, give Linux its own. It is the calmest way.
 
+> **One disk for Windows, one for Linux**  
+> If your computer has room for a second disk, this is the calmest way. Neither system stands on the other one's floor.
+
 ## The mistakes
 
 These are the mistakes that cost people their files. Erase disk does not remove only the old Ubuntu. It removes everything.
@@ -91,19 +97,19 @@ These are the mistakes that cost people their files. Erase disk does not remove 
 
 The first disk in the list is not always yours. Compare the size. A new partition table is only for an empty disk. To use your old home again, set its mount point and leave format empty. And after install, there is no way back.
 
-## Your turn
+## The wrong disk
 
-Now I want you to take a virtual machine, because there you can be wrong as often as you like. Choose manual, set the boot loader, make a slash and a home. Read the last page, and press back.
+Investigators fear the same mistake. If they mix up the two disks during a copy, the copy goes onto the evidence, and the evidence is gone. So before anything is written, they ask lsblk for the model and the serial number of each disk, and they write both into their notes.
 
-## Check yourself
+![Model and serial number. They go into the notes before anything is written.](images/thread-01-ident.png)
 
-You install again, and you want to keep the files in home. What do you do with that partition?
+*Model and serial number. They go into the notes before anything is written.*
 
-You set the mount point, and you leave format empty. And here? Your laptop has five hundred gigabytes. So what is sda here?
-
-Most likely your stick. The size tells you. The size first, then the tick, then the last page. Three looks, and your files are safe.
+The size first, then the tick, then the last page. Three looks, and your files are safe.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. In a virtual machine, choose Manual installation.
 2. Set the boot loader device and watch the EFI partition appear.
@@ -137,3 +143,9 @@ Most likely your stick. The size tells you. The size first, then the tick, then 
 - Ubuntu documentation: Advanced disk setup
 - Microsoft: Fast startup, BitLocker
 - the installer itself, version 26.04.1
+- NIST SP 800-86, section 4.2.2
+- man lsblk
+
+---
+
+Previous: [0.9 Normal, LVM, encrypted or ZFS](../../module-0-before-the-first-class/0-09-normal-lvm-encrypted-or-zfs/) · Next: [0.11 The first ten minutes](../../module-0-before-the-first-class/0-11-the-first-ten-minutes/)

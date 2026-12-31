@@ -2,11 +2,22 @@
 
 *A whole computer inside your computer, and why the kernel matters*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+cd
+```
 
 ## Getting the image
 
 Before a virtual machine, you need an image of the system to install. Rahim downloaded his with wget. You give it the link, and the file arrives in the folder you are in.
+
+> **wget, then the link: the file lands in this folder**  
+> Faster than the browser for a direct link. Only from sites you trust, and check the checksum afterwards, as in the lesson on downloading Ubuntu.
 
 ## The words
 
@@ -27,7 +38,14 @@ Between them sits the hypervisor. On Linux that is KVM, inside the kernel itself
 
 ## Can your processor do it
 
-The first check he asked for was the processor. Hardware virtualization shows as a flag, v m x on Intel, s v m on AMD. Forty eight threads, all with s v m. This is an AMD processor. A count of zero means it is switched off in the firmware, or missing.
+The first check he asked for was the processor. Hardware virtualization shows as a flag, v m x on Intel, s v m on AMD.
+
+```bash
+grep -cE 'vmx|svm' /proc/cpuinfo
+grep -m1 -oE 'vmx|svm' /proc/cpuinfo
+```
+
+Forty eight threads, all with s v m. This is an AMD processor. A count of zero means it is switched off in the firmware, or missing.
 
 **Can this processor do it?**
 
@@ -38,6 +56,10 @@ The first check he asked for was the processor. Hardware virtualization shows as
 | count 0 | switched off in the firmware, or not there |
 
 And the kernel has KVM loaded, with its AMD part.
+
+```bash
+grep -o '^kvm[a-z_]*' /proc/modules
+```
 
 ## KVM and the others
 
@@ -54,11 +76,21 @@ In class he said KVM felt closest to the bare machine, and that fits its design.
 
 ## Containers
 
-Above virtual machines he placed containers, Docker and the like, working at the level of processes. Here is a fact that shows the difference. The desk you are watching is a container. The files say Ubuntu twenty six oh four. The kernel is six point eight, the kernel of the host underneath. A container shares the host's kernel.
+Above virtual machines he placed containers, Docker and the like, working at the level of processes. Here is a fact that shows the difference. The desk you are watching is a container.
+
+```bash
+grep PRETTY /etc/os-release
+uname -r
+```
+
+The files say Ubuntu twenty six oh four. The kernel is six point eight, the kernel of the host underneath. A container shares the host's kernel.
 
 ![vmct](images/vmct-3.png)
 
 Side by side. A virtual machine stacks a whole computer on the host, with its own kernel. A container keeps only its own files and programs, and borrows the host's kernel. That is why a container starts in a second, and why a virtual machine is the safer place for anything you do not trust.
+
+> **A container shares the host's kernel. A VM brings its own**  
+> That is why containers start in a second and use little memory, and why a VM is the safer place for anything you do not trust.
 
 He also said containers cannot show a display, yet this desktop runs in a container. What a container lacks is hardware and a kernel of its own, so for malware, as he said, take a virtual machine.
 
@@ -80,17 +112,14 @@ His last point. Clicking through an installer forty times is no way to build for
 
 Virtual machines give investigators a gift. You can look at one without stepping inside.
 
-## Your turn
+> **A virtual machine can be captured from outside, memory and all**  
+> The host can save the guest's memory with virsh dump --memory-only and copy its disk, without logging in to it. Nothing inside the guest changes, though it pauses while its memory is written unless --live is given.
 
-Now it is up to you. Check your processor, look for KVM, compare the two versions, and open virt manager.
-
-A short check. Inside a container, uname shows the host's kernel. Think about why.
-
-Because a container shares the kernel of its host. And which of these is built on KVM?
-
-On Linux, the guests that virt manager runs. Host, guest, and a kernel in between. Next, kernel modules and drivers.
+Host, guest, and a kernel in between. Next, kernel modules and drivers.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Count the vmx or svm flags on your machine.
 2. Look for kvm in /proc/modules.
@@ -124,3 +153,7 @@ On Linux, the guests that virt manager runs. Host, guest, and a kernel in betwee
 - VirtualBox 6.1 changelog
 - Wikipedia: VMware ESXi (summary)
 - man virt-install
+
+---
+
+Previous: [3.10 A case study with real data](../../module-3-software-and-scripts/3-10-a-case-study-with-real-data/) · Next: [4.2 Kernel modules and drivers](../../module-4-hardware-and-start/4-02-kernel-modules-and-drivers/)

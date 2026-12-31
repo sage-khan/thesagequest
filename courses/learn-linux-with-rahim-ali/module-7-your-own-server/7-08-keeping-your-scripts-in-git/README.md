@@ -2,13 +2,14 @@
 
 *Every change saved, explained and easy to undo*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## From clone to your own work
 
-By now you have written many scripts. Here is how to keep them safe.
+By now you have written many scripts. Here is how to keep them safe. In class, git appeared only once.
 
-In class, git appeared only once.
+> **In class, git was how source arrived: git clone, from GitHub, GitLab or the company's own server**  
+> The same tool keeps your own work. Each saved state is a commit, with who, when and why.
 
 ## The first commits
 
@@ -19,6 +20,9 @@ Start with a folder of scripts.
 *git init starts a repository; the script is not tracked yet.*
 
 Before the first commit, tell git who you are.
+
+> **Tell git who you are once, with git config --global user.name and user.email**  
+> Every commit carries that name and address.
 
 After that, save the script's first version.
 
@@ -64,6 +68,9 @@ Look at the log. One search brings it back.
 
 That is worth remembering.
 
+> **Deleting a file does not remove it from the history**  
+> If a password was ever committed, change the password. Attackers search repositories for exactly this, MITRE ATT&CK T1552.001.
+
 And the same goes for the dates in a log.
 
 ![Made today, and both its dates say 2020.](images/git-07-date.png)
@@ -71,6 +78,9 @@ And the same goes for the dates in a log.
 *Made today, and both its dates say 2020.*
 
 So read them carefully.
+
+> **A git date is a claim, not proof**  
+> Name and date are whatever the committer set. Signed commits, and a server's own push log, say more.
 
 Better to keep such files out from the start.
 
@@ -84,17 +94,11 @@ In our lab, we removed it all again.
 
 *Repository, settings and git gone, sudo locked.*
 
-## Your turn
-
-Now in a virtual machine of your own.
-
-A short check. You deleted a file with a password in a new commit. Think about whether it is gone.
-
-Only from the folder. The history keeps it. What does a commit's date prove?
-
-Nothing on its own. A commit date can be set by hand. Commit small, say why, and keep secrets out. That ends Part 7.
+Commit small, say why, and keep secrets out. That ends Part 7.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Put the scripts from Part 3 in a folder and run git init.
 2. Commit them, change one, and read git diff and git log.
@@ -125,3 +129,7 @@ Nothing on its own. A commit date can be set by hand. Commit small, say why, and
 - Chacon and Straub, Pro Git, 2nd edition, git-scm.com/book
 - gitignore, git-commit and git-log manual pages, Ubuntu 26.04
 - MITRE ATT&CK T1552.001, Credentials In Files
+
+---
+
+Previous: [7.7 curl, wget and REST](../../module-7-your-own-server/7-07-curl-wget-and-rest/) · Next: [8.1 Containers and Kubernetes](../../module-8-containers-automation-cluster/8-01-containers-and-kubernetes/)

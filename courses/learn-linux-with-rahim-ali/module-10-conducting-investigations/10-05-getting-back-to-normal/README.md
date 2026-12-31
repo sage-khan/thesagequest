@@ -2,13 +2,11 @@
 
 *Contain, clean, recover, and wipe before reuse*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Evidence first
 
-Getting back to normal starts only when the evidence is safe.
-
-Rahim checked four things first.
+Getting back to normal starts only when the evidence is safe. Rahim checked four things first.
 
 **Before anything is cleaned, the evidence is safe**
 
@@ -33,6 +31,9 @@ Then the incident is contained. The NIST guide weighs six things.
 | how long it must last | four hours, two weeks, for good |
 
 And it asks you to decide them early.
+
+> **Decide these for each kind of incident before it happens**  
+> NIST asks for a written containment strategy per major incident type. Lesson 9.2's playbook is where it goes.
 
 Next comes eradication.
 
@@ -64,11 +65,20 @@ A restore is checked before it is trusted.
 
 And watching does not stop at the restore.
 
+> **A system that was broken into once is often attacked again**  
+> NIST SP 800-61 Rev. 2, 2012, withdrawn in April 2025. That is why closer logging and watching are part of recovery, not an extra.
+
 Big incidents are fixed in phases.
+
+> **Quick changes worth a lot come first. Long changes follow**  
+> NIST: days to weeks for the first phase; for large incidents, recovery may take months.
 
 ## Wiping the drive
 
 One step remains.
+
+> **Rahim's last step: wipe the evidence drive before it is used again**  
+> Old data from one case must never mix with the next. He did it in a Windows tool; Linux needs one command, and a check.
 
 NIST names three levels.
 
@@ -82,7 +92,13 @@ NIST names three levels.
 
 An old habit has changed.
 
+> **Many overwrite passes were once the habit. For clear on a hard disk, NIST asked for at least one pass**  
+> Revision 1 (2014): one pass of a fixed value such as zeros. Revision 2 (2025): runs of up to 39 passes belong to the past.
+
 And flash is different.
+
+> **On SSDs and USB sticks, overwriting cannot reach every cell**  
+> Spare cells and wear levelling hide old copies. Use the device's purge command, or destroy it.
 
 In the lab, we wipe a small drive.
 
@@ -98,17 +114,14 @@ And check it.
 
 The check is part of the job.
 
-## Your turn
+> **A wipe without a check is a hope. Verify, and write it down**  
+> NIST asks for a certificate per drive: make, model, serial number, method, tool and version, how it was checked, by whom, and the date.
 
-Now plan a recovery.
-
-A short check. Why not just overwrite an SSD?
-
-Spare cells and wear levelling hide old copies. After recovery, why log more closely for a while?
-
-Systems attacked once are often attacked again. Evidence first, then clean, restore, check, and wipe with proof. Next, the computer system as an investigator sees it.
+Evidence first, then clean, restore, check, and wipe with proof. Next, the computer system as an investigator sees it.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. For the print shop of lesson 8.6, write a containment choice using NIST's six criteria.
 2. Write the recovery steps, in order, with the lesson for each.
@@ -139,3 +152,7 @@ Systems attacked once are often attacked again. Evidence first, then clean, rest
 - NIST SP 800-61 Rev. 2 (2012), 3.3.1 and 3.3.4
 - NIST SP 800-88 Rev. 2, Guidelines for Media Sanitization (September 2025)
 - Rahim's incident response programme, session 2.4
+
+---
+
+Previous: [10.4 First steps of malware analysis](../../module-10-conducting-investigations/10-04-first-steps-of-malware-analysis/) · Next: [10.6 The computer system for an investigator](../../module-10-conducting-investigations/10-06-the-computer-system-for-an-investigator/)

@@ -2,15 +2,67 @@
 
 *Run one thing after another, or many at once*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+pkill -x sleep 2>/dev/null; cd; rm -rf backup
+```
 
 ## One after another
 
-So far we typed one command and waited. One line can hold several. A semicolon runs them in order, whatever happens. ls failed, and echo ran all the same. How does the shell know that ls failed? Every command leaves a number behind. Two means an error. A command that worked leaves zero. Every command ends with a number, and zero means it worked.
+So far we typed one command and waited. One line can hold several. A semicolon runs them in order, whatever happens.
+
+```bash
+ls /nosuch; echo after
+```
+
+ls failed, and echo ran all the same. How does the shell know that ls failed? Every command leaves a number behind.
+
+```bash
+ls /nosuch
+echo $?
+```
+
+Two means an error. A command that worked leaves zero.
+
+```bash
+ls / > /dev/null
+echo $?
+```
+
+Every command ends with a number, and zero means it worked.
+
+> **Every command ends with a number, and 0 means it worked**  
+> echo $? shows the number of the last command. && and || decide by it.
 
 ## Only if it worked
 
-Two ampersands read that number. The second command runs only if the first one worked. No after this time. Two bars do the opposite. The second runs only if the first failed. A chain stops at its first failure. Make a folder, copy a file into it, and say so, but only if each step worked. Rahim used it to install software. Update the list of packages, and install only when that worked.
+Two ampersands read that number. The second command runs only if the first one worked.
+
+```bash
+ls /nosuch && echo after
+```
+
+No after this time. Two bars do the opposite. The second runs only if the first failed.
+
+```bash
+ls /nosuch || echo "no such folder"
+```
+
+A chain stops at its first failure. Make a folder, copy a file into it, and say so, but only if each step worked.
+
+```bash
+mkdir -p backup && cp /etc/hostname backup/ && echo copied
+```
+
+Rahim used it to install software. Update the list of packages, and install only when that worked.
+
+> **sudo apt update && sudo apt install dbeaver-ce**  
+> From his notes. The install starts only when the update has worked.
 
 That makes four joins. The last one, a single ampersand, sends a command to run behind.
 
@@ -25,15 +77,68 @@ That makes four joins. The last one, a single ampersand, sends a command to run 
 
 ## Jobs
 
-Some tasks run for hours. Sleep waits a number of seconds, so it stands in for a long task here. Start two of them behind. Each gets a job number in brackets and a process number. jobs lists them. A job can be in one of these states.
+Some tasks run for hours. Sleep waits a number of seconds, so it stands in for a long task here. Start two of them behind.
+
+```bash
+sleep 300 &
+sleep 200 &
+```
+
+Each gets a job number in brackets and a process number. jobs lists them.
+
+```bash
+jobs
+```
+
+A job can be in one of these states.
 
 ![jobs](images/jobs-5.png)
 
-Now start one in front. The prompt does not come back. Control and Z pauses it. Stopped. It still sits in memory, but it is not running. The command bg lets it go on in the background. All three are running and the prompt is ours.
+Now start one in front. The prompt does not come back. Control and Z pauses it.
+
+```bash
+sleep 100
+```
+
+Stopped. It still sits in memory, but it is not running. The command bg lets it go on in the background.
+
+```bash
+bg
+jobs
+```
+
+All three are running and the prompt is ours.
 
 ## Front and end
 
-kill with a percent sign and a job number ends that job. fg brings a job back to the front. The prompt waits again, and Control and C ends it. From behind to the front, and from either one to the end. Stop the last one, and the list is empty. A whole chain can go behind too. The shell tells you when it is done. Output from a job behind lands in the middle of whatever you are typing, so send it to a file when it matters. The keys and commands for jobs.
+kill with a percent sign and a job number ends that job.
+
+```bash
+kill %1
+jobs
+```
+
+fg brings a job back to the front. The prompt waits again, and Control and C ends it.
+
+```bash
+fg %2
+```
+
+From behind to the front, and from either one to the end. Stop the last one, and the list is empty.
+
+```bash
+kill %3
+jobs
+jobs
+```
+
+A whole chain can go behind too. The shell tells you when it is done. Output from a job behind lands in the middle of whatever you are typing, so send it to a file when it matters.
+
+```bash
+sleep 3 && echo done &
+```
+
+The keys and commands for jobs.
 
 **Keys and commands for jobs**
 
@@ -50,17 +155,14 @@ kill with a percent sign and a job number ends that job. fg brings a job back to
 
 One warning about jobs before you rely on it.
 
-## Your turn
+> **jobs shows only your own shell. To see everything that runs, ask ps**  
+> A program someone else started in the background, and left running, never appears in your jobs list. ps -ef shows every process on the machine.
 
-Now try it yourself. Chain, fail on purpose, and move jobs between front and behind.
-
-A short check. ls slash nosuch, two ampersands, echo found. What do you see?
-
-Only the error. ls failed, so echo never ran. You paused a long copy with Control and Z. How does it go on while you keep typing?
-
-bg. It resumes behind, and the prompt stays yours. Two ampersands for steps that depend on each other, one for work that can wait. Next, we make the shell our own.
+Two ampersands for steps that depend on each other, one for work that can wait. Next, we make the shell our own.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make a folder and copy a file into it, in one line that stops at the first failure.
 2. Print a message only when a folder is missing.
@@ -71,6 +173,10 @@ bg. It resumes behind, and the prompt stays yours. Two ampersands for steps that
 ## Check yourself
 
 1. What do you see?
+
+   ```
+   ls /nosuch && echo found
+   ```
 
    - found
    - the error, then found
@@ -91,3 +197,7 @@ bg. It resumes behind, and the prompt stays yours. Two ampersands for steps that
 ## Sources
 
 - his manual 2.3 Command Listing and 2.4 Job Control; bash manual: Lists of Commands, Job Control
+
+---
+
+Previous: [3.6 Text tools](../../module-3-software-and-scripts/3-06-text-tools/) · Next: [3.8 Make the shell your own](../../module-3-software-and-scripts/3-08-make-the-shell-your-own/)

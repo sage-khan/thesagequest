@@ -2,7 +2,7 @@
 
 *Who else lives on your machine, what the numbers mean, and why root has no password*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Tab, twice
 
@@ -17,6 +17,9 @@ Every command that starts with l s. When you do not remember a name, this is oft
 ## Who else lives here
 
 One of them is ls logins. It lists every user on the machine. Let us try it.
+
+> **Command 'lslogins' not found, but can be installed with: sudo apt install util-linux-extra**  
+> The answer of Ubuntu 26.04. You learned what to do in lesson 1.3.
 
 Not installed. On Ubuntu 26.04 it comes in a package called util linux extra. You already know how to install a package. And here they are. Not only you and root. Many more.
 
@@ -62,6 +65,9 @@ Where does one thousand come from? From a settings file, slash etc slash login d
 
 Rahim told his class that a machine cannot have more than about sixty five thousand users. That was true long ago, when user ids had sixteen bits.
 
+> **Long ago user ids had 16 bits. Since Linux 2.4 they have 32**  
+> 16 bits end at 65,535. 32 bits give over four billion. Large organisations still keep their users in one central directory, such as LDAP or Active Directory.
+
 Since Linux 2.4 they have thirty two bits, over four billion. Large organisations still keep their users in one central directory, such as LDAP or Active Directory, and the machines ask it who may log in.
 
 ## The file behind it
@@ -84,6 +90,9 @@ Does root have a password? Ask passwd minus capital S.
 
 L, for locked. On Ubuntu root has no password at all, so nobody can log in as root. That is why we borrow its power with sudo. Rahim was strict about passwords. Never share root, and give every account a strong password. One thing needs a correction. A lost password is not the end of the machine.
 
+> **A lost password is not the end of the machine**  
+> Whoever holds the machine can set a new one from a live stick. Only an encrypted disk stops that, and if you lose its passphrase, the data is lost with it.
+
 Whoever holds the machine can set a new password from a live stick. Only an encrypted disk stops that. And if you lose the passphrase of the encryption too, the data is lost with it.
 
 ## Two kinds of devices
@@ -100,17 +109,14 @@ B is a block device. A disk reads and writes in blocks. C is a character device.
 
 One more thing about the number zero. The system does not care about the name, only the number, so an intruder who adds an account with id zero has made a second root.
 
-## Your turn
+> **Only root should have user id 0. A second account with 0 is a backdoor**  
+> The system treats it as root, whatever its name. One line lists every such account: awk -F: '$3==0' /etc/passwd
 
-Now it is up to you. Install util linux extra and run ls logins. Run id. Find your own line in slash etc slash passwd, and one b and one c in slash dev.
-
-A short check. Which user id does root have?
-
-Zero, always. And a system user has no login as its shell. What does that mean?
-
-Nobody can log in as this user. It can still run a service. Every program runs as someone. In the next lesson we open our first text editors.
+Every program runs as someone. In the next lesson we open our first text editors.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Type ls and press Tab twice.
 2. Install util-linux-extra and run lslogins. Which users can log in?
@@ -144,3 +150,7 @@ Nobody can log in as this user. It can still run a service. Every program runs a
 - man 5 login.defs (UID_MIN 1000, UID_MAX 60000)
 - man 2 setuid (32-bit ids since Linux 2.4)
 - man 5 passwd
+
+---
+
+Previous: [1.5 The tree of folders](../../module-1-meeting-linux/1-05-the-tree-of-folders/) · Next: [2.2 Text editors: nano and vi](../../module-2-users-editors-and-rights/2-02-nano-and-vi/)

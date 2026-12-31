@@ -2,11 +2,14 @@
 
 *One USB stick that starts many systems*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The idea
 
-You have downloaded Ubuntu. It is one file, about six gigabytes, and its name ends in ISO. Now the computer has to start from it. Many people do the obvious thing first. They copy the file onto a USB stick, restart, and nothing happens.
+You have downloaded Ubuntu. It is one file, about six gigabytes, and its name ends in ISO. Now the computer has to start from it. Many people do the obvious thing first. They copy the file onto the USB stick, restart, and nothing happens.
+
+> **Copying an ISO file onto a stick does not make the stick start**  
+> The computer looks for boot files on the stick itself. It does not look inside one big file that lies there.
 
 The reason is simple. When a computer starts, it looks for boot files on the stick itself. It does not open a big file and search inside it. So we need a tool that prepares the stick. There are two well known tools. Rufus writes one image onto the stick, and the stick becomes that one system.
 
@@ -131,6 +134,9 @@ And here is the same stick again, this time with Secure Boot switched on.
 
 But understand what you have just done. Secure Boot normally checks what it starts. Ventoy, as it comes, starts an image without this check. So the checking is now your job.
 
+> **With this key, the stick may start anything**  
+> By default Ventoy starts an image without checking its signature. So check your download yourself, as in lesson 0.2.
+
 ## An open question
 
 There is one more thing you should know. Ventoy is open source, but its source folder also contains files that somebody had already built.
@@ -144,19 +150,29 @@ There is one more thing you should know. Ventoy is open source, but its source f
 
 In twenty twenty-four many users asked for these files to be removed, because it is hard to check what is inside them. The author has published a list that says where each file comes from, and the discussion is still open. The pages we read for this lesson show no harmful code. They show that it is hard to check. If you do not like open questions on a boot drive, use Rufus, or the program called Disks, which is already in Ubuntu.
 
+## A stick in the kit
+
+A stick like this also belongs in the kit of an incident responder. The big partition has room for more than images. It can carry the tools for a first look at a computer that was broken into.
+
+**What Ventoy makes of your stick**
+
+| Disk | Parts, from the start of the disk |
+|---|---|
+| USB stick | Ventoy (almost everything, exFAT); VTOYEFI (32 MB) |
+
+- Your ISO files go here, like any other file. You may keep other files here as well.
+- The boot program lives here. Leave this part alone.
+
+The tools then run from the stick. Nothing has to be installed on that computer, and nobody has to trust its own programs, which an intruder may have replaced.
+
+> **A responder runs the tools from the stick, not from the suspect computer**  
+> The programs on a computer that was broken into may have been replaced. Tools that run from your own stick disturb it the least.
+
+Install Ventoy once, and from then on you just copy files. In the next lesson we do the same job with Rufus.
+
 ## Your turn
 
-Now I want you to do this yourself. Find the name and the size of your stick. Install Ventoy on it, copy the Ubuntu image, and restart until you see the menu. Stop there.
-
-## Check yourself
-
-You have a Ventoy stick, and you want a second system on it. What do you do?
-
-You copy the second image onto it, and that is all. Installing Ventoy again would erase the stick. And what was the most dangerous moment today?
-
-Choosing the disk. A wrong name there erases the wrong disk. So look at the size, and unplug other drives before you begin. Install Ventoy once, and from then on you just copy files. In the next lesson we do the same job with Rufus.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Put an empty stick into your computer and find its name and its size.
 2. Install Ventoy on it.
@@ -188,3 +204,8 @@ Choosing the disk. A wrong name there erases the wrong disk. So look at the size
 - Ventoy: Get started, Disk layout in MBR, About Secure Boot (ventoy.net)
 - Ventoy issues 2795 and 3224 (github.com/ventoy/Ventoy)
 - Ubuntu documentation: Create a bootable USB stick
+- NIST SP 800-86, section 5.2.1.1
+
+---
+
+Previous: [0.2 Download Ubuntu and check it](../../module-0-before-the-first-class/0-02-download-and-check/) · Next: [0.4 A boot drive with Rufus](../../module-0-before-the-first-class/0-04-a-boot-drive-with-rufus/)

@@ -2,7 +2,7 @@
 
 *When there is no Google, ask the system itself*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## What a file really is
 
@@ -89,17 +89,14 @@ His point was simple. If you have no Google, the system can still answer you, if
 
 Type has one more use. On a machine someone else may have changed, it tells you what a familiar name really runs.
 
-## Your turn
+> **On a machine you do not trust, ask type what a name really runs**  
+> An alias, or a program put in a folder earlier in PATH, can take over a familiar name such as ls or sudo. MITRE ATT&CK T1574.007.
 
-Now it is up to you. Run type and which on a few commands, try whatis, read help cd, and open info ls.
-
-A short check. type cd says it is a shell builtin. Where does cd live?
-
-Inside the bash program. And man cd finds nothing. What do you try?
-
-help cd. Ask the system first. In the next lesson we open the file that holds every user.
+Ask the system first. In the next lesson we open the file that holds every user.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Run type on cd, ls, echo and if.
 2. Run which on ls and on cd. Why does cd give nothing?
@@ -130,3 +127,7 @@ help cd. Ask the system first. In the next lesson we open the file that holds ev
 
 - bash manual, type: alias, keyword, function, builtin or file
 - man whatis, man which, man info, man file
+
+---
+
+Previous: [2.3 Copy, move and delete](../../module-2-users-editors-and-rights/2-03-copy-move-delete/) · Next: [2.5 Inside the file of users](../../module-2-users-editors-and-rights/2-05-inside-the-file-of-users/)

@@ -2,13 +2,14 @@
 
 *One package, one folder, one site, and the rights that keep it yours*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The warning
 
-Every machine in this course has been a server of some kind. Now it serves web pages.
+Every machine in this course has been a server of some kind. Now it serves web pages. In class, Rahim stopped on one point that few people talk about.
 
-In class, Rahim stopped on one point that few people talk about.
+> **The folder a web server reads from is read by the whole world**  
+> Rahim's warning in class: never 777 there, or anyone can write to your site.
 
 ## Installing Apache
 
@@ -31,6 +32,9 @@ The page comes from a folder.
 *Owned by root, readable by all.*
 
 That folder has a name.
+
+> **The document root is the folder Apache serves. On Ubuntu it is /var/www/html**  
+> Every file in it can be fetched by anyone who reaches the server.
 
 Apache keeps its settings, sites and logs in a few fixed places.
 
@@ -78,6 +82,9 @@ Now ask for a folder that has no index page.
 
 That is easy to miss.
 
+> **A folder without an index page shows its files to anyone who asks**  
+> Turn it off with Options -Indexes for the site's folder.
+
 One line in the settings of the site stops it.
 
 ![Listing turned off. 403, the list is refused.](images/web-09-noindex.png)
@@ -113,6 +120,9 @@ The web server tries to write to it, and fails. Give the same file 777, and the 
 
 For an attacker, that open door has a name.
 
+> **A writable web root is how a web shell gets planted**  
+> A script dropped into the site that runs commands for whoever calls it. MITRE ATT&CK lists it as T1505.003.
+
 ## Looking for what changed
 
 A web root should change only when someone deploys, so changes stand out.
@@ -135,23 +145,20 @@ One request was refused, and the log kept it anyway. Search it for a request tha
 
 That is why the log matters.
 
+> **The access log keeps every request, including the ones that failed**  
+> Logs and their folder must be writable only by root, or an intruder can rewrite them.
+
 When we were done, we removed everything.
 
 ![Apache, the site and its logs gone, sudo locked.](images/web-15-clean.png)
 
 *Apache, the site and its logs gone, sudo locked.*
 
-## Your turn
-
-Now in a virtual machine of your own.
-
-A short check. Which rights suit a page in the web root?
-
-Six four four. The owner writes, everyone else reads. What does a two en site do?
-
-It makes a link in sites enabled. A reload makes it live. Serve from a folder only root can change, and keep the log. Next, servers in the browser and in the cloud.
+Serve from a folder only root can change, and keep the log. Next, servers in the browser and in the cloud.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Install apache2 and fetch the default page with curl.
 2. Add a site with its own folder, enable it and read the link it made.
@@ -184,3 +191,7 @@ It makes a link in sites enabled. A reload makes it live. Serve from a folder on
 - Ubuntu Server documentation: install and configure Apache2
 - a2ensite manual page, Ubuntu 26.04
 - MITRE ATT&CK T1505.003, Web Shell
+
+---
+
+Previous: [7.3 Designing a database with DBML](../../module-7-your-own-server/7-03-designing-a-database-with-dbml/) · Next: [7.5 Servers in the browser and in the cloud](../../module-7-your-own-server/7-05-servers-in-the-browser-and-in-the-cloud/)

@@ -2,13 +2,14 @@
 
 *Grow a disk while it is in use, keep two copies, and take snapshots*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why a layer between disks and files
 
-His course outline promised one more thing about disks. Managing them while the machine runs.
+His course outline promised one more thing about disks. Managing them while the machine runs. A partition has a fixed size. A logical volume does not.
 
-A partition has a fixed size. A logical volume does not.
+> **A partition is hard to resize. A logical volume can grow while it is in use**  
+> LVM and ZFS put a layer between the disks and the file systems. In lesson 0.9 we chose one at install; now we use them.
 
 LVM has three layers.
 
@@ -80,6 +81,9 @@ And the file system is almost three times its size. One volume now sits on two d
 
 ZFS does all of this in one tool.
 
+> **ZFS is the volume manager and the file system in one**  
+> It pools disks, can keep copies, checks every block with a checksum and takes snapshots. Package: zfsutils-linux.
+
 We wipe the two disks and make a pool.
 
 ![One command: a pool called tank, mirrored on two disks. Both disks hold the same data. One can fail. No errors.](images/zfs-01-pool.png)
@@ -124,21 +128,21 @@ And the data is compressed on its own. So which one to use?
 
 Whichever you choose, keep an eye on the space.
 
+> **Watch the space: df -h for file systems, zfs list for pools**  
+> From lesson 1.4: du -sh shows what one folder takes.
+
 ## Snapshots for investigators
 
 Snapshots protect your data. They also answer the first question after an attack.
 
-## Your turn
+> **A snapshot freezes a file system, and zfs diff shows what changed since**  
+> On a server you cannot stop, copy from a snapshot. After an attack, zfs diff against the last good snapshot lists every file that was added, changed or deleted.
 
-Do this on a virtual machine with spare disks, never on the one you work on.
-
-A short check. Which command grows a volume and its file system together?
-
-L V extend with -r. A mirror of two disks loses one. What happens to the data?
-
-It is still there, on the other disk. LVM to grow, ZFS to pool, mirror and take snapshots. Next, names and addresses on a network.
+LVM to grow, ZFS to pool, mirror and take snapshots. Next, names and addresses on a network.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. In a virtual machine, add two small disks and take a snapshot of the machine.
 2. Make a volume group from one disk and a 500 MB volume with ext4, then mount it.
@@ -170,3 +174,7 @@ It is still there, on the other disk. LVM to grow, ZFS to pool, mirror and take 
 - lvm(8), vgextend(8), lvextend(8)
 - OpenZFS: zpool-create(8), zpoolconcepts(7), zfsconcepts(7)
 - OpenZFS: zfs-snapshot(8), zfs-rollback(8), zfsprops(7)
+
+---
+
+Previous: [5.8 What is mounted at start](../../module-5-desktops-sources-and-remote-work/5-08-what-is-mounted-at-start/) · Next: [5.10 Names and addresses: DNS and DHCP](../../module-5-desktops-sources-and-remote-work/5-10-names-and-addresses/)

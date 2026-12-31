@@ -2,13 +2,14 @@
 
 *Start, stop and read what the system is doing*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Units
 
-When Rahim showed how Linux starts, he went on to the program that runs the rest.
+When Rahim showed how Linux starts, he went on to the program that runs the rest. In his notes, systemd sits on top of init. In fact it takes init's place.
 
-In his notes, systemd sits on top of init. In fact it takes init's place.
+> **systemd is process 1, and it starts the services**  
+> It reads small text files called units. systemctl is how we talk to it.
 
 And a unit is more than a service.
 
@@ -35,6 +36,9 @@ For a short answer, ask one question at a time.
 *Two separate questions: running now, and starting at boot.*
 
 The cron program is a daemon.
+
+> **A service that waits in the background is called a daemon**  
+> Many daemon names end in d, like sshd. Not all: cron's does not.
 
 ## What runs, what starts
 
@@ -126,17 +130,14 @@ His notes also name a messages file.
 
 Services are how a machine starts its work, and how an intruder makes sure to return.
 
-## Your turn
+> **A service someone added starts again at every boot**  
+> Intruders use that to come back. systemctl list-unit-files --state=enabled lists what starts, and a unit file newer than the install deserves a look. MITRE ATT&CK T1543.002.
 
-Now on your own machine.
-
-A short check. You started a service. Will it run after a restart?
-
-Only if it is enabled. Where would you look for sudo attempts on Ubuntu?
-
-In auth dot log, or the journal. Status first, then the log. Next, the clock and log rotation.
+Status first, then the log. Next, the clock and log rotation.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Read systemctl status cron and find its main PID.
 2. Ask is-active and is-enabled for three services.
@@ -169,3 +170,7 @@ In auth dot log, or the journal. Status first, then the log. Next, the clock and
 - man systemd, systemctl, journalctl, systemd.unit (Ubuntu manpages)
 - Basics lectures 12 and 13
 - lab machine, Ubuntu 26.04.1
+
+---
+
+Previous: [4.6 Processes](../../module-4-hardware-and-start/4-06-processes/) · Next: [4.8 The clock and log rotation](../../module-4-hardware-and-start/4-08-clock-and-log-rotation/)

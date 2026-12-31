@@ -2,49 +2,19 @@
 
 *Fourteen questions, each answer explained*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 13](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The questions
 
-This is the assessment.
+This is the assessment. Here is how it works.
 
-Here is how it works.
+> **Pause on each question and pick your answer before it is shown**  
+> Rahim gave his class an assessment like this. Every answer names the lesson to go back to.
 
-Ransomware encrypts a company's files. Which property is hit most directly?
+> **Twelve or more: you are ready for a real case. Fewer: the answers point you to the lessons**  
+> Then do the final case again, lesson 13.4, without looking at the steps.
 
-Availability. What is a chain of custody for?
-
-Showing who held the evidence, and when, so it can be trusted. A server is still running. What do you capture first?
-
-Memory. An image and its source give the same hash. What does that show?
-
-The copy is identical. A file's modified time says twenty twenty, its change time says today. What is most likely?
-
-The time was set by hand. Which Windows hive records the USB storage devices a computer has seen?
-
-SYSTEM. Which of these is not a Windows registry hive?
-
-STORAGE. Windows logon type ten means what?
-
-A remote desktop logon. A host connects to the same outside address every sixty seconds. What do you suspect?
-
-A beacon. But check it. Which of these tasks does a SIEM not do?
-
-Patching the servers. The From line names your chief executive. What do you check?
-
-Return-Path, and the Received lines. Which indicator costs an attacker most to change?
-
-How they work. Should an incident report include the root cause?
-
-Yes. It is what prevents the next one. A server was broken into and you found five backdoors. What now?
-
-Rebuild from a clean image.
-
-## The end
-
-Now count your answers.
-
-That is the course. Linux, from the first command to a full investigation.
+Now count your answers. That is the course. Linux, from the first command to a full investigation.
 
 ## Check yourself
 
@@ -178,3 +148,7 @@ That is the course. Linux, from the first command to a full investigation.
 
 - The lessons of this course, Parts 9 to 13
 - Rahim's pre-training skills assessment (topics only)
+
+---
+
+Previous: [13.4 Final case: press01](../../module-13-forensics-and-the-final-case/13-04-final-case-press01/)

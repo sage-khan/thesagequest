@@ -2,13 +2,14 @@
 
 *Which incident first, who must be told, what to count*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 9](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Which incident first
 
-Some incidents come together, and the team is small.
+Some incidents come together, and the team is small. Rahim was clear about this.
 
-Rahim was clear about this.
+> **Not all incidents are equal. Treat them all alike and the team burns out**  
+> Rahim's warning. NIST says the same: never first come, first served.
 
 NIST rates three things.
 
@@ -65,11 +66,20 @@ Rahim used three simpler classes.
 
 Look at the laptop in his list.
 
+> **The same lost laptop is high or low. Encryption decides which**  
+> His list puts an unencrypted laptop with confidential data in the top class, and an encrypted one in the bottom.
+
 ## Escalation and tracking
 
 And when nobody answers the phone?
 
+> **If nobody answers, call again. After about 15 minutes, go one level up**  
+> NIST's example of an escalation rule. Phones fail and people get ill; the plan says what happens then.
+
 From the first call, the incident is tracked.
+
+> **Every incident gets its own number, and every action goes under it**  
+> Rahim: who did what and when is recorded from the first minute. The trail of lesson 9.3 hangs on that number.
 
 ## Who must be told
 
@@ -84,9 +94,18 @@ Then comes notification.
 
 In the European Union, the law sets a clock.
 
+> **In the EU: tell the regulator without undue delay, and where feasible within 72 hours**  
+> GDPR Article 33, unless the breach is unlikely to put people at risk. If late, the notice must give the reasons.
+
 And sometimes the people themselves must hear it.
 
+> **If the risk to people is high, they must be told too, in clear and plain language**  
+> GDPR Article 34. A supplier that holds the data must tell its customer without undue delay.
+
 Wherever you work.
+
+> **Every country has its own rules and deadlines. Find yours before an incident, not during it**  
+> Put them in the plan, with the address and the form to use.
 
 ## What to count
 
@@ -104,19 +123,19 @@ Finally, numbers.
 
 Read them with care.
 
+> **Fewer incidents can mean better defences, not a lazier team**  
+> NIST: read the count together with the other measures.
+
 And collect only what you will use.
 
-## Your turn
+> **Count what you will act on. A chart of port scans up eight per cent helps nobody**  
+> NIST's own example. The question is always what the number means for the business.
 
-Now rate an incident you know.
-
-A short check. A laptop with encrypted confidential data is lost. Which class?
-
-That one is low. Under GDPR, the regulator is told within how long?
-
-Seventy two hours. Rank the work, tell the right people, count what you will use. Next, Part 10, investigating a phone, a laptop, a server.
+Rank the work, tell the right people, count what you will use. Next, Part 10, investigating a phone, a laptop, a server.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Rate the print shop incident of lesson 8.6 on NIST's three scales.
 2. Put it in one of Rahim's three classes, and say why.
@@ -147,3 +166,7 @@ Seventy two hours. Rank the work, tell the right people, count what you will use
 - NIST SP 800-61 Rev. 2 (2012), sections 3.2.6 and 3.4.2
 - Regulation (EU) 2016/679 (GDPR), Articles 33 and 34
 - Rahim's incident response programme, session 1.2
+
+---
+
+Previous: [9.4 A breach through a supplier](../../module-9-understanding-and-managing-incidents/9-04-a-breach-through-a-supplier/) · Next: [10.1 Where to start](../../module-10-conducting-investigations/10-01-where-to-start/)

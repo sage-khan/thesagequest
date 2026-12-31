@@ -2,19 +2,26 @@
 
 *And what a good response saves*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 9](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why this part exists
 
-This is the part Rahim built the whole course for.
+This is the part Rahim built the whole course for. Responding when something has happened.
 
-Responding when something has happened.
+> **Rahim built the Linux course for this part: responding when something has happened**  
+> Everything from Parts 1 to 8 comes back here, as the tools of an investigation.
 
 ## What counts as an incident
 
 He started with one idea.
 
+> **An incident does not mean data was lost. It means something was threatened**  
+> Rahim's starting point. Waiting until the damage is certain is waiting too long.
+
 The American standards body, NIST, puts it like this.
+
+> **NIST: an occurrence that actually or imminently puts at risk the confidentiality, integrity or availability of information**  
+> Or one that breaks the law, a security policy or the rules of acceptable use. NIST SP 800-61 Revision 3, April 2025.
 
 It also separates three words.
 
@@ -27,6 +34,9 @@ It also separates three words.
 | incident | security put at risk, or a rule broken | a flood of connections from a botnet |
 
 And that difference matters.
+
+> **Most adverse events are not incidents. Deciding which ones are takes analysis**  
+> That analysis is what the rest of this part teaches.
 
 ## Seven kinds
 
@@ -46,6 +56,9 @@ His class listed seven kinds. Each leaves traces you have already learned to rea
 
 And in every one of them, two questions come first.
 
+> **Two questions in every incident: how bad is it, and how did it happen?**  
+> The first decides who is called and how fast. The second decides where you look: the computer, the network, the devices around them.
+
 ## Why manage incidents
 
 Why manage incidents at all? He gave four reasons.
@@ -59,19 +72,19 @@ Why manage incidents at all? He gave four reasons.
 
 Preparation pays off.
 
+> **A prepared response means fewer incidents, smaller ones, and faster recovery**  
+> That is the aim NIST gives its guide: prepare, reduce the number and impact, and detect, respond and recover better.
+
 And one habit starts every case.
 
-## Your turn
+> **The first thing you do in any incident is start your notes, with the time in UTC**  
+> Lessons 1.1 and 2.9 showed how. Notes made at the time are worth more than memory made later.
 
-Now look at your own week.
-
-A short check. Does an incident always mean data was stolen?
-
-No. It means something was put at risk. Which question decides who is called, and how fast?
-
-How bad is it. Something was put at risk. Now, how bad, and how? Next, the order of work.
+Something was put at risk. Now, how bad, and how? Next, the order of work.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write down three adverse events from your own week, at work or at home.
 2. For each, decide: incident or not? Use the NIST words.
@@ -101,3 +114,7 @@ How bad is it. Something was put at risk. Now, how bad, and how? Next, the order
 
 - NIST SP 800-61 Rev. 3 (April 2025): event, adverse event, incident; abstract
 - Rahim's incident response programme, session 1.1
+
+---
+
+Previous: [8.6 The final project](../../module-8-containers-automation-cluster/8-06-the-final-project/) · Next: [9.2 The order of work](../../module-9-understanding-and-managing-incidents/9-02-the-order-of-work/)

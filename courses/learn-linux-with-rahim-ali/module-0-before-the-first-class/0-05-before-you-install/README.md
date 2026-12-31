@@ -2,7 +2,7 @@
 
 *Five checks that take one hour and save years of photos*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The idea
 
@@ -18,9 +18,15 @@ The stick is ready, and you want to begin. Wait one hour. These five checks prot
 
 Copy your files to a disk that you can unplug. And then open three of them, from the copy. A copy that you have never opened is only a hope.
 
+> **A copy that you have never opened is only a hope**  
+> Copy to a disk that you can unplug. Open three files on it. Then unplug it and put it away.
+
 ## BitLocker
 
 The second is for people with Windows. Many new laptops encrypt the disk, and nobody has told the owner. The name is BitLocker, or device encryption. As long as it is on, the Ubuntu installer cannot read the disk, and it will not install beside Windows.
+
+> **With BitLocker on, the installer cannot read the disk**  
+> Then it will not install beside Windows. And if you change the start settings without the key, Windows can lock you out.
 
 So first find the recovery key. It has forty-eight digits, and it is usually kept in your Microsoft account. Write it on paper.
 
@@ -38,6 +44,9 @@ Then turn the encryption off in the settings. Now it has to decrypt the whole di
 ## Fast startup and space
 
 The third is fast startup. When you shut Windows down, it does not really shut down. It sleeps, and it keeps its hand on the disk. Turn this off in the power options.
+
+> **With fast startup, Windows half hibernates**  
+> It saves part of itself to the disk and marks the disk as in use. Turn it off in the power options, then shut down completely.
 
 The fourth is space. Ubuntu asks for twenty-five gigabytes. We recommend fifty or more.
 
@@ -69,19 +78,18 @@ So please do it in this order. The backup, the BitLocker key, fast startup, the 
 5. Try Ubuntu from the stick
 6. Install
 
-## Your turn
+## The key decides
 
-I want you to do these four things today, even if you install next month. Above all the last one. Find your recovery key.
+The recovery key matters to one more group of people. An investigator who takes away a locked laptop meets the same wall as the installer. From a Linux stick, lsblk with minus f still names the type of the partition, for example BitLocker. But without the key, the files inside cannot be read.
 
-## Check yourself
+> **Without the key, an encrypted disk stays shut, for a thief and for an investigator**  
+> From a Linux stick, lsblk -f still names the type of a locked partition, for example BitLocker. The files inside cannot be read.
 
-Why do you need the BitLocker key, if you turn BitLocker off anyway?
-
-Because Windows may ask for it if something goes wrong on the way. And if the installer shows no disk at all?
-
-Most likely the disk runs in RST mode. Read first, then change. The backup comes first, always. In the next lesson we start the computer from the stick.
+The backup comes first, always. In the next lesson we start the computer from the stick.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write down how large your disk is, and how much of it is free.
 2. Copy your most important folder to another disk, and open three files there.
@@ -110,3 +118,8 @@ Most likely the disk runs in RST mode. Read first, then change. The backup comes
 
 - Ubuntu documentation: Install Ubuntu Desktop, BitLocker, Intel RST
 - Microsoft: BitLocker recovery key, Fast startup
+- util-linux, libblkid/src/superblocks/bitlocker.c
+
+---
+
+Previous: [0.4 A boot drive with Rufus](../../module-0-before-the-first-class/0-04-a-boot-drive-with-rufus/) · Next: [0.6 Starting from the stick](../../module-0-before-the-first-class/0-06-starting-from-the-stick/)

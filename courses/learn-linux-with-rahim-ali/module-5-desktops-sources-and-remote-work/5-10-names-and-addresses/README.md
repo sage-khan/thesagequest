@@ -2,13 +2,11 @@
 
 *How a machine gets its address, finds names, and keeps the right time*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Three services
 
-Three things are very important in any server environment.
-
-An address, a name, and the time.
+Three things are very important in any server environment. An address, a name, and the time.
 
 **Three services every network needs**
 
@@ -83,6 +81,9 @@ The machine finds it. And it answers.
 
 Rahim said it plainly. D N S is the weakest point of a network.
 
+> **Plain DNS travels in the open, on port 53**  
+> Rahim called it the weakest point of a network. Almost all DNS traffic is still unencrypted (RFC 9076). DNS over TLS or HTTPS hides it from the path, not from the resolver.
+
 Now we listen to port fifty three while we ask for a site.
 
 ![dig asks for example.org. Question and answer, readable by anyone on the path.](images/dns-05-wire.png)
@@ -94,6 +95,9 @@ Anyone on the way can read which site we visit.
 ## A DNS server of your own
 
 Your router at home does not do anything magic.
+
+> **Your home router runs a small DHCP and DNS server**  
+> dnsmasq, which we use next, is made for small networks and routers. It is in most Linux distributions.
 
 We start the same kind of server, on one address only.
 
@@ -137,19 +141,17 @@ The other servers stand by.
 
 The way a name becomes an address can be bent, too.
 
-## Your turn
+> **One line in /etc/hosts can send a name to a different machine**  
+> Names in it are answered from the file, before any DNS server is asked. Check it after a break-in. DHCP leases, in turn, say which machine had which address, and when.
 
-If something is not clear, ask. Nobody is born knowing everything.
+> **Nobody is born knowing this. Ask**  
+> Rahim, when the room went quiet after the whiteboard.
 
-Now try it on your virtual machine.
-
-A short check. On which port does plain DNS travel?
-
-Port fifty three. Your address says dynamic. Who gave it?
-
-The DHCP server, for a time. D H C P gives the address, D N S finds the name, and N T P keeps the time. Next, from a home network to the internet.
+If something is not clear, ask. Nobody is born knowing everything. D H C P gives the address, D N S finds the name, and N T P keeps the time. Next, from a home network to the internet.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Find your address, lease time, router and DNS server with ip addr and nmcli.
 2. Copy /etc/hosts, add a name for another machine, and ping it by name.
@@ -182,3 +184,7 @@ The DHCP server, for a time. D H C P gives the address, D N S finds the name, an
 - systemd-resolved(8), resolvectl(1), hosts(5), chronyc(1)
 - ISC: ISC DHCP end of life; Ubuntu Server docs: Kea, time synchronisation
 - dnsmasq documentation
+
+---
+
+Previous: [5.9 LVM and ZFS on a running system](../../module-5-desktops-sources-and-remote-work/5-09-lvm-and-zfs-on-a-running-system/) · Next: [6.1 From a home network to the internet](../../module-6-networks/6-01-from-a-home-network-to-the-internet/)

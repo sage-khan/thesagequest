@@ -2,15 +2,19 @@
 
 *Talk to web servers and APIs from the terminal*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Web requests from the terminal
 
-A browser is one way to talk to a web server. The terminal is another.
+A browser is one way to talk to a web server. The terminal is another. Rahim kept a short note on this.
 
-Rahim kept a short note on this.
+> **Rahim's notes: curl can GET and POST to any API, straight from the terminal**  
+> The same requests a browser or an app makes, but you see every part of them.
 
 First, what the two tools are for.
+
+> **curl and wget are programs that speak HTTP, not protocols themselves**  
+> curl shows and sends anything: headers, methods, data. wget fetches files and whole sites, and can resume a broken download with -c
 
 On our lab machine, only one of them was there.
 
@@ -21,6 +25,9 @@ On our lab machine, only one of them was there.
 ## Stateless, and REST
 
 His notes said HTTP is stateless. That is right, and it matters.
+
+> **HTTP is stateless. Each request carries everything the server needs**  
+> A login survives because the client sends a cookie or a token every time. In REST, the session lives with the client.
 
 A REST API builds on that, with a few methods.
 
@@ -69,9 +76,15 @@ Now the same token in a header.
 
 So there is a simple rule.
 
+> **Send tokens in a header, never in the URL**  
+> URLs are written to server logs, proxy logs and browser history. MITRE lists this as weakness CWE-598.
+
 ## Read before you run
 
 Another line from his class deserves a second look.
+
+> **His class ran curl get.docker.com piped into sh. Download it first, and read it**  
+> Piped, hundreds of lines run before anyone has seen them.
 
 So we saved it with wget instead.
 
@@ -87,7 +100,13 @@ And read what it would do.
 
 One more note needs updating.
 
+> **His notes also piped a key into apt-key. On 26.04 apt-key is gone**  
+> Save the key as a file in /etc/apt/keyrings and name it in the source's signed-by option, as in lesson 5.3.
+
 For an investigator, these two tools leave a trail.
+
+> **To an investigator, curl and wget are how tools arrive on a machine**  
+> MITRE ATT&CK T1105. Look for them in shell history, in proxy logs, and in /tmp next to fresh downloads.
 
 In our lab, we removed it all again.
 
@@ -95,17 +114,11 @@ In our lab, we removed it all again.
 
 *Server, files and curl gone, sudo locked.*
 
-## Your turn
-
-Now in a virtual machine of your own.
-
-A short check. Where should an API token go?
-
-In a header. What does stateless mean for HTTP?
-
-Each request carries what the server needs. Every request tells the whole story. Next, keeping your scripts in git.
+Every request tells the whole story. Next, keeping your scripts in git.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Serve a JSON file with python3 -m http.server on 127.0.0.1.
 2. GET it with curl, then look at only the headers with -I.
@@ -137,3 +150,7 @@ Each request carries what the server needs. Every request tells the whole story.
 - Fielding 2000, dissertation chapter 5, REST
 - curl, wget and apt-key manual pages, Ubuntu 26.04; Python http.server documentation
 - MITRE CWE-598; MITRE ATT&CK T1105, Ingress Tool Transfer
+
+---
+
+Previous: [7.6 Building software from its source](../../module-7-your-own-server/7-06-building-software-from-its-source/) · Next: [7.8 Keeping your scripts in git](../../module-7-your-own-server/7-08-keeping-your-scripts-in-git/)

@@ -2,13 +2,14 @@
 
 *Where Windows keeps its records, read from Linux*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The Windows disk
 
-This lesson is about Windows, for the investigator.
+This lesson is about Windows, for the investigator. Linux is a good place to read it from.
 
-Linux is a good place to read it from.
+> **Many of the computers you are handed will run Windows. Linux reads their evidence well**  
+> Work on a copy of the disk, mounted read-only, as in lessons 10.3 and 10.7.
 
 Start with where things are kept.
 
@@ -26,6 +27,9 @@ Start with where things are kept.
 
 Then the registry.
 
+> **The registry is Windows' settings database, kept in a few files called hives**  
+> Rahim's assessment asked about them. Settings, accounts, programs and devices all leave entries there.
+
 It is a handful of files.
 
 **The hives**
@@ -40,6 +44,9 @@ It is a handful of files.
 
 And each has a companion.
 
+> **Copy each hive together with its .log files**  
+> Microsoft describes the .log file as a record of changes to the hive's keys and values, so take it along.
+
 Linux has tools to read them.
 
 **Reading hives on Linux**
@@ -53,6 +60,9 @@ Linux has tools to read them.
 
 One question comes up again and again: which USB sticks were used?
 
+> **Windows notes when each new device is installed, in setupapi.dev.log**  
+> The SYSTEM hive keeps the devices themselves. Together they give the first time a stick was plugged in.
+
 A device names itself in parts.
 
 **How a USB device names itself**
@@ -65,6 +75,9 @@ A device names itself in parts.
 | serial | often unique to the one stick; it ties a device to a computer |
 
 Now on the lab machine.
+
+> **On the lab machine, we plug in a virtual stick with serial number STICK7731, then pull it out**  
+> Linux keeps the same story in its kernel log.
 
 Before the stick goes in.
 
@@ -119,17 +132,11 @@ Side by side, the two systems answer the same questions.
 | what did the user do? | NTUSER.DAT | shell history, recent files |
 | how is it set up? | the registry | text files in /etc |
 
-## Your turn
-
-Now find a stick's history yourself.
-
-A short check. Which hive is kept once for each user?
-
-The hive kept for each user is NTUSER.DAT, in the home folder. Where does Linux record that the USB stick was plugged in?
-
-The kernel log. Windows and Linux record the same events, in different places. Next, Linux for the investigator.
+Windows and Linux record the same events, in different places. Next, Linux for the investigator.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Attach a USB stick, or a virtual one, to a Linux machine.
 2. Find its vendor, product and serial number in the kernel log.
@@ -161,3 +168,7 @@ The kernel log. Windows and Linux record the same events, in different places. N
 - Microsoft Learn: SetupAPI text logs; Standard USB identifiers
 - hivexsh manual (libhivex); RegRipper 3.0
 - Rahim's incident response programme, pre-training assessment
+
+---
+
+Previous: [12.3 Writing the report](../../module-12-threats-email-reports-systems/12-03-writing-the-report/) · Next: [12.5 Linux for the investigator](../../module-12-threats-email-reports-systems/12-05-linux-for-the-investigator/)

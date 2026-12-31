@@ -2,13 +2,14 @@
 
 *For those who cannot install Linux on their computer*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Two ways
 
-This lesson is for those who cannot install Linux on their computer.
+This lesson is for those who cannot install Linux on their computer. You can still learn everything in this course.
 
-You can still learn everything in this course.
+> **An office laptop, a shared family computer, or no spare disk: Linux can still run inside Windows**  
+> Two ways: WSL 2, from Microsoft, or a virtual machine. Both leave your disk as it is.
 
 There are two ways. Compare them.
 
@@ -25,6 +26,9 @@ There are two ways. Compare them.
 
 First, WSL. Check your Windows version.
 
+> **WSL needs Windows 10 version 2004 or later, or Windows 11**  
+> Microsoft's requirement. Older builds follow Microsoft's manual install page.
+
 Then install it.
 
 **Installing WSL**
@@ -36,7 +40,13 @@ Then install it.
 
 What you get is real Linux.
 
+> **WSL 2 runs a real Linux kernel, in a small virtual machine Windows manages for you**  
+> Built by Microsoft from the kernel.org sources, per Microsoft's comparison page.
+
 One habit matters from the start.
+
+> **Keep your work in your Linux home folder, not on C:**  
+> Microsoft advises this for speed. From Linux, the C: drive is at /mnt/c; from Windows, Linux files show under \\wsl$.
 
 ## A virtual machine
 
@@ -51,19 +61,19 @@ The second way is a virtual machine.
 
 A word on the licence.
 
+> **VirtualBox itself is free software; its Extension Pack has its own licence**  
+> The base package is GPLv3. The Extension Pack is free for personal and educational use only; you do not need it for this course.
+
 And one more habit.
 
-## Your turn
+> **Take a snapshot before every risky exercise. One click takes you back**  
+> As lesson 0.1 put it: first try it, then break it, then install it.
 
-Now set one up.
-
-A short check. Where should your course files live in WSL?
-
-In your Linux home folder. What does a snapshot give you?
-
-A way back to an earlier state. No spare computer needed. Next, Part 1.
+No spare computer needed. Next, Part 1.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Pick WSL 2 or a virtual machine, and set it up.
 2. Open a terminal and type uname -r to see the kernel.
@@ -93,3 +103,7 @@ A way back to an earlier state. No spare computer needed. Next, Part 1.
 
 - Microsoft Learn: Install WSL; Comparing WSL versions; Working across file systems; Basic commands
 - VirtualBox Licensing FAQ
+
+---
+
+Previous: [0.12 When it does not start](../../module-0-before-the-first-class/0-12-when-it-does-not-start/) · Next: [1.1 What Linux is](../../module-1-meeting-linux/1-01-what-linux-is/)

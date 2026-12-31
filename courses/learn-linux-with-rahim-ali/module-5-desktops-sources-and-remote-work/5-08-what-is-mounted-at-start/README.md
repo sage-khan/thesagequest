@@ -2,13 +2,14 @@
 
 *fstab, UUIDs and blkid, and how to change them without breaking the start*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The file system table
 
-At the end of one class Rahim stopped and said, I am not sure I taught you this. Come to the whiteboard.
+At the end of one class Rahim stopped and said, I am not sure I taught you this. Come to the whiteboard. It was this file.
 
-It was this file.
+> **One file tells the machine what to mount, and where, every time it starts**  
+> A wrong line there can stop the start. Rahim's advice: practise in a virtual machine, and take a snapshot first.
 
 And this is where it comes in when the machine starts.
 
@@ -43,6 +44,9 @@ The partition the computer starts from. And one more line. Each line has six fie
 ## Names and UUIDs
 
 Why the long numbers, and not simply sda?
+
+> **sda today can be sdb tomorrow. The UUID stays with the file system**  
+> Names follow the order in which disks are found at start. The UUID is written when the file system is made.
 
 Here are our disks.
 
@@ -106,17 +110,14 @@ He mounted his home storage the same way, over SSH.
 
 Mounting has one more use, and in it, a single wrong option can spoil a case.
 
-## Your turn
+> **Evidence is mounted so that nothing can be written to it**  
+> Attach the image with losetup -r, then mount -o ro,noload,noexec,nodev. noload tells ext4 not to load its journal, and noexec keeps its programs from running.
 
-Now on a virtual machine, never on the one you work on.
-
-A short check. Why does fstab name disks by UUID?
-
-Because names can change between starts. You added a line to fstab. What do you run before restarting?
-
-Find mount minus minus verify, and mount -a. Back up the file, name disks by UUID, and check before you restart. Next, disks that grow while the machine runs.
+Back up the file, name disks by UUID, and check before you restart. Next, disks that grow while the machine runs.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. In a virtual machine, take a snapshot.
 2. Add a small second disk, make ext4 on it, read its UUID with blkid.
@@ -150,3 +151,7 @@ Find mount minus minus verify, and mount -a. Back up the file, name disks by UUI
 - systemd-fstab-generator(8), systemd.mount(5)
 - kernel docs: ramfs, rootfs and initramfs
 - sshfs(1)
+
+---
+
+Previous: [5.7 Files across machines](../../module-5-desktops-sources-and-remote-work/5-07-files-across-machines/) · Next: [5.9 LVM and ZFS on a running system](../../module-5-desktops-sources-and-remote-work/5-09-lvm-and-zfs-on-a-running-system/)

@@ -2,13 +2,14 @@
 
 *Copy, sync and mount over SSH, then back it all up on a schedule*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Copying with scp
 
-Now we can log in without a password. Rahim used that straight away, to move files.
+Now we can log in without a password. Rahim used that straight away, to move files. The second machine here is just another account.
 
-The second machine here is just another account.
+> **With the key in place, copying to another machine is one command**  
+> No password asked, as in the last lesson. The second machine here is an account called learner.
 
 scp copies a file across. The far side first, then where it should go.
 
@@ -47,6 +48,9 @@ The first run sends everything. Add one file on the other machine, run the same 
 ## Mounting a far folder
 
 In class he also mounted a folder over FTP, and then warned us off it.
+
+> **FTP sends your password as plain text**  
+> Rahim mounted a folder over FTP in class, then told us never to use it, even at home. Anyone listening on the network reads it.
 
 So these are the three we keep.
 
@@ -108,17 +112,14 @@ And a minute later.
 
 For evidence, arriving is not enough. You have to prove nothing changed on the way.
 
-## Your turn
+> **A copy is proven whole only when both ends give the same hash**  
+> Run sha256sum on the file where it came from and where it arrived. Matching values mean not one bit changed on the way, which is what evidence needs.
 
-Now on your own machines.
-
-A short check. You copy a folder with scp and get not a regular file. What is missing?
-
-Minus r, small r. You run the same rsync twice. What travels the second time?
-
-Only what changed. Copy, sync, mount, and let cron repeat it. Next, what is mounted when the machine starts.
+Copy, sync, mount, and let cron repeat it. Next, what is mounted when the machine starts.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Copy one file and one folder from a second machine with scp.
 2. Copy the folder with rsync, change one file there, run rsync again.
@@ -151,3 +152,7 @@ Only what changed. Copy, sync, mount, and let cron repeat it. Next, what is moun
 - scp(1), rsync(1), sshfs(1), fusermount3(1), zip(1)
 - OpenSSH 9.0 release notes
 - RFC 959, File Transfer Protocol
+
+---
+
+Previous: [5.6 SSH keys and good passwords](../../module-5-desktops-sources-and-remote-work/5-06-ssh-keys-and-passwords/) · Next: [5.8 What is mounted at start](../../module-5-desktops-sources-and-remote-work/5-08-what-is-mounted-at-start/)

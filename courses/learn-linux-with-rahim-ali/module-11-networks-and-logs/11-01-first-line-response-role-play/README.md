@@ -2,15 +2,19 @@
 
 *A Saturday morning, seven people, one incident*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 11](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why a role play
 
-Day three of Rahim's programme began with a game.
+Day three of Rahim's programme began with a game. Here is why.
 
-Here is why.
+> **Most of incident handling is talking to people who want different things**  
+> Rahim opened day three with this exercise from ENISA, the EU's cybersecurity agency. It needs almost no technical knowledge.
 
 The story comes from ENISA.
+
+> **The scenario and its characters are ENISA's**  
+> Incident Handling in Live Role Playing, handbook for teachers, September 2014. Retold here in our own words; the answers at each stop are ours.
 
 Seven people, and each wants something different.
 
@@ -30,6 +34,9 @@ Seven people, and each wants something different.
 
 It starts on a Saturday.
 
+> **Saturday morning. Alice logs in over the VPN. Her project folder is empty, and so are others**  
+> She calls the engineer on duty, Charlie.
+
 The first stop is Charlie's.
 
 **Stop 1: Charlie takes the call**
@@ -41,7 +48,13 @@ The first stop is Charlie's.
 
 So he escalates.
 
+> **Escalate now. A deleted share and a user account with powers it should not have is a security incident**  
+> Charlie calls Ernest, the company's CERT officer. Lesson 9.3: triage.
+
 Then it gets worse.
+
+> **Then the phone rings. A caller says he has the files, and wants money for them**  
+> He even knows the company has a CERT.
 
 Now Ernest decides what comes first.
 
@@ -53,6 +66,9 @@ Now Ernest decides what comes first.
 4. Tell the CEO. Paying, police and customers are his decisions.
 
 And the CEO is at home.
+
+> **The CEO wants to stay at the party. The decision still has to be his**  
+> Give him a short, clear summary: what happened, what is done, what he must decide, by when.
 
 ## Outside help
 
@@ -68,7 +84,13 @@ Ernest needs people outside the company.
 
 The vendor has a secret.
 
+> **The vendor already knew. A student found the flaw and wanted pay before giving details. They refused, and told no customers**  
+> How and when to disclose a flaw is still argued over. ENISA's handbook says so too.
+
 And one question is left.
+
+> **How did he get Alice's password? A job offer by email, with a keylogger inside**  
+> Did the team find it? If not, he can come back. Lesson 10.4, and email in 12.2.
 
 Here is what the story teaches.
 
@@ -79,17 +101,11 @@ Here is what the story teaches.
 3. Each person decides only what is theirs to decide.
 4. Outside teams help when asked clearly, and early.
 
-## Your turn
-
-Now play it with your team.
-
-A short check. What does Charlie do before changing anything?
-
-He reads the server's logs and writes down the times. Who decides whether to pay the caller?
-
-The CEO. Know your part, keep the evidence, and call the right people early. Next, network traces.
+Know your part, keep the evidence, and call the right people early. Next, network traces.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Seven people; each reads only their own role. One more is the game master.
 2. The game master knows the whole story, gives out facts when it is time, and can stop the clock.
@@ -119,3 +135,7 @@ The CEO. Know your part, keep the evidence, and call the right people early. Nex
 
 - ENISA, Incident Handling in Live Role Playing, handbook for teachers, September 2014. Reproduction is authorised provided the source is acknowledged
 - Rahim's incident response programme, sessions 3.1 and 3.2
+
+---
+
+Previous: [10.9 Memory](../../module-10-conducting-investigations/10-09-memory/) · Next: [11.2 Network traces of an incident](../../module-11-networks-and-logs/11-02-network-traces/)

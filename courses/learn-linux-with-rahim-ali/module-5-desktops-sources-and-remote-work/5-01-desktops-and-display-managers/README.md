@@ -2,13 +2,11 @@
 
 *What happens between switching on and seeing your desktop*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## From login to desktop
 
-In this class, Rahim explained what draws the screen. He began with the login screen.
-
-The program behind the login screen is the display manager.
+In this class, Rahim explained what draws the screen. He began with the login screen. The program behind the login screen is the display manager.
 
 ![desk](images/desk-4.png)
 
@@ -23,6 +21,9 @@ After you log in, it starts a desktop. He knew three display managers well, and 
 | LightDM, the Light Display Manager | Xfce, MATE and others |
 
 As he said, the pairs are habits, not rules.
+
+> **Any display manager can start any desktop**  
+> The usual pairs simply look and work best together.
 
 ## On our machine
 
@@ -52,6 +53,9 @@ And which desktop. SDDM, LightDM, Xfce and KDE can all be installed beside it.
 
 His notes said GNOME is built by Red Hat.
 
+> **GNOME is a community project. Red Hat is its largest contributor**  
+> Volunteers and paid developers from several companies work on it. KDE has its own community.
+
 ## Toolkits
 
 Programs draw their windows with a toolkit.
@@ -75,7 +79,13 @@ A Qt program on GNOME still works. apt brings the Qt libraries with it, as a dep
 
 Then he went deeper, into how a window reaches the screen. For decades, the answer was X.
 
+> **X11: programs ask an X server to draw for them**  
+> X began at MIT in 1984, X11 came in 1987, both made to work over a network. The program and the screen could be on different machines.
+
 On a single desktop, the server in the middle was one step too many. That is why Wayland was made.
+
+> **Wayland is a protocol, not a display manager**  
+> Programs talk to the compositor, which is the display server and draws the screen. Begun in 2008.
 
 The compositor is the third box.
 
@@ -95,17 +105,11 @@ In GNOME, the shell itself does the drawing. Older programs still run, since a h
 
 What is left runs on Wayland.
 
-## Your turn
-
-Now on your own machine. Try another display manager in a virtual machine first.
-
-A short check. Which program shows the login screen on Ubuntu?
-
-The answer is GDM. What is Wayland?
-
-A protocol between programs and the compositor. Login screen, desktop, compositor. Next, choosing a server.
+Login screen, desktop, compositor. Next, choosing a server.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Find your session type with echo $XDG_SESSION_TYPE.
 2. Check which display manager runs with systemctl status display-manager.
@@ -139,3 +143,7 @@ A protocol between programs and the compositor. Login screen, desktop, composito
 - Wikipedia: Wayland, X Window System, GNOME, SDDM
 - LightDM README (GitHub)
 - manual 4.1
+
+---
+
+Previous: [4.8 The clock and log rotation](../../module-4-hardware-and-start/4-08-clock-and-log-rotation/) · Next: [5.2 Choosing a server, and other distributions](../../module-5-desktops-sources-and-remote-work/5-02-choosing-a-server/)

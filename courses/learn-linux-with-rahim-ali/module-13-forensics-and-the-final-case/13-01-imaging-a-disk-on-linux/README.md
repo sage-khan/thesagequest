@@ -2,13 +2,14 @@
 
 *The same steps as FTK Imager, with case details kept inside the image*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 13](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Formats
 
-This lesson is about imaging a disk on Linux.
+This lesson is about imaging a disk on Linux. We have done part of this already.
 
-We have done part of this already.
+> **In lesson 10.3 we copied a disk with dd and proved it with hashes**  
+> Rahim showed the same steps in FTK Imager on Windows. Linux has tools that match it step for step.
 
 An image can take more than one form.
 
@@ -84,17 +85,14 @@ Then clean up.
 
 Which one to use?
 
-## Your turn
+> **Raw for any tool. E01 when the image travels: its details and its hash go with it**  
+> Whichever you choose, write the hashes into your notes as well, lesson 12.3.
 
-Now image a disk yourself.
-
-A short check. Which format keeps the case number inside the image?
-
-E01. What does ewfverify do?
-
-It recomputes the hash, and compares. One disk, three copies, one hash. Next, Autopsy.
+One disk, three copies, one hash. Next, Autopsy.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make a small practice disk and attach it read-only.
 2. Image it with dcfldd and with ewfacquire, with your own case details.
@@ -126,3 +124,7 @@ It recomputes the hash, and compares. One disk, three copies, one hash. Next, Au
 - dcfldd manual
 - NIST SP 800-86, section 4
 - Rahim's incident response programme, session 2.2
+
+---
+
+Previous: [12.5 Linux for the investigator](../../module-12-threats-email-reports-systems/12-05-linux-for-the-investigator/) · Next: [13.2 Autopsy](../../module-13-forensics-and-the-final-case/13-02-autopsy/)

@@ -2,11 +2,14 @@
 
 *Where your software comes from, and why patching it is not optional*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why updates matter
 
 Rahim opened this class with a warning. In December 2021 the world was talking about Log4j.
+
+> **December 2021: one line typed into a login form could take over a server**  
+> Log4Shell, CVE-2021-44228, scored 10 out of 10. A logging library ran code it was sent. The patch came out in days. Finding every program that carried the library took far longer.
 
 Log4j is a library that writes log messages for programs written in Java. An attacker could type one special line into a login form. The server wrote it to its log, and the library fetched and ran the attacker's code. From there, a remote shell on the server. The patch came out in days. His point was the hard part. Nobody knew where to patch, because the library was hidden inside thousands of programs. So keep your machine updated. Our own lab machine, a few months after it was installed, had four hundred twenty eight updates waiting, three hundred twelve of them for security.
 
@@ -70,17 +73,14 @@ Every file of tree, listed. And the tool itself. tree draws a folder and everyth
 
 The package system also remembers what each file should look like. On a machine you suspect, that is a quick first look for a swapped program, though an intruder with root can change that record too.
 
-## Your turn
+> **dpkg can check installed files against the md5 sums their packages brought**  
+> dpkg --verify prints only the files that differ; a 5 in the third place means the content changed. /var/log/dpkg.log keeps the date of every install and removal. A first look only: root can change both.
 
-Now it is up to you. Count your waiting updates, then search, download, install and remove tree.
-
-A short check. Which file would you install on Fedora?
-
-The dot R P M. And you downloaded tree's dot deb into the folder you are in. How do you install it?
-
-sudo apt install, dot slash, and the full name. Update first, ask questions later. Next, we start writing shell scripts.
+Update first, ask questions later. Next, we start writing shell scripts.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Run apt list --upgradable. How many updates are waiting?
 2. Search for tree with apt search and read apt show tree.
@@ -100,6 +100,10 @@ sudo apt install, dot slash, and the full name. Update first, ask questions late
 
 2. You downloaded this file into the folder you are in. How do you install it?
 
+   ```
+   tree_2.3.1-1_amd64.deb
+   ```
+
    - sudo apt install tree_2.3.1-1
    - sudo apt install ./tree_2.3.1-1_amd64.deb
    - sudo dpkg tree
@@ -114,3 +118,7 @@ sudo apt install, dot slash, and the full name. Update first, ask questions late
 - Arch wiki, pacman
 - DNF5 README, rpm-software-management
 - man apt, man dpkg
+
+---
+
+Previous: [2.10 Special rights and access lists](../../module-2-users-editors-and-rights/2-10-special-rights-and-acls/) · Next: [3.2 Shell scripts: variables, quotes and sums](../../module-3-software-and-scripts/3-02-variables/)

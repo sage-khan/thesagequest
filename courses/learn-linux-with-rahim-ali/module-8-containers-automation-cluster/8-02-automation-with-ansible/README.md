@@ -2,17 +2,24 @@
 
 *Describe a server once, and let a tool make it so, again and again*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 8](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why automate
 
-Setting up one server by hand is fine. Setting up many is not.
+Setting up one server by hand is fine. Setting up many is not. The reason is simple.
 
-The reason is simple.
+> **Ten servers by hand means ten chances to forget a step**  
+> Configuration management writes the steps down as code, and a tool applies them the same way everywhere.
 
 Rahim chose Ansible for his class.
 
+> **Ansible needs nothing on the servers it manages: only SSH and Python**  
+> Rahim's notes: agentless, written in Python, free, with a paid edition. It logs in with the accounts the servers already have.
+
 One line in his notes mixes up two tools.
+
+> **His notes called MAAS Ubuntu's version of Ansible. MAAS installs bare-metal machines**  
+> MAAS gives a server its operating system. Ansible configures what runs on it. They work well together.
 
 ## First steps
 
@@ -56,9 +63,15 @@ And run it again.
 
 That difference is the point.
 
+> **Ansible checks first and changes only what differs**  
+> Run it once or a hundred times, the result is the same. That is what makes it safe to run often.
+
 ## Ansible in an incident
 
 The same reach helps an investigator.
+
+> **In an incident, the same tool asks a hundred servers the same question at once**  
+> Who is logged in, which processes run, what changed. Answers come back side by side.
 
 And it can collect evidence.
 
@@ -78,9 +91,18 @@ One setting decides whether you trust the right machine.
 
 Rahim's rule was firm.
 
+> **Rahim: never turn host key checking off in production**  
+> The key proves you reach the real server. Without it, a machine in the middle receives your commands and passwords.
+
 And his warning was right.
 
+> **His notes also called Ansible a hacking tool. MITRE agrees**  
+> ATT&CK T1072: whoever controls the deployment tool controls every machine it reaches. Guard its keys like root's password.
+
 Finally, where playbooks live.
+
+> **Keep playbooks in git. GitHub takes a token or an SSH key, not your password**  
+> Account passwords for git stopped working on 13 August 2021.
 
 In our lab, we removed it all again.
 
@@ -88,17 +110,11 @@ In our lab, we removed it all again.
 
 *Ansible, its files and the test changes gone, sudo locked.*
 
-## Your turn
-
-This time, use two virtual machines.
-
-A short check. What must the managed servers have for Ansible?
-
-SSH and Python. No agent. You run the same playbook a second time. What changes?
-
-Only what differs from the playbook. Write the server down as code, and guard the tool that reaches everything. Next, finding faults in a calm order.
+Write the server down as code, and guard the tool that reaches everything. Next, finding faults in a calm order.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Install ansible-core on one and give it an SSH key to the other.
 2. Write an inventory and ping the second machine.
@@ -130,3 +146,7 @@ Only what differs from the playbook. Write the server down as code, and guard th
 - Canonical: MAAS
 - GitHub blog: token authentication requirements for Git operations (2020)
 - MITRE ATT&CK T1072, Software Deployment Tools
+
+---
+
+Previous: [8.1 Containers and Kubernetes](../../module-8-containers-automation-cluster/8-01-containers-and-kubernetes/) · Next: [8.3 Finding faults in a calm order](../../module-8-containers-automation-cluster/8-03-finding-faults-in-a-calm-order/)

@@ -2,7 +2,15 @@
 
 *Seven fields, a hidden twin, and a folder that every new user copies*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+sudo userdel -r trainee 2>/dev/null; cd
+```
 
 ## One line per user
 
@@ -42,7 +50,15 @@ Into slash etc slash shadow, which only root and the shadow group can read. Here
 
 *The start of a hash. $6$ is SHA-512, set by the lab's install file.*
 
-A password set the normal way today looks different. Let us make a new user, trainee, and give that user a password with the command passwd. The typing stays invisible, and then we look at the start of its line in the shadow file. Dollar y dollar means yescrypt, the method Ubuntu uses today.
+A password set the normal way today looks different. Let us make a new user, trainee, and give that user a password with the command passwd. The typing stays invisible, and then we look at the start of its line in the shadow file.
+
+```bash
+sudo useradd -m -s /bin/bash trainee
+sudo passwd trainee
+sudo grep trainee /etc/shadow | cut -c1-12
+```
+
+Dollar y dollar means yescrypt, the method Ubuntu uses today.
 
 **The start tells the method**
 
@@ -55,9 +71,16 @@ A password set the normal way today looks different. Let us make a new user, tra
 
 He said that with the shadow file and some skill, you could reverse the hashes. That is not how it works. Nobody reverses a hash. They guess.
 
+> **A hash is not reversed. It is guessed**  
+> An attacker hashes word after word and compares. That is why /etc/shadow is closed, and why slow methods like yescrypt exist.
+
 ## Who am I
 
 When the prompt does not show your name, as in some forensic shells or on a phone, one command tells you.
+
+```bash
+whoami
+```
 
 ## How a new user is made
 
@@ -101,17 +124,11 @@ The comment now has two parts, split by a comma. usermod refuses to change the n
 
 *userdel -r takes the home folder too. The warning only says there was no mail, and the 0 says no line for rahim is left.*
 
-## Your turn
-
-Now it is up to you. Read your own line, compare the two files, make a user from a skeleton, change it, and remove it.
-
-A short check. The second field is x. What does it mean?
-
-The hash is in slash etc slash shadow. And where do Documents and Pictures in a new home come from?
-
-From xdg user dirs, at the first desktop login. One line per user, and the secrets kept apart. Next, the shell and its environment.
+One line per user, and the secrets kept apart. Next, the shell and its environment.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Read your own line in /etc/passwd and name its seven fields.
 2. Compare ls -l of /etc/passwd and /etc/shadow.
@@ -142,3 +159,7 @@ From xdg user dirs, at the first desktop login. One line per user, and the secre
 ## Sources
 
 - man passwd (5), man shadow (5), man login.defs, man crypt (5), man useradd, man usermod, man userdel, man xdg-user-dirs-update
+
+---
+
+Previous: [2.4 Help, man pages and kinds of commands](../../module-2-users-editors-and-rights/2-04-help-and-kinds-of-commands/) · Next: [2.6 The shell and its environment](../../module-2-users-editors-and-rights/2-06-shell-and-environment/)

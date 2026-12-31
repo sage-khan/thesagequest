@@ -2,11 +2,14 @@
 
 *Six choices on one page, and the one that fits you*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## One question first
 
 Now we come to the page that confuses nearly everybody. Normal, LVM, encrypted, ZFS. What should I press? Begin with one question. What happens if somebody steals this computer? When you can answer it, the rest is easy.
+
+> **What happens if somebody steals this computer?**  
+> Answer this question first. The rest of the page becomes easy.
 
 ## The six choices
 
@@ -21,6 +24,15 @@ The second one encrypts the disk with a passphrase. The third one lets a chip in
 ## What lies on the disk
 
 On the disk, the normal way is the one you know already. One small partition, and one big one.
+
+**What lies on the disk**
+
+| Disk | Parts, from the start of the disk |
+|---|---|
+| Normal | EFI; / (ext4) |
+| LVM | EFI; /boot; a pool of space, and / in it (can grow later) |
+| Encrypted | EFI; /boot (readable); locked, and the pool inside (needs your passphrase) |
+| ZFS | EFI; /boot (zfs); swap; / (zfs, with checksums) |
 
 LVM puts a layer between the disk and the partitions. The big part becomes a pool, and the system takes space from this pool. Later you can add another disk to the pool, and let the system grow while it is running.
 
@@ -88,25 +100,23 @@ If this is your first Linux, on a desktop at home, we recommend no encryption.
 
 If it is a laptop and it leaves the house, encrypt it with a passphrase. LVM is useful on a server, when you know that disks will be added. And ZFS is for a second machine, when you want to learn it, and you have a good backup. You cannot change this later with a click. You would install again. So take one more minute now.
 
+> **You cannot change this later with a click**  
+> From normal to ZFS, or from normal to encrypted, means installing again. So take one more minute now.
+
 ## Running or switched off
 
 Encryption changes the work of an investigator in the same way as the work of a thief. Switched off, the disk is unreadable to both of them. While the computer runs, the key sits in its memory, and the disk is open.
 
+> **While an encrypted computer runs, its key sits in memory and the disk is open**  
+> An investigator who finds one running thinks twice before pulling the plug. A copy made then may be the only readable one.
+
 So an investigator who finds an encrypted laptop still running does not pull the plug first. A copy of the open files, made right then, may be the only one anyone can read.
 
-## Your turn
-
-Now I want you to write one sentence about what a thief would find on your computer. Then open this page in a virtual machine, choose, and look at the list on the last page. Go back, choose another one, and compare.
-
-## Check yourself
-
-Your laptop is encrypted, it is on, and you are logged in. A thief takes it out of your hands. Are your files protected?
-
-No, not at all. The disk is open while you work. So lock the screen when you stand up. One disk with ZFS reports a damaged file. Can it repair the file?
-
-Normally not. It found the damage, but the second copy is missing. That is what your backup is for. When in doubt, take the simple one, and make a backup. The lesson after this one divides the disk by hand.
+When in doubt, take the simple one, and make a backup. The lesson after this one divides the disk by hand.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write one sentence. What would a thief find on your computer?
 2. In a virtual machine, open the page with the six choices.
@@ -141,3 +151,7 @@ Normally not. It found the damage, but the second copy is missing. That is what 
 - man cryptsetup-luksSuspend
 - NIST SP 800-86, section 5.2.2
 - RFC 3227
+
+---
+
+Previous: [0.8 How a disk is divided](../../module-0-before-the-first-class/0-08-how-a-disk-is-divided/) · Next: [0.10 Dividing the disk by hand](../../module-0-before-the-first-class/0-10-dividing-the-disk-by-hand/)

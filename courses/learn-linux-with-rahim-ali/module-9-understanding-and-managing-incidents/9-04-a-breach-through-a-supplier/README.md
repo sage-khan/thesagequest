@@ -2,13 +2,14 @@
 
 *Target, 2013, step by step*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 9](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The case
 
-Rahim liked to teach with real cases.
+Rahim liked to teach with real cases. This one comes from a public report.
 
-This one comes from a public report.
+> **Rahim taught incidents with real cases. This one is told by a US Senate committee report**  
+> March 2014, built on press reports and expert analyses. The full forensic story was not public then, and the report says so.
 
 What was taken.
 
@@ -20,6 +21,9 @@ What was taken.
 | names, addresses, phones, emails | up to 70 million customers | 10 January 2014 |
 
 And how Target found out.
+
+> **Target learned of the breach from outside: the Department of Justice, on 12 December**  
+> Lesson 9.2: the first sign can be a call from someone else. Cards used between 27 November and 18 December were affected.
 
 ## The kill chain
 
@@ -39,9 +43,15 @@ The report reads the attack as a kill chain of seven steps.
 
 Here is the point of it.
 
+> **The attacker must finish every step. The defender only has to stop one**  
+> The idea comes from a Lockheed Martin paper of 2011; the Senate report uses it to look for the missed chances.
+
 ## Step by step
 
 It started with a supplier.
+
+> **The way in was reportedly a small heating and refrigeration contractor**  
+> It had remote access to Target's network for billing and projects. Phishing emails reportedly stole its login two months or more before the breach.
 
 The report lists the chances to stop it.
 
@@ -56,11 +66,23 @@ The report lists the chances to stop it.
 
 The hardest one to read.
 
+> **The intrusion detection system sent alerts at each install. Nobody acted on them**  
+> 30 November, 2 and 3 December, by the report. The automatic delete was switched off. The antivirus had also flagged the same server.
+
 Why might that happen?
+
+> **One reason the report suggests: if a system alarms all day, a real alarm looks like noise**  
+> The alert was called simply malware.binary. Tuning alerts so that each one matters is part of the work.
 
 And the timing was chosen.
 
+> **The data left during shop hours, to hide among the busy traffic**  
+> Between 10 in the morning and 6 in the evening, by the analysis the report cites. Lesson 6.5: knowing normal traffic is how you notice.
+
 One more fact.
+
+> **Target had passed a payment-card security assessment in September 2013**  
+> Passing an audit shows the controls existed on the day. It does not show that anyone answered the alarm.
 
 ## On our machines
 
@@ -76,17 +98,11 @@ You have practised each of these lessons already.
 | an alert needs an owner | fail2ban, auditd, journal | 8.5 |
 | know normal | a written profile | 9.3 |
 
-## Your turn
-
-Now look at your own suppliers.
-
-A short check. In the kill chain, how many steps must the defender stop?
-
-One. What did the intrusion detection system do?
-
-It raised alerts. The alarm rang. A response plan decides who answers it. Next, priorities, notification and metrics.
+The alarm rang. A response plan decides who answers it. Next, priorities, notification and metrics.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. List every outside company that can log in to your systems.
 2. For each: what can it reach, does it need a second factor, who reads its logins?
@@ -116,3 +132,7 @@ It raised alerts. The alarm rang. A response plan decides who answers it. Next, 
 
 - US Senate Commerce Committee, majority staff report: A 'Kill Chain' Analysis of the 2013 Target Data Breach (26 March 2014)
 - Rahim's incident response programme, sessions 1.4 and 1.5
+
+---
+
+Previous: [9.3 Managing an incident](../../module-9-understanding-and-managing-incidents/9-03-managing-an-incident/) · Next: [9.5 Priorities, notification and metrics](../../module-9-understanding-and-managing-incidents/9-05-priorities-notification-metrics/)

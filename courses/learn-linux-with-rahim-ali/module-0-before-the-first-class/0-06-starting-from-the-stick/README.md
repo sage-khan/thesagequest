@@ -2,7 +2,7 @@
 
 *The boot menu, UEFI and Secure Boot*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The button
 
@@ -17,6 +17,9 @@ Then it goes from drive to drive, and looks for something that it can start. And
 ## The boot menu
 
 The easiest way is the boot menu. It is a choice for this one time only. Tomorrow the computer starts from the disk again.
+
+> **The boot menu lets you choose, for this one time**  
+> Nothing is changed for tomorrow. The next start goes to the disk again.
 
 Every maker uses another key. F12 is the most common.
 
@@ -80,19 +83,26 @@ Now take your time. Choose try Ubuntu, and test everything that you need every d
 
 *Take Try Ubuntu first. Test Wi-Fi, sound, the touchpad and the camera.*
 
+## Before the system
+
+On an installed Ubuntu, these are its boot programs, on the small EFI partition. The firmware starts them before Linux itself.
+
+![The boot programs on the EFI partition of an installed Ubuntu. They run before Linux does.](images/boot-11-efi.png)
+
+*The boot programs on the EFI partition of an installed Ubuntu. They run before Linux does.*
+
+Malware can hide here too. It is called a bootkit, and it starts before the system, and before any virus scanner.
+
+> **Malware that hides in the start runs before the system**  
+> It is called a bootkit. Secure Boot refuses a boot program without a valid signature, one more reason to leave it on.
+
+Secure Boot makes this harder, because it refuses a boot program without a valid signature. That is one more reason to leave it switched on.
+
+Try it first, install it later. In the next lesson we go through the installer, screen by screen.
+
 ## Your turn
 
-Now I want you to find the key of your computer, start from the stick, and test five things. Then restart without the stick. Everything must be as before.
-
-## Check yourself
-
-You used the boot menu today. What happens tomorrow, without the stick?
-
-The computer starts from the disk as always. The menu counts only for one start. Must you switch Secure Boot off?
-
-No, not at all. Ubuntu is signed, so leave it on. Try it first, install it later. In the next lesson we go through the installer, screen by screen.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Find the key for the boot menu of your computer. Often the first screen names it.
 2. Start from the stick, and choose Try Ubuntu.
@@ -122,3 +132,8 @@ No, not at all. Ubuntu is signed, so leave it on. Try it first, install it later
 - Ubuntu documentation: Install Ubuntu Desktop
 - Microsoft: Secure Boot
 - Ventoy documentation: Secure Boot
+- MITRE ATT&CK T1542.003 Bootkit
+
+---
+
+Previous: [0.5 Before you install](../../module-0-before-the-first-class/0-05-before-you-install/) · Next: [0.7 The installer, screen by screen](../../module-0-before-the-first-class/0-07-the-installer-screen-by-screen/)

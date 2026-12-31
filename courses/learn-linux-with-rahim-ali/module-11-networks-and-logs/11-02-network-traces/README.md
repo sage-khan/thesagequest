@@ -2,13 +2,14 @@
 
 *Every attack has to cross the network*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 11](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Where the evidence is
 
-This lesson is about the network.
+This lesson is about the network. It keeps records the attacker usually cannot reach.
 
-It keeps records the attacker usually cannot reach.
+> **An attacker can clean a machine. The network devices kept their own records**  
+> Know where those records are, and who can get them for you, before the incident.
 
 Here is where they are.
 
@@ -25,6 +26,9 @@ Here is where they are.
 | DHCP server | which machine had which address, and when |
 
 A map tells you which ones to ask.
+
+> **Keep a current map of your network. It tells you which devices the traffic crossed**  
+> Traffic between your own machines is east-west; traffic in and out through the firewall is north-south. Attackers move east-west too.
 
 ## What to look for
 
@@ -51,6 +55,9 @@ Routers and switches record flows.
 | first and last seen | when |
 
 Two ports deserve attention.
+
+> **Port 22 is SSH; port 445 is Windows file sharing. Both are normal, and both are used to move sideways**  
+> Ask whether that machine usually talks to that one on that port.
 
 ## A capture of our own
 
@@ -92,6 +99,9 @@ Here are the web requests.
 
 Always with the real time.
 
+> **Show packets with their real date and time, so they line up with the logs**  
+> In Wireshark: View, Time Display Format. Captures store UTC; set the display, and note UTC.
+
 Look at the repeated request.
 
 ![A little over two seconds apart, every time. People do not click that regularly; programs do.](images/net-03-http.png)
@@ -112,23 +122,20 @@ And take the file out.
 
 One warning about names.
 
+> **Names resolved today may not be the names of that day**  
+> Wireshark's guide warns that resolved names may be missing later or on another machine. Record the addresses.
+
 Then we clean up.
 
 ![The lab removed, the tools taken off again, and sudo locked.](images/net-07-clean.png)
 
 *The lab removed, the tools taken off again, and sudo locked.*
 
-## Your turn
-
-Now capture an incident of your own.
-
-A short check. One machine sent one attempt to each of hundreds of ports. What is it?
-
-That is a port scan. Requests to the same address, exactly every sixty seconds, all night. What do you suspect?
-
-Command and control. Know where the network keeps its records, and read them with the right time. Next, logs on Linux.
+Know where the network keeps its records, and read them with the right time. Next, logs on Linux.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Capture your loopback while you fetch a file and run a loop that calls out every few seconds.
 2. Find the file's request and its time, and the loop's interval.
@@ -160,3 +167,7 @@ Command and control. Know where the network keeps its records, and read them wit
 - Wireshark User's Guide, name resolution
 - RFC 3954 (NetFlow version 9) and RFC 7011 (IPFIX)
 - Rahim's incident response programme, session 3.3
+
+---
+
+Previous: [11.1 First-line response, as a role play](../../module-11-networks-and-logs/11-01-first-line-response-role-play/) · Next: [11.3 Logs on Linux](../../module-11-networks-and-logs/11-03-logs-on-linux/)

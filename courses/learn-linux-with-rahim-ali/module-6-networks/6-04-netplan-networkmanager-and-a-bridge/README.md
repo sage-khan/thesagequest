@@ -2,13 +2,11 @@
 
 *Where the network settings live, and how virtual machines join the LAN*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Where the settings live
 
-Rahim's work notes start in slash e t c slash netplan.
-
-Our machine has two files there. The installer wrote the first.
+Rahim's work notes start in slash e t c slash netplan. Our machine has two files there. The installer wrote the first.
 
 ![Written by the installer. Hands every card to NetworkManager.](images/np-01-files.png)
 
@@ -37,9 +35,15 @@ Desktops use NetworkManager. Servers usually use networkd.
 
 After an edit, Rahim ran netplan try first, and apply after.
 
+> **sudo netplan try puts the old settings back after 120 seconds, unless you confirm**  
+> Rahim used try first and apply after. On a remote server, try saves you from locking yourself out.
+
 ## A bridge for virtual machines
 
 Why a bridge?
+
+> **A bridge puts virtual machines on the same LAN as the host**  
+> Without it, libvirt gives them a private network behind NAT, 192.168.122.0/24, like a home router of their own.
 
 Rahim made his bridge with the nmcli command. First the bridge itself.
 
@@ -66,6 +70,9 @@ The reason is the spanning tree protocol.
 *STP on, 15 seconds per stage.*
 
 Ours needed forty three seconds.
+
+> **Our bridge needed 43 seconds before it had an address**  
+> STP listens, then learns, 15 seconds each, so that no loop forms. Then DHCP.
 
 Now the card carries no address.
 
@@ -100,6 +107,9 @@ Rahim also wrote the bridge into netplan by hand.
 
 One fix to his file.
 
+> **His file left dhcp4 on for the card as well. Turn it off**  
+> Netplan's own bridge example lets only the bridge ask for an address.
+
 And his bridge dot x m l tells KVM to use br0.
 
 **His bridge.xml, for KVM**
@@ -121,17 +131,14 @@ When we were done, we deleted the bridge.
 
 Every setting we made today sits in a file, and files can be changed by others too.
 
-## Your turn
+> **A changed network file can quietly send traffic somewhere else**  
+> ls -l /etc/netplan /etc/NetworkManager/system-connections shows when each was last changed. Compare that with the time a problem began.
 
-Now in a virtual machine of your own.
-
-A short check. What does netplan try do if you do not confirm?
-
-It puts the old settings back after two minutes. Under a bridge, which one should ask for the address?
-
-The bridge. The YAML says what, the renderer does it, and a bridge shares the card. Next, watching traffic.
+The YAML says what, the renderer does it, and a bridge shares the card. Next, watching traffic.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Look at the files in /etc/netplan and find the renderer.
 2. Make br0 with nmcli and add the card as its port.
@@ -164,3 +171,7 @@ The bridge. The YAML says what, the renderer does it, and a bridge shares the ca
 - Netplan documentation: netplan try, NetworkManager integration, bridge examples
 - nmcli examples (NetworkManager)
 - libvirt: network XML format
+
+---
+
+Previous: [6.3 Looking at your network](../../module-6-networks/6-03-looking-at-your-network/) · Next: [6.5 Watching traffic](../../module-6-networks/6-05-watching-traffic/)

@@ -2,13 +2,11 @@
 
 *One server, everything you learned, and a mark*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 8](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## His exercise
 
-Every course needs an end that shows what you can do.
-
-Rahim set his class this exercise.
+Every course needs an end that shows what you can do. Rahim set his class this exercise.
 
 **Rahim's final exercise**
 
@@ -53,6 +51,9 @@ Its certificate is the machine's own.
 
 That part of his exercise was never in a lesson of its own, so here it is.
 
+> **Two commands give Apache HTTPS: a2enmod ssl and a2ensite default-ssl**  
+> They use the test certificate of the ssl-cert package. A public site needs one from an authority such as Let's Encrypt, which first checks that you control the domain.
+
 Now the backup.
 
 ![Database and web files, with a checksum file. Both checksums match.](images/final-02-backup.png)
@@ -66,6 +67,9 @@ And its checksums. Then the real test: restore it.
 *Restored into a scratch database: the same three orders.*
 
 That step is the one most people skip.
+
+> **A backup you have never restored is a hope, not a backup**  
+> Rahim's cron case study copied files every minute. Ours adds the two checks that make a copy trustworthy: a checksum and a restore.
 
 Two timers keep it going.
 
@@ -101,29 +105,31 @@ Not enough to pass. Read the failures, fix them one by one, and check again.
 
 Some parts of his exercise need a server on the internet.
 
+> **Two parts of his exercise need a real server: a domain name and a certificate from Let's Encrypt**  
+> Do them when you rent one. Avoid panels whose installer runs as root straight from the internet, as lesson 7.7 showed.
+
 In our lab, we removed it all.
 
 ![All removed again, sudo locked.](images/final-09-clean.png)
 
 *All removed again, sudo locked.*
 
-## Your turn
+> **As in his exercise, extra credit for doing it again with Ansible**  
+> Turn each part into a task in a playbook (lesson 8.2), run it on a fresh machine, and mark it with the same script.
 
-Now it is your project.
-
-And, as Rahim offered, extra credit.
-
-A short check. When is a backup proven?
-
-When it has been restored and checked. The check gives 26 of 40. What do you do first?
-
-Read the failures, and fix one thing at a time. This was the Linux part. Next comes what Rahim built it for, incident response.
+And, as Rahim offered, extra credit. This was the Linux part. Next comes what Rahim built it for, incident response.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Build the shop on a test machine, by hand or with the setup script after reading it.
 2. Prove your backup by restoring it, and keep the commands in your notes.
 3. Run the check script. 28 of 40 passes. Then break something and find it.
+
+## Files for this lesson
+
+The [files](files/) folder holds [`setup-project.sh`](files/setup-project.sh), [`check-project.sh`](files/check-project.sh) and [`remove-project.sh`](files/remove-project.sh). Its README says how to use them.
 
 ## Check yourself
 
@@ -151,3 +157,7 @@ Read the failures, and fix one thing at a time. This was the Linux part. Next co
 - Ubuntu Server documentation: Apache2 modules, HTTPS; make-ssl-cert(8); letsencrypt.org: how it works
 - final-project/setup-project.sh, check-project.sh, remove-project.sh (this course)
 - sha256sum(1), mariadb-dump(1), systemd.timer(5), Ubuntu 26.04
+
+---
+
+Previous: [8.5 Closing the doors](../../module-8-containers-automation-cluster/8-05-closing-the-doors/) · Next: [9.1 What an incident is](../../module-9-understanding-and-managing-incidents/9-01-what-an-incident-is/)

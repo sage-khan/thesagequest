@@ -2,13 +2,14 @@
 
 *Who attacks, how, and what they leave behind*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Threat intelligence
 
-This lesson is about identifying threats.
+This lesson is about identifying threats. Start with what intelligence means.
 
-Start with what intelligence means.
+> **Threat intelligence is information you can act on**  
+> Rahim's test: it rests on evidence, it fits your situation, and it leads to a decision. A list of bad addresses nobody uses is only data.
 
 Then who attacks, and why.
 
@@ -22,6 +23,9 @@ Then who attacks, and why.
 | insiders | revenge, money, or a mistake |
 
 One kind of attacker has its own name.
+
+> **Advanced, persistent, a threat: skilled attackers who keep at one target for months**  
+> APT. Patience is what sets them apart; they will skip easy targets to reach the one they want.
 
 What they leave behind comes in three kinds.
 
@@ -50,6 +54,9 @@ Some indicators cost the attacker more than others.
 
 That is the point of the pyramid.
 
+> **The higher you detect, the more it costs the attacker to get past you**  
+> David Bianco's Pyramid of Pain, 2013, which Rahim used.
+
 An attack also moves in steps.
 
 **The kill chain**
@@ -66,6 +73,9 @@ An attack also moves in steps.
 
 And every step is a chance.
 
+> **Break any link, and the attack stops there**  
+> Hutchins, Cloppert and Amin at Lockheed Martin described these seven steps in 2011.
+
 What you find is worth sharing.
 
 **Sharing what you find**
@@ -79,6 +89,9 @@ What you find is worth sharing.
 ## A sweep of our own
 
 Now a sweep on the lab machine.
+
+> **On the lab machine we plant some harmless traces, then sweep for them as indicators**  
+> A script named like an invoice, an entry that starts it at login, and a job calling an address reserved for examples.
 
 Here are the indicators.
 
@@ -122,17 +135,11 @@ Then clean up.
 
 *The traces removed.*
 
-## Your turn
-
-Now sweep for your own traces.
-
-A short check. Which indicator is cheapest for an attacker to change?
-
-A file's hash. A cron line calling out every thirty minutes is which kind of indicator?
-
-It is a behaviour indicator, since it describes what the attacker does. Hashes catch yesterday's file. Behaviour catches the attacker. Next, email as evidence.
+Hashes catch yesterday's file. Behaviour catches the attacker. Next, email as evidence.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Plant a harmless file, an autostart entry and a cron line.
 2. Write their hash, address and name into indicator files, and sweep for each.
@@ -165,3 +172,7 @@ It is a behaviour indicator, since it describes what the attacker does. Hashes c
 - OASIS CTI documentation: STIX and TAXII
 - MISP project
 - Rahim's incident response programme, session 4.1
+
+---
+
+Previous: [11.5 A small SIEM with rsyslog](../../module-11-networks-and-logs/11-05-a-small-siem-with-rsyslog/) · Next: [12.2 Email as evidence](../../module-12-threats-email-reports-systems/12-02-email-as-evidence/)

@@ -2,19 +2,20 @@
 
 *Where the menu comes from, and how to change it*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The menu
 
-Last time, GRUB was one step of the start. Rahim gave it a class of its own.
-
-This is it. Most people never see it.
+Last time, GRUB was one step of the start. Rahim gave it a class of its own. This is it. Most people never see it.
 
 ![The menu on our lab machine. Ubuntu hides it. Press Esc while the machine starts.](images/repair-02-grub-menu.png)
 
 *The menu on our lab machine. Ubuntu hides it. Press Esc while the machine starts.*
 
 He began with the history.
+
+> **GRUB Legacy was one file you edited by hand. GRUB 2 writes its file for you**  
+> When people say GRUB today, they mean GRUB 2. Ours is version 2.14.
 
 ## Where grub.cfg comes from
 
@@ -37,6 +38,9 @@ Rahim showed the class how to read it, part by part. List those parts, and the n
 *00 writes the header, 05 the colours. 10_linux writes the entries for Ubuntu. 40 and 41: room for your own entries.*
 
 The Linux part is the one that matters most. And near the end there is space for you. He said the file is written exactly like Bash. Close, but not quite.
+
+> **The scripts are shell scripts. grub.cfg is in GRUB's own language**  
+> It looks like Bash, with if, then and fi, but GRUB reads it before any Linux is running.
 
 ## One entry
 
@@ -86,17 +90,14 @@ He warned the class twice: do this in a virtual machine. One wrong line, and the
 
 The e key that helps you repair a machine helps an intruder just as much.
 
-## Your turn
+> **Anyone at the keyboard can edit a GRUB entry, unless GRUB has a password**  
+> The GRUB manual says so plainly. With a changed kernel line, someone at the console can get a root shell. grub-mkpasswd-pbkdf2 makes the hash for a GRUB password.
 
-Now try it in your virtual machine.
-
-A short check. You set the timeout to five seconds and restarted. No menu. What did you forget?
-
-sudo update-grub. And where does your own entry belong?
-
-In forty custom. Change the settings, then write the file again. Next, disks and partitions.
+Change the settings, then write the file again. Next, disks and partitions.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Read /etc/default/grub.
 2. List /etc/grub.d and find the script for Linux.
@@ -128,3 +129,7 @@ In forty custom. Change the settings, then write the file again. Next, disks and
 
 - GNU GRUB manual (docs/grub.texi): Simple configuration, Shell-like scripting, Menu entry editor, Changes from GRUB Legacy
 - man update-grub (Ubuntu)
+
+---
+
+Previous: [4.3 How Linux starts](../../module-4-hardware-and-start/4-03-how-linux-starts/) · Next: [4.5 Disks and partitions](../../module-4-hardware-and-start/4-05-disks-and-partitions/)

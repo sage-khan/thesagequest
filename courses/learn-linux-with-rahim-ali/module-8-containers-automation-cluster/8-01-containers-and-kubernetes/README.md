@@ -2,13 +2,14 @@
 
 *Docker, Compose, and why a cluster needs a manager*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 8](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Containers and the kernel
 
-Part 8 begins with containers.
+Part 8 begins with containers. Rahim started where we left virtual machines.
 
-Rahim started where we left virtual machines.
+> **A virtual machine carries a whole operating system. A container shares the host's kernel**  
+> So a container starts in a second and weighs megabytes. The kernel keeps it apart with two features.
 
 Two kernel features do the work.
 
@@ -21,6 +22,9 @@ Two kernel features do the work.
 
 In class they were run together. Here is the correction.
 
+> **In class they were explained as one thing. They are two, and Docker uses both**  
+> The process owner is not a namespace either. Owners decide rights; namespaces decide what is visible.
+
 ## A first container
 
 In the lab, Docker comes from Ubuntu's own package.
@@ -30,6 +34,9 @@ In the lab, Docker comes from Ubuntu's own package.
 *Docker from Ubuntu's own package, running. The student is not in the docker group.*
 
 Notice the groups. That will matter later. Where do the images come from?
+
+> **Docker Hub is to Docker what Ubuntu's archive is to apt**  
+> Rahim's comparison. Images come from there; anyone can publish one, so choose official images and pin a version.
 
 One command starts a web server.
 
@@ -51,9 +58,15 @@ And from the host. And a cgroup, limiting memory.
 
 One more thing about where a container writes.
 
+> **A container writes to a thin layer of its own. Remove the container and that layer is gone**  
+> The image stays. In class: save work as a new image, or keep data in a volume.
+
 ## Investigating a container
 
 Now we look at a small incident.
+
+> **Now someone changes the running site and leaves a file in /tmp**  
+> An investigator asks four questions: what changed, what did it log, when did it start, and can I keep a copy?
 
 First, what changed.
 
@@ -91,6 +104,9 @@ The images are still there.
 
 One line in his notes needs a warning.
 
+> **His notes added the student to the docker group. Docker's own docs: that grants root-level privileges**  
+> Anyone who can run docker can mount the host's files into a container as root.
+
 Here is why.
 
 ![Root inside, counting the host's shadow file.](images/docker-09-root.png)
@@ -98,6 +114,9 @@ Here is why.
 *Root inside, counting the host's shadow file.*
 
 Attackers know this too.
+
+> **Attackers use the same door, to run a container or to break out of one**  
+> MITRE ATT&CK T1610 and T1611. Keep the docker group empty and use sudo, or rootless Docker.
 
 ## Compose and Kubernetes
 
@@ -119,7 +138,13 @@ In the lab, a smaller one.
 
 Then the bigger question: what happens at scale?
 
+> **A few containers you start by hand. Thousands need a manager: Kubernetes**  
+> It starts, connects, restarts and spreads containers over many machines. Rahim: this is an introduction, not a full course.
+
 His class tried it on one machine.
+
+> **For a lab on one machine, his class used MicroK8s**  
+> A full cluster comes in lesson 8.4. Kubernetes packages now come from pkgs.k8s.io; the old Google repository is frozen.
 
 In our lab, we removed Docker again.
 
@@ -127,17 +152,11 @@ In our lab, we removed Docker again.
 
 *Docker, its data and its group gone, sudo locked.*
 
-## Your turn
-
-Now in a virtual machine of your own.
-
-A short check. What do cgroups do?
-
-They limit and measure resources. What does membership of the docker group give?
-
-Root-level privileges. Containers share the kernel, so keep that door small. Next, automation with Ansible.
+Containers share the kernel, so keep that door small. Next, automation with Ansible.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Install docker.io and run nginx:alpine on port 8080.
 2. Change a file inside it, then read docker diff and docker logs.
@@ -170,3 +189,7 @@ Root-level privileges. Containers share the kernel, so keep that door small. Nex
 - Compose file reference: version (obsolete)
 - Kubernetes blog, 31 August 2023: legacy package repositories frozen
 - MITRE ATT&CK T1610 and T1611
+
+---
+
+Previous: [7.8 Keeping your scripts in git](../../module-7-your-own-server/7-08-keeping-your-scripts-in-git/) · Next: [8.2 Automation with Ansible](../../module-8-containers-automation-cluster/8-02-automation-with-ansible/)

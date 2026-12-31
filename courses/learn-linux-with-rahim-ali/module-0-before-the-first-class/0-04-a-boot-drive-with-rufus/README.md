@@ -2,13 +2,19 @@
 
 *Every field in its window, and the two that matter*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The idea
 
 In the last lesson we made a stick with Ventoy. Today we do the same job with Rufus. It is small, it is free, and many people know only this one. Rufus writes one image onto one stick. It runs on Windows, and you do not have to install it. Please take it only from rufus.ie, its own website.
 
+> **One program, one stick, one system**  
+> Rufus runs on Windows 8 or later and needs no installation. Download it from rufus.ie only.
+
 When you start it, Windows asks for permission and shows who made the program. It should say Akeo Consulting. If it says something else, stop there.
+
+> **Windows should name the maker: Akeo Consulting**  
+> That is the name in the signature of the real Rufus. If you see another name, or none, close the window.
 
 ## The window
 
@@ -27,7 +33,7 @@ GPT is only for newer ones, those with UEFI. So begin with what Rufus suggests, 
 
 ## The questions
 
-Rufus says that this is an ISO hybrid image. It only means that the same file works for a DVD and for a stick. Keep the first answer, write in ISO image mode.
+Rufus says that this is an ISO hybrid image. It only means that the same file works on DVD and on a stick. Keep the first answer, write in ISO image mode.
 
 **After START**
 
@@ -54,19 +60,30 @@ If the computer does not start from the stick, the first reason is usually the o
 
 The second thing to try is GPT, as we have just seen. After that, check the image again, and then take another stick. And if you want your old stick back, Rufus does that as well. Choose non bootable, and press start.
 
+> **The stick can become a normal stick again**  
+> In Rufus choose "Non bootable" under Boot selection and press START.
+
+## Bit by bit
+
+Keep the idea of DD mode in mind. It copies the image onto the stick bit by bit, without looking at the files inside.
+
+**ISO mode or DD mode**
+
+|   | What it does | Afterwards |
+|---|---|---|
+| ISO mode | unpacks the files of the image onto the stick | Windows still shows the stick as a normal drive |
+| DD mode | copies the image bit by bit | Windows may show a stick that looks broken or very small |
+
+Investigators copy a disk in exactly this way. Every bit comes along, even the empty places between the files. We do it ourselves in the part about forensics.
+
+> **A copy bit by bit is also how evidence is copied**  
+> Later in the course we copy a whole disk this way, and prove with a hash that the copy is exact.
+
+Choose the right device and the right image. The rest is already right. In the next lesson we go through five checks, before we install anything.
+
 ## Your turn
 
-Now start Rufus yourself, and look at the name of the maker. Choose the stick and the image. Write down the partition scheme. Then press start and wait for ready.
-
-## Check yourself
-
-Your new laptop does not start from the stick. What do you change first?
-
-The partition scheme, to GPT. The label and the cluster size have nothing to do with it. And which mode do you confirm?
-
-ISO image mode. So the stick stays readable in Windows. Choose the right device and the right image. The rest is already right. In the next lesson we go through five checks, before we install anything.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Start Rufus and read the name of the maker in the Windows question.
 2. Choose your stick and the Ubuntu image.
@@ -96,3 +113,8 @@ ISO image mode. So the stick stays readable in Windows. Choose the right device 
 
 - Rufus: home page and FAQ (rufus.ie)
 - Ubuntu documentation: Create a bootable USB stick
+- NIST SP 800-86, section 4.2.1
+
+---
+
+Previous: [0.3 A boot drive with Ventoy](../../module-0-before-the-first-class/0-03-a-boot-drive-with-ventoy/) · Next: [0.5 Before you install](../../module-0-before-the-first-class/0-05-before-you-install/)

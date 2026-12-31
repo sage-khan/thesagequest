@@ -2,13 +2,14 @@
 
 *Every file time on a disk, in one sorted list*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 13](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Times on a disk
 
-This lesson is about the Sleuth Kit timeline.
+This lesson is about the Sleuth Kit timeline. A timeline lets you read a disk like a story.
 
-A timeline lets you read a disk like a story.
+> **A timeline puts every file time on the disk in order, so the story can be read from top to bottom**  
+> Autopsy builds one too. Here we make it by hand, so we know what is in it.
 
 On ext4, each file carries four times.
 
@@ -23,6 +24,9 @@ On ext4, each file carries four times.
 
 And not all of them can be trusted.
 
+> **File times can be wrong, and some can be set by hand**  
+> NIST SP 800-86 warns of wrong clocks and changed times. Lesson 10.8 kept a time while changing the content.
+
 Three commands build the timeline.
 
 **Three commands**
@@ -34,6 +38,9 @@ Three commands build the timeline.
 ## In the lab
 
 Now a practice disk.
+
+> **On a practice disk: a report, a note backdated to 2020, and a plan that was deleted**  
+> An ext4 file system made with room in each inode for the birth time.
 
 List the names.
 
@@ -79,17 +86,14 @@ Then clean up.
 
 That gap is the finding.
 
-## Your turn
+> **When m says 2020 and b says today, someone set the time by hand**  
+> One time alone proves little. The four together, and the logs beside them, tell the story.
 
-Now build a timeline yourself.
-
-A short check. Which of these times can touch not set on ext4?
-
-Born. What does fls with minus m produce?
-
-A body file for mactime. A timeline does not lie, but each time in it can. Next, the final case.
+A timeline does not lie, but each time in it can. Next, the final case.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make an ext4 practice disk and put three files on it.
 2. Backdate one with touch, and delete another.
@@ -119,3 +123,7 @@ A body file for mactime. A timeline does not lie, but each time in it can. Next,
 
 - fls, mactime and istat manuals (The Sleuth Kit)
 - NIST SP 800-86, section 4.2.3: file modification, access and creation times
+
+---
+
+Previous: [13.2 Autopsy](../../module-13-forensics-and-the-final-case/13-02-autopsy/) · Next: [13.4 Final case: press01](../../module-13-forensics-and-the-final-case/13-04-final-case-press01/)

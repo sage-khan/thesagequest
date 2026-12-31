@@ -2,17 +2,18 @@
 
 *From the first sector of the disk to systemd*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Before Linux
 
-Rahim opened this class with a question. What happens between the power button and the login screen?
-
-The firmware comes first. It checks the hardware and looks for something to start.
+Rahim opened this class with a question. What happens between the power button and the login screen? The firmware comes first. It checks the hardware and looks for something to start.
 
 ![boot](images/boot-4.png)
 
 He told the class where it looks.
+
+> **On an old BIOS machine, the first 512 bytes of the disk say where to go next**  
+> That sector is the MBR. A UEFI machine reads a small FAT partition instead and runs a program from it.
 
 Our lab machine uses UEFI. You can check yours the same way.
 
@@ -36,6 +37,9 @@ The boot loader's job is to put two files in memory. Both are in slash boot.
 
 Next to each kernel sits its initramfs. And Rahim pointed out the links. When a new kernel arrives, only the link moves. He also explained the name of that file.
 
+> **vmlinuz is the kernel, compressed**  
+> vm comes from vmunix, a Unix kernel with virtual memory. The z at the end means compressed.
+
 GRUB also tells the kernel where to find the rest.
 
 ![What GRUB handed the kernel: which file, which root partition, read-only at first.](images/boot-04-cmdline.png)
@@ -43,6 +47,9 @@ GRUB also tells the kernel where to find the rest.
 *What GRUB handed the kernel: which file, which root partition, read-only at first.*
 
 So which of the two runs first? His notes say the initramfs. In fact it is the other way round.
+
+> **GRUB puts both in memory. The kernel runs first**  
+> It unpacks the initramfs into memory and runs the small init inside it. That init finds the real root and hands over.
 
 The kernel unpacks the initramfs, and its small init mounts the real disk.
 
@@ -61,6 +68,9 @@ On older systems it was called init. The name still works.
 *The old name still works. It points to systemd.*
 
 The difference he stressed was speed.
+
+> **The old init started services one after another. systemd starts them side by side**  
+> Each service says what it needs first. Whatever does not wait for something else starts at once.
 
 The command pstree shows the family tree.
 
@@ -113,17 +123,14 @@ And the last two.
 
 The boot leaves a record, and an investigator reads it.
 
-## Your turn
+> **The journal remembers every start of the machine**  
+> journalctl --list-boots lists them with the time of the first and last message. A restart at two in the morning that nobody planned is worth a question.
 
-Now follow the start of your own machine.
-
-A short check. GRUB has loaded both files. Which one runs first?
-
-The kernel. And an ordinary user on Ubuntu types dmesg. What happens?
-
-Operation not permitted. Firmware, boot loader, kernel, initramfs, systemd. Next, the boot menu itself.
+Firmware, boot loader, kernel, initramfs, systemd. Next, the boot menu itself.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Find out if your machine started with UEFI or BIOS.
 2. List /boot and find the newest kernel.
@@ -144,6 +151,10 @@ Operation not permitted. Firmware, boot loader, kernel, initramfs, systemd. Next
 
 2. An ordinary user on Ubuntu types this. What happens?
 
+   ```
+   dmesg
+   ```
+
    - the kernel's messages appear
    - Operation not permitted
    - it asks for a password
@@ -157,3 +168,7 @@ Operation not permitted. Firmware, boot loader, kernel, initramfs, systemd. Next
 - docs.kernel.org: initramfs, initrd, sysctl kernel
 - shim README (rhboot/shim)
 - Wikipedia: vmlinux
+
+---
+
+Previous: [4.2 Kernel modules and drivers](../../module-4-hardware-and-start/4-02-kernel-modules-and-drivers/) · Next: [4.4 GRUB, the boot menu](../../module-4-hardware-and-start/4-04-grub-the-boot-menu/)

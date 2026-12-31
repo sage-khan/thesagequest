@@ -2,21 +2,47 @@
 
 *See what runs, what it costs, and how to stop it*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+pkill -x sleep 2>/dev/null; pkill -f '[s]tubborn[.]sh' 2>/dev/null; true
+cd; printf '#!/bin/bash\ntrap "echo TERM received, I carry on" TERM\nwhile :; do sleep 1; done\n' > stubborn.sh; chmod +x stubborn.sh
+```
 
 ## What runs
 
-While showing how Linux starts, Rahim opened the list of processes. That list is this lesson.
+While showing how Linux starts, Rahim opened the list of processes. That list is this lesson. Every running program is a process.
 
-Every running program is a process.
+> **A process is a program that is running, with a number of its own**  
+> The number is its PID. Every process also has a parent, the process that started it.
 
-ps alone shows the processes of this terminal. Start a sleep in the background, and ask for the full form. Its parent is our shell. On the lab machine, the whole list.
+ps alone shows the processes of this terminal.
+
+```bash
+ps
+```
+
+Start a sleep in the background, and ask for the full form. Its parent is our shell.
+
+```bash
+sleep 600 &
+ps -f
+```
+
+On the lab machine, the whole list.
 
 ![ps aux lists every process: who owns it, its PID, its share of CPU and memory. PID 1 is systemd, the first process. Names in brackets are threads of the kernel itself.](images/proc-06-psaux.png)
 
 *ps aux lists every process: who owns it, its PID, its share of CPU and memory. PID 1 is systemd, the first process. Names in brackets are threads of the kernel itself.*
 
 Number one is systemd. And the kernel runs threads of its own. His notes wrote it with a dash.
+
+> **Write ps aux or ps -ef, not ps -aux**  
+> The dash mixes two styles of options. The ps manual itself warns against it.
 
 The other style shows parents too.
 
@@ -52,6 +78,9 @@ Keep this number in mind. For memory alone, there is free.
 
 One column matters most.
 
+> **Watch available, not free**  
+> Linux fills spare memory with a cache of files, and gives it back when a program needs it. available counts that cache, free does not.
+
 For disk space, df.
 
 ![df -h: room left on each file system.](images/proc-04-df.png)
@@ -66,6 +95,9 @@ And uptime gives the load.
 
 A load means little on its own.
 
+> **Compare the load with the number of cores**  
+> The load counts processes running, waiting to run or waiting for the disk. With six cores, a load of 6 keeps every core busy.
+
 ## Stopping a process
 
 To stop a process, we send it a signal.
@@ -79,23 +111,52 @@ To stop a process, we send it a signal.
 | KILL | 9 | end now, cannot be refused |
 | STOP, CONT | 19, 18 | pause and go on |
 
-KILL is the one that cannot be refused. This small script refuses TERM. We start it, and find it with pgrep. The command pkill sends TERM by name. The script answers, and carries on. Now KILL. There is no answer this time. The numbers and names are the same thing. The default signal, TERM, is what ended our sleep from earlier.
+KILL is the one that cannot be refused. This small script refuses TERM. We start it, and find it with pgrep.
+
+```bash
+./stubborn.sh &
+pgrep -a stubborn
+```
+
+The command pkill sends TERM by name. The script answers, and carries on.
+
+```bash
+pkill stubborn
+pgrep -a stubborn
+```
+
+Now KILL. There is no answer this time.
+
+```bash
+pkill -9 stubborn
+pgrep -a stubborn || echo gone
+```
+
+The numbers and names are the same thing.
+
+```bash
+kill -l 9 15
+```
+
+The default signal, TERM, is what ended our sleep from earlier.
+
+```bash
+kill %1
+jobs
+```
 
 ## A process without a file
 
 Processes also tell an investigator where a program came from.
 
-## Your turn
+> **A program can keep running after its file is deleted, and Linux still shows it**  
+> sudo ls -l /proc/*/exe 2>/dev/null | grep deleted lists such processes, other users' too. Intruders delete their tools after starting them; the copy in memory can still be saved from /proc.
 
-Now on your own machine.
-
-A short check. Which signal can a program not catch?
-
-KILL. free shows two point seven free and four point one available. How much can new programs use?
-
-About four point one. Ask first, force last. Next, services with systemd.
+Ask first, force last. Next, services with systemd.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Find the PID of your shell with echo $$.
 2. Start sleep 300 in the background and find it with pgrep.
@@ -128,3 +189,7 @@ About four point one. Ask first, force last. Next, services with systemd.
 - man ps, top, free, uptime, kill, signal(7) (Ubuntu manpages)
 - manual 2.4 Job control
 - Basics lecture 10
+
+---
+
+Previous: [4.5 Disks and partitions](../../module-4-hardware-and-start/4-05-disks-and-partitions/) · Next: [4.7 Services and logs](../../module-4-hardware-and-start/4-07-services-and-logs/)

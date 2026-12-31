@@ -2,13 +2,14 @@
 
 *IPv4 and IPv6, CIDR, ports, and what to save first*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Two addresses and two ports
 
-Rahim's outline for week five is the internet protocol. Every packet starts with the same few facts.
+Rahim's outline for week five is the internet protocol. Every packet starts with the same few facts. Where it comes from, and where it goes.
 
-Where it comes from, and where it goes.
+> **Every TCP or UDP packet carries two addresses and two ports: from where, to where**  
+> The address finds the machine. The port finds the program on it.
 
 ## IPv4 and IPv6
 
@@ -51,6 +52,9 @@ In class, Rahim asked how CIDR works. Slash sixteen or slash twenty four.
 | /32 | 255.255.255.255 | 1 |
 
 The number after the slash counts the bits that name the network. The rest pick the machine.
+
+> **The number after the slash counts the bits that name the network**  
+> 10.0.2.15/24: the first 24 bits, 10.0.2, are the network. The last 8 bits pick the machine.
 
 ## Ports
 
@@ -99,6 +103,9 @@ The command ip neigh shows the machines on our own link that this one reached la
 
 In an investigation, this is gone in minutes.
 
+> **On a live machine, save the neighbours, routes and connections first**  
+> They change within minutes. RFC 3227 puts the routing table and the ARP cache before the disk.
+
 So save it first, with the time, the routes and the connections, in one file.
 
 ![Time, neighbours, routes, connections, into one file.](images/addr-08-save.png)
@@ -111,17 +118,11 @@ Then take its fingerprint.
 
 *And its fingerprint, for the notes.*
 
-## Your turn
-
-Now on your own machine.
-
-A short check. How many addresses does a slash twenty four hold?
-
-Two hundred and fifty six. A machine is still running. Which data do you save first?
-
-The neighbours, routes and connections. The address finds the machine, and the port finds the program. Next, looking at your network.
+The address finds the machine, and the port finds the program. Next, looking at your network.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Find your IPv4 and IPv6 addresses with ip -br addr.
 2. Work out how many addresses your network has from its prefix.
@@ -154,3 +155,7 @@ The neighbours, routes and connections. The address finds the machine, and the p
 - RFC 791, RFC 4291, RFC 4632, RFC 6335
 - Linux kernel documentation: ip-sysctl
 - RFC 3227: guidelines for evidence collection and archiving
+
+---
+
+Previous: [6.1 From a home network to the internet](../../module-6-networks/6-01-from-a-home-network-to-the-internet/) · Next: [6.3 Looking at your network](../../module-6-networks/6-03-looking-at-your-network/)

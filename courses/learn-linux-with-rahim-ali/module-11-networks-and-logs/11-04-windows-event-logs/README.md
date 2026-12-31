@@ -2,17 +2,24 @@
 
 *The event numbers that tell the story*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 11](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Windows logs
 
-This lesson is about Windows logs, read on Linux.
+This lesson is about Windows logs, read on Linux. Rahim explained why.
 
-Rahim explained why.
+> **Most office computers run Windows, so most incidents leave Windows logs**  
+> Rahim's point. An investigator on Linux still has to read them.
 
 Here is where they live.
 
+> **Windows keeps its logs as .evtx files, one file per log**  
+> In C:\Windows\System32\winevt\Logs. Event Viewer shows them; Security, Application and System are the three to start with.
+
 Copy them before anyone shuts the machine down.
+
+> **Copy them before the machine is shut down, with a collection tool run from your own drive**  
+> Rahim used CyLR, free and open source: it gathers the logs, the registry and the file table onto the USB drive or to another machine.
 
 ## Event numbers
 
@@ -46,11 +53,20 @@ A logon event also says how someone logged on.
 
 Put together, they show movement.
 
+> **A type 3 logon with admin rights, from another office machine, is how attackers move sideways**  
+> 4624 type 3, then 4672, then a new service: a pattern worth searching for.
+
 And one attack has its own trace.
+
+> **Kerberoasting: ask for service tickets, then crack them offline**  
+> It shows as many 4769 requests from one account. Rahim's slide described it differently; this follows MITRE ATT&CK, T1558.003.
 
 ## Reading real attacks
 
 Now we read a few of these logs on Linux.
+
+> **On Linux, python-evtx reads the files; DeepBlueCLI's sample logs give us real attacks to read**  
+> DeepBlueCLI is Eric Conrad's tool at SANS, which Rahim showed for large logs. Its samples are shared under the GPL.
 
 First, count.
 
@@ -84,17 +100,14 @@ And failed logons from the network.
 
 One caution.
 
-## Your turn
+> **A log only holds what it was told to record**  
+> Some events, such as 4688, appear only when that auditing is switched on. Check the policy before you trust a silence.
 
-Now read a sample yourself.
-
-A short check. Hundreds of failed logons, one or two for each of many accounts. What is it?
-
-A password spray. Which events record a new service?
-
-4697 and 7045. Collect the logs first, then read them by event number. Next, a small SIEM with rsyslog.
+Collect the logs first, then read them by event number. Next, a small SIEM with rsyslog.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Read a sample .evtx file with python-evtx.
 2. Count its event numbers, and find the one that stands out.
@@ -127,3 +140,7 @@ A password spray. Which events record a new service?
 - DeepBlueCLI by Eric Conrad, SANS, GPL-3.0, and its sample logs
 - CyLR by Alan Orlikoski and Jason Yegge, GPL-3.0
 - Rahim's incident response programme, session 3.4
+
+---
+
+Previous: [11.3 Logs on Linux](../../module-11-networks-and-logs/11-03-logs-on-linux/) · Next: [11.5 A small SIEM with rsyslog](../../module-11-networks-and-logs/11-05-a-small-siem-with-rsyslog/)

@@ -2,19 +2,66 @@
 
 *Bash is a programming language, and it starts with a name and a value*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+unset answer var list A B year out
+```
 
 ## Bash can count
 
-Every command you have used takes input. cat takes a file name, ls takes a folder. Bash itself is a programming language, and a program starts with values. First, a sum. Two hundred fifty seven. Notice the two brackets. His notes had one, and with one, bash does something else. Command not found. Dollar with one bracket runs a command and puts its output in place. Dollar with two brackets does arithmetic.
+Every command you have used takes input. cat takes a file name, ls takes a folder. Bash itself is a programming language, and a program starts with values. First, a sum.
+
+```bash
+echo $((2+255))
+```
+
+Two hundred fifty seven. Notice the two brackets. His notes had one, and with one, bash does something else.
+
+```bash
+echo $(2+2)
+```
+
+Command not found. Dollar with one bracket runs a command and puts its output in place. Dollar with two brackets does arithmetic.
+
+> **Two brackets for a sum: $((2+2))**  
+> With one bracket, $(2+2), bash runs a command called 2+2 and puts its output there. There is no such command.
 
 ## Variables and braces
 
-A variable is a name with a value. answer equals one hundred, no spaces around the equals sign. A dollar sign reads it. Rahim always wrapped the name in curly braces, and here is why. Put text right after it. Without braces, bash looked for a variable called answerth and found nothing. With braces, it knows where the name ends.
+A variable is a name with a value. answer equals one hundred, no spaces around the equals sign. A dollar sign reads it.
+
+```bash
+answer=100
+echo $answer
+```
+
+Rahim always wrapped the name in curly braces, and here is why. Put text right after it.
+
+```bash
+echo "[$answerth]"
+echo "${answer}th"
+```
+
+Without braces, bash looked for a variable called answerth and found nothing. With braces, it knows where the name ends.
+
+> **${answer}th, not $answerth**  
+> Braces show where the name ends. Without them, bash looks for a variable called answerth, finds none, and prints nothing.
 
 ## Strong and weak quotes
 
-He called single quotes strong and double quotes weak. Single quotes keep everything exactly as typed. Inside double quotes, the dollar sign still works.
+He called single quotes strong and double quotes weak.
+
+```bash
+echo '$answer'
+echo "$answer"
+```
+
+Single quotes keep everything exactly as typed. Inside double quotes, the dollar sign still works.
 
 **Strong and weak quotes**
 
@@ -25,7 +72,14 @@ He called single quotes strong and double quotes weak. Single quotes keep everyt
 
 ## Cutting text out
 
-His favourite trick was cutting a piece out of a string. His example was the name of the writer Mustansar Hussain Tarar. Start at position five, take seven characters. Counting starts at zero, and the space counts too.
+His favourite trick was cutting a piece out of a string. His example was the name of the writer Mustansar Hussain Tarar.
+
+```bash
+var='mustansar hussain tarar'
+echo "[${var:5:7}]"
+```
+
+Start at position five, take seven characters. Counting starts at zero, and the space counts too.
 
 **Cutting seven letters from position 5**
 
@@ -39,7 +93,27 @@ He used this to pull a hash or a memory address out of a long line of text, when
 
 ## Lists
 
-A list holds several values. Round brackets, spaces between the items. Counting starts at zero here as well, so position two holds three. The name alone gives only the first item. At sign gives all of them. And a sum works inside the double brackets. Nine. Two plus three plus four. His notes said six, so check your own sums.
+A list holds several values. Round brackets, spaces between the items.
+
+```bash
+list=(1 2 3 4)
+echo ${list[2]}
+```
+
+Counting starts at zero here as well, so position two holds three.
+
+```bash
+echo ${list}
+echo ${list[@]}
+```
+
+The name alone gives only the first item. At sign gives all of them. And a sum works inside the double brackets.
+
+```bash
+echo $((list[1]+list[2]+list[3]))
+```
+
+Nine. Two plus three plus four. His notes said six, so check your own sums.
 
 **A list**
 
@@ -53,29 +127,54 @@ A list holds several values. Round brackets, spaces between the items. Counting 
 
 Curly braces with two dots make a sequence. One to five, in one line.
 
+```bash
+echo Text{1..5}
+```
+
 ## A name inside a name
 
-One more from his class. A is ten, and B holds the letter A. B gives A. With an exclamation mark, bash follows the name and gives ten. His notes used eval for this. The exclamation mark does it without running anything.
+One more from his class. A is ten, and B holds the letter A.
+
+```bash
+A=10
+B=A
+echo $B
+echo ${!B}
+```
+
+B gives A. With an exclamation mark, bash follows the name and gives ten. His notes used eval for this. The exclamation mark does it without running anything.
+
+> **${!B}: the value of the variable whose name is in B**  
+> A=10 and B=A. $B gives A, ${!B} gives 10. Older notes use eval for this. ${!B} does it without running anything.
 
 ## Output from other programs
 
-Rahim liked to say that bash can take input from any program, in any language. Dollar with one bracket catches the output. And the same with Python. Its answer goes straight into a bash variable.
+Rahim liked to say that bash can take input from any program, in any language. Dollar with one bracket catches the output.
+
+```bash
+year=$(date +%Y)
+echo "It is $year"
+```
+
+And the same with Python. Its answer goes straight into a bash variable.
+
+```bash
+out=$(python3 -c 'print(2**10)')
+echo $out
+```
 
 ## Names that bite
 
 Quotes are not decoration. Here is what they protect you from.
 
-## Your turn
+> **Always put a variable in double quotes**  
+> Without them, a name with a space splits in two, and a file named -rf is read as an option. Intruders use such names to hide. Write rm -- "$f" and both are safe.
 
-Now it is up to you. A sum, a variable with braces, a piece of a sentence, a list, and the output of a command.
-
-A short check. With his example, what is var, colon colon nine?
-
-The answer is mustansar. No start means zero. And list holds five, six, seven. What does echo dollar list print?
-
-Five, only the first item. A name, a value, and a dollar sign to read it. Next, we read input and test conditions.
+A name, a value, and a dollar sign to read it. Next, we read input and test conditions.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Work out 2 + 255 with $(( )).
 2. Put your name into a variable and print it with ${...} right before other text.
@@ -87,6 +186,10 @@ Five, only the first item. A name, a value, and a dollar sign to read it. Next, 
 
 1. What does the second line print?
 
+   ```
+   var='mustansar hussain tarar'; echo ${var::9}
+   ```
+
    - mustansar
    - ustansar h
    - hussain
@@ -95,6 +198,10 @@ Five, only the first item. A name, a value, and a dollar sign to read it. Next, 
    <details><summary>Answer</summary>mustansar. No start means 0. Nine letters: m u s t a n s a r.</details>
 
 2. What does this print?
+
+   ```
+   list=(5 6 7); echo ${list}
+   ```
 
    - 5 6 7
    - 567
@@ -106,3 +213,7 @@ Five, only the first item. A name, a value, and a dollar sign to read it. Next, 
 ## Sources
 
 - bash manual: Parameter Expansion (${var:offset:length}, ${!name}), Arithmetic Expansion, Arrays, Brace Expansion, Quoting
+
+---
+
+Previous: [3.1 Packages and why updates matter](../../module-3-software-and-scripts/3-01-packages-and-updates/) · Next: [3.3 Reading input and testing conditions](../../module-3-software-and-scripts/3-03-input-and-conditions/)

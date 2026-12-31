@@ -2,11 +2,25 @@
 
 *Choose a path, repeat a step, give a job a name*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+unset fruit f n i x inside outside; unset -f greet check double scope bad
+```
 
 ## Choosing a path
 
-When one value can lead to many paths, a chain of if and else gets long. case reads more easily. Yellow. Each branch is a pattern, a closing bracket, the commands, and two semicolons. A bar means or. The star catches everything else. And esac, case spelt backwards, closes it.
+When one value can lead to many paths, a chain of if and else gets long. case reads more easily.
+
+```bash
+fruit=mango; case $fruit in apple) echo red;; mango|banana) echo yellow;; *) echo unknown;; esac
+```
+
+Yellow. Each branch is a pattern, a closing bracket, the commands, and two semicolons. A bar means or. The star catches everything else. And esac, case spelt backwards, closes it.
 
 **The shape of a case**
 
@@ -20,9 +34,37 @@ When one value can lead to many paths, a chain of if and else gets long. case re
 
 His notes wrote case one with a bracket. The word case appears only once, at the top. Each branch begins with its pattern. He showed the same shape inside the bashrc file, where a case looks at the terminal type and decides whether your prompt gets colours. One habit of his. He left out the two semicolons after the last branch, so he could see at a glance which branch came last. Bash accepts it.
 
+```bash
+case 3 in 1) echo one;; 2|3|4) echo few;; *) echo many; esac
+```
+
 ## Doing it again
 
-for walks through a list, one item at a time. do opens the body, done closes it. while keeps going as long as its test is true. until is the other side of it. It keeps going as long as its test is false, so you need no not equal sign. And break leaves a loop at once. On a line of its own, it needs no semicolon. As he put it, this is not C plus plus. One, two, three, and out at four. The four shapes side by side.
+for walks through a list, one item at a time. do opens the body, done closes it.
+
+```bash
+for f in apple orange banana; do echo "I like $f"; done
+```
+
+while keeps going as long as its test is true.
+
+```bash
+n=1; while [[ $n -le 3 ]]; do echo "while $n"; n=$((n+1)); done
+```
+
+until is the other side of it. It keeps going as long as its test is false, so you need no not equal sign.
+
+```bash
+n=1; until [[ $n -gt 3 ]]; do echo "until $n"; n=$((n+1)); done
+```
+
+And break leaves a loop at once. On a line of its own, it needs no semicolon. As he put it, this is not C plus plus.
+
+```bash
+for i in {1..10}; do [[ $i -eq 4 ]] && break; echo $i; done
+```
+
+One, two, three, and out at four. The four shapes side by side.
 
 **Three loops and a way out**
 
@@ -35,7 +77,20 @@ for walks through a list, one item at a time. do opens the body, done closes it.
 
 ## Giving a job a name
 
-A function puts a few commands under one name. The words you give after the name arrive as dollar one, dollar two, and so on. local keeps a variable inside the function. When the function ends, it is gone. inside is empty out here. outside, made without local, stays.
+A function puts a few commands under one name. The words you give after the name arrive as dollar one, dollar two, and so on.
+
+```bash
+greet() { echo "Hello $1, from $2"; }
+greet Rahim Karachi
+```
+
+local keeps a variable inside the function. When the function ends, it is gone.
+
+```bash
+scope() { local inside=1; outside=2; }; scope; echo "[$inside] [$outside]"
+```
+
+inside is empty out here. outside, made without local, stays.
 
 **What a function receives**
 
@@ -48,23 +103,41 @@ A function puts a few commands under one name. The words you give after the name
 
 ## What return really returns
 
-He said return can hand back text or a number. Let us test that. A number works. It comes back as the status, in dollar question mark. Now a word. Numeric argument required. return gives only a status, from zero to two hundred fifty five. To hand back an answer, print it, and catch it with dollar and one bracket. Forty two. Remember it this way.
+He said return can hand back text or a number. Let us test that.
+
+```bash
+check() { return 7; }; check; echo "status $?"
+```
+
+A number works. It comes back as the status, in dollar question mark. Now a word.
+
+```bash
+bad() { return hello; }; bad
+```
+
+Numeric argument required. return gives only a status, from zero to two hundred fifty five. To hand back an answer, print it, and catch it with dollar and one bracket.
+
+```bash
+double() { echo $(( $1 * 2 )); }; x=$(double 21); echo "x is $x"
+```
+
+Forty two. Remember it this way.
+
+> **return gives a number. echo gives the answer**  
+> return sets a status from 0 to 255, read with $?. To hand back text or a big number, print it and catch it: x=$(double 21).
 
 ## A loop for investigators
 
 Loops shine when the same check has to be done for every user.
 
-## Your turn
+> **One loop checks every home folder for an extra SSH key**  
+> Run as root, the loop for h in /home/* /root; do ls -l "$h"/.ssh/authorized_keys*; done lists them all, authorized_keys2 included. A key added by an intruder lets them back in without a password. MITRE ATT&CK T1098.004.
 
-Now it is up to you. A case for fruit, two ways to count, a break, and two small functions.
-
-A short check. n is five. How many times does until n greater than three run?
-
-Not once. Five is already greater than three, and until stops when its test is true. And a function should hand back the word ready. What works?
-
-The output of echo, caught with a dollar sign and a bracket. Choose, repeat, and give the job a name. Next, we put all this in a file and run our own scripts.
+Choose, repeat, and give the job a name. Next, we put all this in a file and run our own scripts.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write a case that answers red, yellow or unknown for a fruit.
 2. Count from 1 to 5 with for, then with while.
@@ -75,6 +148,10 @@ The output of echo, caught with a dollar sign and a bracket. Choose, repeat, and
 ## Check yourself
 
 1. n is 5. How many times does this loop run its body?
+
+   ```
+   until [[ $n -gt 3 ]]
+   ```
 
    - 5
    - 3
@@ -95,3 +172,7 @@ The output of echo, caught with a dollar sign and a bracket. Choose, repeat, and
 ## Sources
 
 - bash manual: Compound Commands (case, for, while, until), Shell Functions, builtins return and local
+
+---
+
+Previous: [3.3 Reading input and testing conditions](../../module-3-software-and-scripts/3-03-input-and-conditions/) · Next: [3.5 Running your own scripts](../../module-3-software-and-scripts/3-05-running-your-own-scripts/)

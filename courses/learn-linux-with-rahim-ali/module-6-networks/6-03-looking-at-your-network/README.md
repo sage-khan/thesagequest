@@ -2,13 +2,11 @@
 
 *ip, nmcli, resolv.conf, nslookup, ping and tracepath*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The cards
 
-Rahim started by looking at the network cards.
-
-ip link lists them. The first is the loopback.
+Rahim started by looking at the network cards. ip link lists them. The first is the loopback.
 
 ![lo: the loopback, always there. enp0s3: the network card, state UP.](images/look-01-link.png)
 
@@ -90,6 +88,9 @@ Here, nothing was lost. And tracepath shows the routers on the way.
 
 Rahim had to install traceroute. tracepath is already there.
 
+> **tracepath lists the routers on the way, one hop at a time**  
+> It needs no root. Our lab stops at the first hop, because we limited tracepath with -m 1.
+
 ## Three quiet checks
 
 In an investigation, ip route get shows the way a packet would take, without sending it.
@@ -112,17 +113,14 @@ And the counters show how much came in.
 
 And how much went out. Three checks that change nothing on the machine.
 
-## Your turn
+> **Three quiet checks: the way out, the card's mode, the bytes sent**  
+> A sniffer puts the card into promiscuous mode, and so does a bridge for its ports. A large upload shows in the TX counters.
 
-Now on your own machine.
-
-A short check. netstat is not installed. What shows the routing table?
-
-The command ip route shows the routing table instead. The card shows promiscuity set to one. What does that suggest?
-
-That something captures its traffic, or that the card is a bridge port. The ip command shows the card, the address and the way out. Next, Netplan, NetworkManager, and a bridge for virtual machines.
+The ip command shows the card, the address and the way out. Next, Netplan, NetworkManager, and a bridge for virtual machines.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Run ip link, ip addr and ip route, and name your card, your address and your router.
 2. Run nmcli device status and nmcli connection show.
@@ -155,3 +153,7 @@ That something captures its traffic, or that the card is a bridge port. The ip c
 - ip-link(8), ip-route(8), nmcli(1), tracepath(8)
 - netstat(8) and ifconfig(8), net-tools
 - RFC 1035, RFC 5737
+
+---
+
+Previous: [6.2 Addresses, ports, packets](../../module-6-networks/6-02-addresses-ports-packets/) · Next: [6.4 Netplan, NetworkManager and a bridge](../../module-6-networks/6-04-netplan-networkmanager-and-a-bridge/)

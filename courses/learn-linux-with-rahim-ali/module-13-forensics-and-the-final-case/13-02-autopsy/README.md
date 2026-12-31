@@ -2,13 +2,14 @@
 
 *A case, a data source, and what the modules find*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 13](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The tool
 
-This lesson is about Autopsy.
+This lesson is about Autopsy. It is the tool Rahim's lab guide was written for.
 
-It is the tool Rahim's lab guide was written for.
+> **Autopsy is a graphical front end for The Sleuth Kit, free and open source**  
+> Apache 2.0, from Sleuth Kit Labs. On Ubuntu: sudo snap install autopsy. Rahim's lab guide was its manual.
 
 The work has a fixed order.
 
@@ -21,6 +22,9 @@ The work has a fixed order.
 5. Generate a report.
 
 A case is the unit of work.
+
+> **One case open at a time, and reports are made per case**  
+> From the Autopsy documentation. Group data sources into cases with that in mind.
 
 A data source can take three forms.
 
@@ -49,6 +53,9 @@ The modules do the analysis.
 ## In the lab
 
 Now a practice disk on the lab machine.
+
+> **On the lab machine: a practice disk with three things planted in it**  
+> A document renamed to .jpg, a deleted note, and the word invoice in a text file.
 
 Create the case.
 
@@ -100,17 +107,14 @@ Then the report.
 
 One more thing about results.
 
-## Your turn
+> **Every result points back to a file, and to where it sits on the disk**  
+> Check the important ones by hand with The Sleuth Kit, next lesson. A tool's finding is a lead until you confirm it.
 
-Now run a case yourself.
-
-A short check. Which module flags a file whose name lies about its type?
-
-Extension Mismatch. What is the Hash Lookup module for?
-
-Skipping known files, and flagging known bad ones. Autopsy shows you where to look. You still confirm what you found. Next, The Sleuth Kit timeline.
+Autopsy shows you where to look. You still confirm what you found. Next, The Sleuth Kit timeline.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Install Autopsy from the snap and create a case.
 2. Add your image from lesson 13.1, with a few files you planted, and run the modules.
@@ -141,3 +145,7 @@ Skipping known files, and flagging known bad ones. Autopsy shows you where to lo
 - Autopsy 4.22 user documentation: quick start, ingest modules, reporting (sleuthkit.org)
 - Autopsy snap 4.22.1 (snapcraft.io)
 - Rahim's lab guide (Autopsy 4.19.2 user manual)
+
+---
+
+Previous: [13.1 Imaging a disk on Linux](../../module-13-forensics-and-the-final-case/13-01-imaging-a-disk-on-linux/) · Next: [13.3 The Sleuth Kit timeline](../../module-13-forensics-and-the-final-case/13-03-the-sleuth-kit-timeline/)

@@ -2,13 +2,11 @@
 
 *Accounts, a table filled every minute, a dump, and a copy on a second server*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The exercise
 
-Rahim closed his database day with an exercise.
-
-First, an account that may only read.
+Rahim closed his database day with an exercise. First, an account that may only read.
 
 **Rahim's case study**
 
@@ -35,6 +33,9 @@ The account for the script gets even less.
 
 His second account becomes an account at a network range.
 
+> **His admin account for the local network is an account at a network range**  
+> In our lab it was netadmin at 10.0.2.%, with every right on labdb and none anywhere else.
+
 Now the proof that read-only means read-only.
 
 ![viewer tries to add a row and is refused.](images/dbx-06-readonly.png)
@@ -51,6 +52,9 @@ His table kept the date in a column of type DATE. We tried it.
 
 Look at what was stored. So one change to his design.
 
+> **His table used DATE. A row made every minute needs DATETIME**  
+> DATE holds the day alone, so every row of one day looks the same. DATETIME keeps hours, minutes and seconds.
+
 The script that adds a row is two lines long.
 
 ![Readable and runnable by its owner only. No password anywhere in it.](images/dbx-03-script.png)
@@ -58,6 +62,9 @@ The script that adds a row is two lines long.
 *Readable and runnable by its owner only. No password anywhere in it.*
 
 And it holds no password. That is a change from his version.
+
+> **His script held the root password. Ours logs in by the Unix socket and may only insert**  
+> If the script leaks, nobody learns a password, and the account can do nothing but add a row.
 
 Cron runs it.
 
@@ -87,7 +94,13 @@ The old name still works. Here is the dump.
 
 It also writes down a position in the binary log. Then the table itself. Mind who can read that file.
 
+> **A dump holds all the data. Keep it readable by its owner only**  
+> chmod 600 on the file, or umask 077 before you make it.
+
 In his class, every backup landed on his machine.
+
+> **Rahim asked every student to name their backup by a clear pattern**  
+> All the backups arrived on his one machine. A name with the database, the machine and the date tells them apart.
 
 One more step, right away.
 
@@ -96,6 +109,9 @@ One more step, right away.
 *Its fingerprint, taken at once.*
 
 Here is why it matters.
+
+> **Hash a dump when you make it. A different hash later means it changed**  
+> Investigators record the hash of every copy they take, so that anyone can check it later.
 
 ## A copy on a second server
 
@@ -116,6 +132,9 @@ On the primary, two settings.
 
 Our setup differs from his class in one way.
 
+> **We had one lab machine, so the second server runs beside the first**  
+> It needs its own data folder, port and socket. Rahim's class used the instructor's PC as the second machine.
+
 The first try failed.
 
 ![AppArmor stopped the new server.](images/dbx-11-denied.png)
@@ -129,6 +148,9 @@ The profile shows why.
 *Data only in these folders. And a place for your own rules.*
 
 It also shows the way out. This is new since his class.
+
+> **Ubuntu confines MariaDB with AppArmor. MariaDB's own packages ship that profile empty**  
+> Add your own lines in /etc/apparmor.d/local/mariadbd, then reload the profile with apparmor_parser -r.
 
 So we added two lines.
 
@@ -156,7 +178,13 @@ It keeps up. A minute later we counted the rows on the primary.
 
 And on the replica. A note on the words he typed.
 
+> **CHANGE MASTER and START SLAVE from his class still work. START REPLICA is the same command**  
+> MariaDB is adding primary and replica as names and keeps the old words for older scripts.
+
 He also made his class think about money.
+
+> **A second server costs power, cooling and care. Rahim asked his class to count that cost**  
+> A copy protects you only while someone looks after it.
 
 ## The log as evidence
 
@@ -174,6 +202,9 @@ And the files. That folder surprised us.
 
 So remember the new place.
 
+> **In his class the data sat in /var/lib/mysql. A new install on Ubuntu 26.04 uses /var/lib/mariadb**  
+> A server upgraded from an older release keeps the old folder. Check the datadir setting before you go looking.
+
 Inside the log, each change has a header.
 
 ![Date, time and server of each change. And the statement itself.](images/dbx-18-binlog.png)
@@ -182,23 +213,20 @@ Inside the log, each change has a header.
 
 And under it, the statement. An investigator reads it line by line.
 
+> **The binary log is a timeline of every change, with its time**  
+> Reads such as SELECT are not written to it. An investigator reads it with mariadb-binlog to see what changed and when.
+
 When we were done, we took it all down again.
 
 ![Files gone, log off, demo accounts gone, sudo locked.](images/dbx-20-clean.png)
 
 *Files gone, log off, demo accounts gone, sudo locked.*
 
-## Your turn
-
-Now in a virtual machine of your own.
-
-A short check. Why did his DATE column lose information?
-
-Because DATE holds no time of day. What does the binary log record?
-
-Every change, with its time. Least rights, no passwords in scripts, and a copy you can prove. Next, designing a database with DBML.
+Least rights, no passwords in scripts, and a copy you can prove. Next, designing a database with DBML.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make a read-only account and prove that it cannot insert.
 2. Fill a DATETIME column every minute from cron, with no password in the script.
@@ -232,3 +260,7 @@ Every change, with its time. Least rights, no passwords in scripts, and a copy y
 - MariaDB packaging: AppArmor profile (upstream)
 - Debian NEWS for mariadb 11.8.6-5
 - Ubuntu Server documentation: AppArmor; apparmor_parser manual
+
+---
+
+Previous: [7.1 Databases and MariaDB](../../module-7-your-own-server/7-01-databases-and-mariadb/) · Next: [7.3 Designing a database with DBML](../../module-7-your-own-server/7-03-designing-a-database-with-dbml/)

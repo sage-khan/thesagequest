@@ -2,15 +2,19 @@
 
 *A safe line to another machine, and how to know it is the right one*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why not telnet
 
-To work on a server, we connect to it from our own machine. Rahim began with the oldest way, and why not to use it.
+To work on a server, we connect to it from our own machine. Rahim began with the oldest way, and why not to use it. The oldest way is Telnet, which sends everything in plain text.
 
-The oldest way is Telnet, which sends everything in plain text.
+> **telnet sends everything in clear text, passwords too**  
+> Anyone on the path can read it. Rahim's advice: do not turn it on.
 
 The way to use is SSH, the secure shell.
+
+> **SSH keeps the whole session encrypted**  
+> It is a live TCP connection. An idle session stays open; it ends only when the connection breaks.
 
 ## The server
 
@@ -67,6 +71,9 @@ The command ssh-keygen shows the fingerprints it holds.
 *The same fingerprint we accepted.*
 
 He said the fingerprint comes from the hardware and the system. To be precise, it comes from one thing.
+
+> **The fingerprint is a hash of the host key, not of the hardware**  
+> More memory or a new disk leaves it alone. A reinstall makes new keys, and a new fingerprint.
 
 ## Hashes
 
@@ -135,6 +142,9 @@ His lecture ended with two settings. Note the first one: it must say no.
 
 The server also writes down every login.
 
+> **Every SSH login leaves a line: who, from where, and when**  
+> In an investigation, these lines show how someone came in, and from which machine they moved on.
+
 We logged in once to our own machine. The journal shows the login, the user, and where it came from.
 
 ![When, who and from where: 00:35, student, 127.0.0.1.](images/thread-05-accepted.png)
@@ -149,17 +159,14 @@ Older guides use the command last, which Ubuntu today does not install.
 
 It moved to a package called wtmpdb, because the old file breaks in twenty thirty-eight.
 
-## Your turn
+> **The old login list left Ubuntu in 24.10. wtmpdb brings last back**  
+> The old file format breaks in the year 2038. wtmpdb keeps logins in a small database, /var/log/wtmp.db. The journal has them either way.
 
-Now try it on your own machines.
-
-A short check. SSH says the host key has changed. What do you do first?
-
-Check the fingerprint on the server, by another way. What does a host's fingerprint come from?
-
-It comes from its host key. Trust a machine by its fingerprint, not by its address. Next, SSH keys and good passwords.
+Trust a machine by its fingerprint, not by its address. Next, SSH keys and good passwords.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Install openssh-server in a virtual machine.
 2. Log in to it from another machine and read the fingerprint.
@@ -193,3 +200,7 @@ It comes from its host key. Trust a machine by its fingerprint, not by its addre
 - Ubuntu Discourse: sshd socket activation
 - RFC 6151; NIST, SHA-1 retirement (2022)
 - Basics lecture 22
+
+---
+
+Previous: [5.4 Scheduled jobs: cron and timers](../../module-5-desktops-sources-and-remote-work/5-04-scheduled-jobs/) · Next: [5.6 SSH keys and good passwords](../../module-5-desktops-sources-and-remote-work/5-06-ssh-keys-and-passwords/)

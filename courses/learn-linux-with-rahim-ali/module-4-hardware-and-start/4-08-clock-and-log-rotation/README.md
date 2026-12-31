@@ -2,13 +2,14 @@
 
 *Keep the time right, and keep old logs from filling the disk*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The clock
 
-In his outline, the clock came with the logs. The two belong together.
+In his outline, the clock came with the logs. The two belong together. A wrong clock breaks more than the time on the screen.
 
-A wrong clock breaks more than the time on the screen.
+> **When clocks disagree, logs from two machines no longer line up**  
+> Encrypted connections and file syncing can also fail when a clock is far off.
 
 timedatectl shows the clock.
 
@@ -23,6 +24,9 @@ Then the zone. And whether it is synchronised. To change the zone, first find it
 *485 time zones to choose from. Pick yours by name.*
 
 Then set it with sudo.
+
+> **sudo timedatectl set-timezone Asia/Karachi**  
+> The machine keeps UTC underneath. The zone only changes how the time is shown.
 
 date gives both views.
 
@@ -74,6 +78,9 @@ Back to the logs from the last lesson.
 
 Left alone, they fill the disk.
 
+> **Logs only grow. logrotate keeps a few old ones and drops the rest**  
+> It renames the log, compresses the old copies, and deletes the oldest.
+
 Each program brings its own rule.
 
 ![One rule file per program.](images/time-11-lrd.png)
@@ -110,17 +117,14 @@ A new line, and a second run. Reading it back.
 
 Clock and rotation sound like housekeeping. For an investigator they decide whether the logs can be trusted at all.
 
-## Your turn
+> **A log is only as good as the clock that stamped it**  
+> If the time drifts, events on two machines no longer line up. If rotation deletes logs after a week, a break-in found later has no trail. Set both before you need them.
 
-Try it now on your own machine.
-
-A short check. You change the time zone. What happens to the clock underneath?
-
-Nothing. It stays in UTC. rotate four, and weekly. How long do old copies stay?
-
-About four weeks. Right time, small logs. Next, where Linux keeps its settings.
+Right time, small logs. Next, where Linux keeps its settings.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Run timedatectl and check your time zone.
 2. Compare date with date -u.
@@ -154,3 +158,7 @@ About four weeks. Right time, small logs. Next, where Linux keeps its settings.
 - ubuntu-release list: chrony by default for NTS (May 2025)
 - man timedatectl, chronyc, logrotate (Ubuntu manpages)
 - manuals 4.3 and 7.3
+
+---
+
+Previous: [4.7 Services and logs](../../module-4-hardware-and-start/4-07-services-and-logs/) · Next: [5.1 Desktops and display managers](../../module-5-desktops-sources-and-remote-work/5-01-desktops-and-display-managers/)

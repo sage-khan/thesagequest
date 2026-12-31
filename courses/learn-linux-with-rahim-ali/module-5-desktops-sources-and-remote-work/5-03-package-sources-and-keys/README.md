@@ -2,13 +2,14 @@
 
 *Where apt finds its packages, and why it trusts them*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Where packages come from
 
-Packages come from repositories, as Rahim said at the start of the course.
+Packages come from repositories, as Rahim said at the start of the course. apt keeps their lists on your machine.
 
-apt keeps their lists on your machine.
+> **A repository is an address where packages and their lists are published**  
+> apt update fetches the lists. apt upgrade installs the newer packages they name.
 
 In his class, the list of sources was one file. Look at it on a new Ubuntu.
 
@@ -40,6 +41,9 @@ Then the release. Then the components. And the key that must have signed it. He 
 ## Keys
 
 Then he added a source that Ubuntu does not have.
+
+> **DBeaver is not in Ubuntu's repositories, so we add DBeaver's own**  
+> A database editor. We stop after apt update, and remove it again.
 
 As he said, apt checks a signature before it trusts a package. The signature is OpenPGP, the standard that grew out of Pretty Good Privacy.
 
@@ -81,6 +85,9 @@ Then the source line. tee, as he explained, takes its input and writes it to a f
 
 Why not sudo echo into the file?
 
+> **sudo echo with > fails, because your own shell opens the file**  
+> The redirection happens before sudo runs. sudo tee opens the file as root.
+
 Now we run apt update.
 
 ![apt now reads DBeaver's signed index.](images/src-07-update.png)
@@ -99,6 +106,9 @@ It comes from DBeaver's own address.
 
 On Ubuntu, he showed the easier way, with the PPA, the personal package archive.
 
+> **On Ubuntu, add-apt-repository does all of it in one step**  
+> sudo add-apt-repository ppa:serge-rider/dbeaver-ce fetches the key and writes the source.
+
 We did not install it. We removed the list and the key.
 
 ![List and key removed, and apt no longer knows the package.](images/src-09-gone.png)
@@ -109,17 +119,14 @@ We did not install it. We removed the list and the key.
 
 Trust is the point of a package source, and that is exactly why one can be abused.
 
-## Your turn
+> **A source added to apt is trusted at every update**  
+> An intruder who adds a source and its key can push programs with the next upgrade. ls -l /etc/apt/sources.list.d /etc/apt/keyrings /usr/share/keyrings /etc/apt/trusted.gpg.d shows what was added, and when.
 
-Now on your own machine.
-
-A short check. What does apt update do?
-
-It fetches the package lists from every source. Why do we write the source line with sudo tee?
-
-Because tee opens the file, and tee runs as root. A source is only as safe as its key. Next, scheduled jobs.
+A source is only as safe as its key. Next, scheduled jobs.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Read the sources file of your Ubuntu, and find its components.
 2. List /usr/share/keyrings.
@@ -154,3 +161,7 @@ Because tee opens the file, and tee runs as root. A source is only as safe as it
 - Debian Reference, chapter 2
 - dbeaver.io/download
 - bash(1): redirection
+
+---
+
+Previous: [5.2 Choosing a server, and other distributions](../../module-5-desktops-sources-and-remote-work/5-02-choosing-a-server/) · Next: [5.4 Scheduled jobs: cron and timers](../../module-5-desktops-sources-and-remote-work/5-04-scheduled-jobs/)

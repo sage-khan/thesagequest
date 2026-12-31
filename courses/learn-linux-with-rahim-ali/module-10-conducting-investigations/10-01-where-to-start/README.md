@@ -2,13 +2,11 @@
 
 *Where an investigation starts*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Four questions
 
-Part ten is about investigating. Where do you start?
-
-Rahim named four questions.
+Part ten is about investigating. Where do you start? Rahim named four questions.
 
 **Four questions of every investigation**
 
@@ -21,11 +19,23 @@ Rahim named four questions.
 
 And left a reminder for each. Scope first.
 
+> **Find how far it reaches before you hunt for the first machine**  
+> Rahim's reminder. Patient zero matters, but a team that chases one machine can miss the ten others.
+
 Impact sets the size of the response.
+
+> **The impact decides how many people and how much time the response gets**  
+> Measured against the three parts of security: confidentiality, integrity, availability. Lesson 9.5 gave the scales.
 
 The cause is usually a chain.
 
+> **The root cause is rarely one weakness. It is a chain of events and conditions**  
+> As in lesson 9.4: a supplier's login, no second factor, flat networks, alerts left unread.
+
 And on who was behind it, he was practical.
+
+> **Who was behind it costs much time and returns little. Document well, and hand it on**  
+> Rahim's advice: if attribution is required, give full records to those whose work it is. This course stops at the evidence.
 
 ## The forensic process
 
@@ -42,6 +52,9 @@ NIST describes the forensic work in four phases.
 
 The first one is urgent.
 
+> **Collection cannot wait: connections close, and batteries run down**  
+> NIST SP 800-86 names both: network connections and battery-powered devices such as phones.
+
 Because some data does not survive.
 
 **What survives switching off**
@@ -55,6 +68,9 @@ Because some data does not survive.
 
 We start with the phone.
 
+> **A phone: cut it off from every radio network first**  
+> New messages can overwrite old evidence, and new data may fall outside what you are allowed to take. NIST SP 800-101.
+
 There are three ways, and each costs something.
 
 **Three ways to isolate a phone, and their cost**
@@ -67,11 +83,23 @@ There are three ways, and each costs something.
 
 And take what goes with it.
 
+> **Leave the SIM and memory card in. Take the charger, and the computer it syncs with**  
+> The computer may hold copies the phone no longer has.
+
 A laptop is different.
+
+> **A laptop: decide with the team before pulling a cable**  
+> Unplugging the network stops the attacker; switching off loses memory. NIST: the choice follows the policy and the risk.
 
 A server even more so.
 
+> **A server: switching it off may stop the business. Collect what is live, then copy the disk**  
+> NIST warns that taking a critical system offline for hours to copy it can hurt the organisation more than the attack.
+
 One caution about live copies.
+
+> **Copying files from a running system changes them while you copy**  
+> So a full image of the disk is preferred, and every live step is written down. Lesson 10.3 makes such an image.
 
 On a running Linux server, you already know the first commands.
 
@@ -83,17 +111,11 @@ On a running Linux server, you already know the first commands.
 4. Who is talking to whom: ss.
 5. Then decide, with the owners, what to stop.
 
-## Your turn
-
-Now plan your first steps.
-
-A short check. A phone is found. What comes first?
-
-First, cut the phone off from every radio network. Which phase comes after collection?
-
-Examination. Scope first, live data before the plug, and notes from the first minute. Next, what disappears first.
+Scope first, live data before the plug, and notes from the first minute. Next, what disappears first.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write your first three steps for a phone, a laptop and a server.
 2. For each, name who decides whether it may be switched off.
@@ -124,3 +146,7 @@ Examination. Scope first, live data before the plug, and notes from the first mi
 - NIST SP 800-86 (2006): phases, 3.1.3, 5.1
 - NIST SP 800-101 Rev. 1 (2014): 4.3 Isolation
 - Rahim's incident response programme, session 2.1
+
+---
+
+Previous: [9.5 Priorities, notification and metrics](../../module-9-understanding-and-managing-incidents/9-05-priorities-notification-metrics/) · Next: [10.2 What disappears first](../../module-10-conducting-investigations/10-02-what-disappears-first/)

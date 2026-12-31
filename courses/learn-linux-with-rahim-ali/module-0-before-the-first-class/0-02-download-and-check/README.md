@@ -2,7 +2,15 @@
 
 *Which file to take, and how to prove that it is the right one*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+rm -rf ~/demo ~/shop; mkdir -p ~/demo; printf 'Please send the book to Karachi.\n' > ~/demo/letter.txt
+```
 
 ## Which file
 
@@ -19,17 +27,68 @@ Before we can install Linux, we need the right file. And we want to be sure that
 
 There is a newer one, but you would have to upgrade again soon. For a beginner that is extra work. And take the desktop image. The server image has no windows and no mouse, only a command line. Type the address yourself, ubuntu.com. Do not take the file from a forum, or from a friend's stick.
 
+> **Take it from ubuntu.com, and from nowhere else**  
+> Type the address yourself. The file has about 6.5 billion bytes (the page says 5.9 GB), and its name ends in .iso
+
 ## The fingerprint
 
 How do we know that the file arrived whole? We use a fingerprint. The computer reads the whole file and calculates one long number from it. We call this number a hash.
 
 ![hash](images/hash-2.png)
 
-Let us try it with something small. Here is a letter with one sentence. The command is called sha256sum. After it comes the name of the file. This long line is the fingerprint. If you run it again, the answer is the same. It will be the same tomorrow, and on any other computer. Now we change very little. We make a copy, and in the copy the book goes to Lahore. Compare the two lines. Nothing looks alike any more. You cannot see from the number what was changed, but you can see that something was changed.
+Let us try it with something small. Here is a letter with one sentence.
+
+```bash
+cd demo
+cat letter.txt
+```
+
+The command is called sha256sum. After it comes the name of the file. This long line is the fingerprint.
+
+```bash
+sha256sum letter.txt
+```
+
+If you run it again, the answer is the same. It will be the same tomorrow, and on any other computer.
+
+```bash
+sha256sum letter.txt
+```
+
+Now we change very little. We make a copy, and in the copy the book goes to Lahore.
+
+```bash
+sed s/Karachi/Lahore/ letter.txt > copy.txt
+```
+
+Compare the two lines. Nothing looks alike any more. You cannot see from the number what was changed, but you can see that something was changed.
+
+```bash
+sha256sum letter.txt copy.txt
+```
 
 ## A list of fingerprints
 
-Nobody wants to compare sixty-four signs by eye. So we put the fingerprint into a list, and let the computer compare. -c means check. It reads the list, calculates again, and says OK. And if somebody touches the letter? We add one word at the end, and check again. Failed. The computer does not say what happened. It only says that this is not the file from the list.
+Nobody wants to compare sixty-four signs by eye. So we put the fingerprint into a list, and let the computer compare.
+
+```bash
+sha256sum letter.txt > SUMS
+```
+
+-c means check. It reads the list, calculates again, and says OK.
+
+```bash
+sha256sum -c SUMS
+```
+
+And if somebody touches the letter? We add one word at the end, and check again.
+
+```bash
+echo please >> letter.txt
+sha256sum -c SUMS
+```
+
+Failed. The computer does not say what happened. It only says that this is not the file from the list.
 
 ## The real image
 
@@ -74,19 +133,20 @@ Then it checks the list against its signature. Good signature, made with the ima
 
 The warning under it sounds worse than it is. It only says that you have not signed this key yourself. What counts is the fingerprint of the key. It must be the one that Ubuntu prints on its own page about checking a download.
 
+## The same check for evidence
+
+This little check follows you through the whole course. Investigators use it to prove that evidence was not changed.
+
+> **Investigators prove with the same check that evidence was not changed**  
+> They hash a disk before they copy it, hash the copy, and compare. One changed bit gives a completely different number.
+
+Before they copy a disk, they calculate its hash and write it down. After the copy they calculate it again, and the two numbers must match.
+
+So first check, and then write it to the stick. How to do that comes in the next lesson.
+
 ## Your turn
 
-Now I want you to write one sentence into a file and print its fingerprint. Add one full stop, and print it again. Then get the list from Ubuntu, and find your image in it.
-
-## Check yourself
-
-The check says failed. What do you do?
-
-You delete the file and download it again. Most often the download was simply cut off. A stranger gives you an image, and a list that matches it. Is it safe?
-
-No, not at all. The stranger may have made both. Take the list from the official Ubuntu website. So first check, and then write it to the stick. How to do that comes in the next lesson.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write one sentence into a file, and print its fingerprint with sha256sum.
 2. Add one full stop to the sentence. Print it again.
@@ -120,3 +180,8 @@ No, not at all. The stranger may have made both. Take the list from the official
 - releases.ubuntu.com, 26.04.1
 - man sha256sum
 - Microsoft: Get-FileHash
+- NIST SP 800-86, section 4.2.2
+
+---
+
+Previous: [0.1 Three ways to try Linux](../../module-0-before-the-first-class/0-01-three-ways-to-try-linux/) · Next: [0.3 A boot drive with Ventoy](../../module-0-before-the-first-class/0-03-a-boot-drive-with-ventoy/)

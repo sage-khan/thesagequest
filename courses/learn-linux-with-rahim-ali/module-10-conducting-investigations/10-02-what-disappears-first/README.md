@@ -2,13 +2,14 @@
 
 *Volatility, the order of collection, the chain of custody*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Volatility
 
-Some evidence lasts years. Some lasts until the power goes.
+Some evidence lasts years. Some lasts until the power goes. That is where Rahim started.
 
-That is where Rahim started.
+> **Not all evidence on a machine lasts the same time**  
+> Rahim's opening. Volatile data is gone when the power goes. Non-volatile data stays on the disk.
 
 An internet best practice gives the order.
 
@@ -25,6 +26,9 @@ An internet best practice gives the order.
 | 7 | archive media |
 
 So the rule is simple.
+
+> **Collect from the most volatile to the least**  
+> RFC 3227, a best practice of the internet's standards body since 2002.
 
 You have seen one of these already.
 
@@ -49,7 +53,13 @@ He gave a procedure.
 
 One step surprises people.
 
+> **Why pull the plug and not shut down? A shutdown runs scripts, and an attacker may have changed them**  
+> RFC 3227: they can be set to destroy evidence. But the plug is pulled only after the memory is captured.
+
 And one needs an update.
+
+> **His step said: remove the laptop battery too. Many laptops today have one built in**  
+> If it cannot come out, write that down. The notes matter more than any single step.
 
 The same RFC lists what not to do.
 
@@ -61,6 +71,9 @@ The same RFC lists what not to do.
 4. Careful with the network cable: a disconnect can trigger a wipe.
 
 And reminds us of privacy.
+
+> **What you collect stays with those allowed to see it**  
+> RFC 3227: logs show how people behave, and disks hold personal files. Follow the rules of your company and your country.
 
 ## The chain of custody
 
@@ -74,6 +87,9 @@ From the moment evidence is found, a record follows it.
 4. Every handover: when, how, and the shipping number.
 
 Why so strict?
+
+> **A gap in the chain is a doubt about the evidence**  
+> If nobody can say who held the disk on Tuesday, nobody can prove it was not changed on Tuesday.
 
 ## Kinds of copy
 
@@ -89,17 +105,14 @@ Then the disk is copied, in one of three ways.
 
 The last one has a price.
 
-## Your turn
+> **A logical image misses deleted files, free space and hidden partitions**  
+> Rahim's point. Take the full image whenever you are allowed to.
 
-Now plan a collection.
-
-Here is a short check. Which goes first?
-
-First the ARP cache, the table of nearby addresses. After the memory is captured, the machine is what?
-
-Unplugged. Volatile first, plug last, and every hand written down. Next, a forensic copy with hashes.
+Volatile first, plug last, and every hand written down. Next, a forensic copy with hashes.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Write the order in which you would collect from a running Linux server, using the RFC list.
 2. Draw up a one-page chain of custody form.
@@ -130,3 +143,7 @@ Unplugged. Volatile first, plug last, and every hand written down. Next, a foren
 - RFC 3227 (BCP 55), Guidelines for Evidence Collection and Archiving (February 2002)
 - NIST SP 800-86 (2006), 5.1
 - Rahim's incident response programme, session 2.2
+
+---
+
+Previous: [10.1 Where to start](../../module-10-conducting-investigations/10-01-where-to-start/) · Next: [10.3 A forensic copy](../../module-10-conducting-investigations/10-03-a-forensic-copy/)

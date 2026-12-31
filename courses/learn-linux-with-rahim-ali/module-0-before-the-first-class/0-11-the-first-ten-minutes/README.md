@@ -2,7 +2,15 @@
 
 *Updates, drivers and a backup on a fresh system*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+rm -rf ~/demo ~/shop
+```
 
 ## The idea
 
@@ -28,9 +36,30 @@ The image on your stick was made some weeks or months ago. Since then, faults ha
 
 The second one installs the newer versions. In front of both stands sudo. It means, do this one thing as the administrator. Then it wants your own password. On Ubuntu 26.04 a star appears for each letter you type. Many other systems show nothing at all, and that is normal too.
 
+> **sudo means: do this one thing as the administrator**  
+> It asks for your own password. On Ubuntu 26.04 a star appears for each letter. Many other systems show nothing. Both are normal.
+
 ## A look at the machine
 
-Now let us look at the machine. Which system is this? This file tells us. How much space is left? The command is df, disk free. With -h the numbers are made for humans. Our practice machine runs on a big server, so your numbers will be much smaller. And how much memory do we have? The command is called free. Look at the column available. This is what your programs can still get. The column called free is smaller, because Linux uses empty memory to keep files ready.
+Now let us look at the machine. Which system is this? This file tells us.
+
+```bash
+head -3 /etc/os-release
+```
+
+How much space is left? The command is df, disk free. With -h the numbers are made for humans. Our practice machine runs on a big server, so your numbers will be much smaller.
+
+```bash
+df -h /
+```
+
+And how much memory do we have? The command is called free.
+
+```bash
+free -h
+```
+
+Look at the column available. This is what your programs can still get. The column called free is smaller, because Linux uses empty memory to keep files ready.
 
 ![memory](images/memory-4.png)
 
@@ -51,19 +80,37 @@ The second one installs the recommended driver. After that, restart the computer
 
 And the backup? Do it today, as long as there is little to copy. Use another disk, and open one file from it, to see that it works.
 
+## A record of the clean system
+
+One more thing is worth keeping from the first day, a record of the system while it is clean. First the list of every installed package goes into a file.
+
+```bash
+dpkg -l > ~/base-pkgs.txt
+wc -l ~/base-pkgs.txt
+```
+
+Then the fingerprint of every program in the main folder of programs. It is the same fingerprint we made in the second lesson.
+
+```bash
+sha256sum /usr/bin/* > ~/base-bin.sha256 2> /dev/null
+```
+
+Months later, one command compares every program with this list. With quiet, it names only those that changed, so no answer means that nothing has changed.
+
+```bash
+sha256sum --quiet -c ~/base-bin.sha256
+```
+
+After a break-in, a list like this shows at once which programs someone replaced. Keep a copy on your backup disk.
+
+> **A record of the clean system makes every later change visible**  
+> Keep base-pkgs.txt and base-bin.sha256 on your backup disk as well, where an intruder cannot change them.
+
+So first you update, then you look around, then you back up, and only then you begin. In the next part, you get to know the computer itself, and you type your first commands.
+
 ## Your turn
 
-Now I want you to fetch the list, install the updates, and write down two numbers, the free space and the memory. Then copy one folder to another disk, and open a file there.
-
-## Check yourself
-
-You ran apt update. Are your programs new now?
-
-No, not at all. Only the list is new. Upgrade installs the programs. On another Linux, you type your password, and nothing appears. What is wrong?
-
-Nothing. It is hidden on purpose, so nobody behind you can count the letters. So first you update, then you look around, then you back up, and only then you begin. In the next part, you get to know the computer itself, and you type your first commands.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Run sudo apt update. How many packages can be upgraded?
 2. Run sudo apt upgrade, and read the question before you answer it.
@@ -93,3 +140,9 @@ Nothing. It is hidden on purpose, so nobody behind you can count the letters. So
 
 - Ubuntu documentation: Install Ubuntu Desktop, Nvidia drivers
 - man apt, man df, man free
+- man dpkg
+- man sha256sum
+
+---
+
+Previous: [0.10 Dividing the disk by hand](../../module-0-before-the-first-class/0-10-dividing-the-disk-by-hand/) · Next: [0.12 When it does not start](../../module-0-before-the-first-class/0-12-when-it-does-not-start/)

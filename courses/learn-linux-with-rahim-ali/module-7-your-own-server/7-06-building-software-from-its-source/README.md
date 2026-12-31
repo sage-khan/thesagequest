@@ -2,13 +2,14 @@
 
 *Configure, make, make install, and what each one really does*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why build it yourself
 
-Most of the time, a package is enough. Sometimes it is not.
+Most of the time, a package is enough. Sometimes it is not. Rahim gave his class four reasons to build from source.
 
-Rahim gave his class four reasons to build from source.
+> **Open source means you can build the program yourself, when no package has the version you need**  
+> Rahim's reasons: a custom driver, new hardware, a tool too new for the distribution, or your own program on your server.
 
 ## The tools and the source
 
@@ -38,6 +39,9 @@ And here is the source itself. One thing is missing from a git checkout.
 
 One command makes it.
 
+> **From git, autoreconf -i makes the configure script first**  
+> A release tarball already has configure in it. cmatrix's README says the same
+
 ## Configure, make, make install
 
 Now configure looks at the machine.
@@ -63,6 +67,9 @@ So each of the three steps has its own job.
 | make install | copies the program where it belongs | only for system folders |
 
 Rahim was right that make only compiles. One detail needs fixing.
+
+> **In class he said make writes the Makefile. configure writes it, and make reads it**  
+> And make install only copies files. It does not turn the program into an RPM or a deb package.
 
 The make command compiles. Our first try stopped with an error.
 
@@ -90,6 +97,9 @@ This time make compiles and links.
 
 And the program appears in the source folder. Where it goes next is your choice.
 
+> **Install into your home or into /usr/local, never over the package manager's files**  
+> We gave configure --prefix=$HOME/.local, so make install needed no sudo at all.
+
 Then make install puts the program there.
 
 ![make install copies the files. Into our own folder.](images/src-07-install.png)
@@ -104,9 +114,15 @@ Into our own folder, without sudo. And it runs.
 
 Rahim also warned that a build can work on one machine and fail on another.
 
+> **A build that works at home can fail at the office**  
+> His Docker setup worked at home and failed at work, because that machine could not make a network bridge. Read the error, then the machine.
+
 ## Trusting the source
 
 There is a harder question. Do you trust what you are building?
+
+> **In 2024, xz's backdoor was set off by tarball build scripts; its payload sat in git**  
+> CVE-2024-3094, in xz 5.6.0 and 5.6.1. Found by an engineer who noticed ssh logins using too much CPU.
 
 A few habits help.
 
@@ -135,17 +151,11 @@ In our lab, we removed it all again.
 
 *Source, program and tools gone, sudo locked.*
 
-## Your turn
-
-Now in a virtual machine of your own.
-
-A short check. Which step writes the Makefile?
-
-configure writes it, and make reads it. In the case of the xz library, where was the backdoor hidden?
-
-Its trigger hid in the build scripts of the release archive, and its payload in test files in git. Configure checks, make compiles, make install copies. Next, talking to the web with curl, wget and REST.
+Configure checks, make compiles, make install copies. Next, talking to the web with curl, wget and REST.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Install build-essential and git, and clone a small project.
 2. Run configure with --prefix=$HOME/.local, then make and make install.
@@ -178,3 +188,7 @@ Its trigger hid in the build scripts of the release archive, and its payload in 
 - make and strings manual pages, Ubuntu 26.04
 - Freund, oss-security, 29 March 2024: backdoor in upstream xz/liblzma; NVD CVE-2024-3094
 - MITRE ATT&CK T1195.002, Compromise Software Supply Chain
+
+---
+
+Previous: [7.5 Servers in the browser and in the cloud](../../module-7-your-own-server/7-05-servers-in-the-browser-and-in-the-cloud/) · Next: [7.7 curl, wget and REST](../../module-7-your-own-server/7-07-curl-wget-and-rest/)

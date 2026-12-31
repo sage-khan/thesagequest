@@ -2,15 +2,19 @@
 
 *A small server was broken into. Find out how*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 13](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The call
 
-This is the final case: press01.
+This is the final case: press01. Meet the shop.
 
-Meet the shop.
+> **Lantern Print House runs one server, press01: its order database, and logins for its designers**  
+> A made-up shop. Everything in this case was staged by us on the lab machine, and removed afterwards.
 
 And the call that started it.
+
+> **The owner calls: a process called kworker is busy on press01, and nobody started it**  
+> We are asked to find out what happened, and to write it up.
 
 We work in order.
 
@@ -120,6 +124,9 @@ Here is the story.
 
 But be careful with the last line.
 
+> **Did the orders leave? The read time says they were opened. It does not prove they were sent**  
+> Say so in the report, and check the firewall and the outside logs before deciding, lesson 12.3.
+
 And then, what to change.
 
 **What to change**
@@ -138,21 +145,19 @@ Finally, we clean up our staging.
 
 *And our staging, removed from the lab machine.*
 
-## Your turn
-
-Now solve it yourself.
-
-A short check. Which evidence shows how the attacker got in?
-
-Failed, then accepted passwords from one address. After finding all this, what is the safe fix?
-
-Rebuild from a clean image. Every clue in this case came from a lesson you have already done. Next, the assessment.
+Every clue in this case came from a lesson you have already done. Next, the assessment.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Stage this case yourself, with the script from the course notes.
 2. Find every trace, and put them on a timeline in UTC.
 3. Write the executive summary and the incident report, lesson 12.3.
+
+## Files for this lesson
+
+The [files](files/) folder holds [`build-press01.sh`](files/build-press01.sh), [`attacker-actions.sh`](files/attacker-actions.sh) and [`clean-press01.sh`](files/clean-press01.sh). Its README says how to use them.
 
 ## Check yourself
 
@@ -179,3 +184,7 @@ Rebuild from a clean image. Every clue in this case came from a lesson you have 
 - Our own staged case on the lab machine
 - RFC 5737 documentation addresses
 - The lessons of this course
+
+---
+
+Previous: [13.3 The Sleuth Kit timeline](../../module-13-forensics-and-the-final-case/13-03-the-sleuth-kit-timeline/) · Next: [13.5 The assessment](../../module-13-forensics-and-the-final-case/13-05-the-assessment/)

@@ -2,13 +2,19 @@
 
 *Partition a USB stick, format it, and mount it*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+
+## Get ready
+
+Paste these lines into the terminal of your practice machine ([lab set-up](../../lab-setup.md)). They make the folders and files this lesson starts from, and remove what an earlier try left behind.
+
+```bash
+cd
+```
 
 ## Names and sizes
 
-In this class, Rahim had everyone remake their USB stick. First, the names.
-
-Every disk gets a name under slash dev.
+In this class, Rahim had everyone remake their USB stick. First, the names. Every disk gets a name under slash dev.
 
 **What the disk names mean**
 
@@ -32,7 +38,17 @@ And the main disk shows its other name. Then he asked the class how big a sector
 
 *2 GiB in 4,194,304 sectors. Each sector is 512 bytes.*
 
-Read it off the screen. Multiply the sectors by the bytes, and divide by one thousand and twenty-four three times. He also asked why a disk carries an EFI partition.
+Read it off the screen. Multiply the sectors by the bytes, and divide by one thousand and twenty-four three times.
+
+```bash
+echo $(( 4194304 * 512 ))
+echo $(( 4194304 * 512 / 1024 / 1024 / 1024 ))
+```
+
+He also asked why a disk carries an EFI partition.
+
+> **A UEFI machine starts from a small FAT partition, the EFI partition**  
+> That is why the installer made one in lesson 0.8. GPT can also start an old BIOS machine, with a tiny BIOS boot partition for GRUB.
 
 ## Partitions with fdisk
 
@@ -92,9 +108,15 @@ And write.
 
 A word on that flag.
 
+> **The boot flag only matters to old MBR boot code**  
+> It starts whichever partition is marked active. A UEFI machine looks for its EFI partition instead.
+
 ## File systems
 
 The partitions exist, but they are still empty.
+
+> **A partition is an empty room. mkfs puts a file system in it**  
+> mkfs.vfat for FAT, which every computer can read. mkfs.ext4 for Linux.
 
 We make FAT32 on the first and ext4 on the second, both with sudo. Then lsblk shows both of them.
 
@@ -110,9 +132,15 @@ And the second. Mount it, and it is ready to use.
 
 Two things from his class need an update.
 
+> **vfat is not exFAT, and NTFS no longer needs an extra package**  
+> vfat is FAT with long file names. Since Linux 5.15 the kernel reads and writes NTFS itself, with the ntfs3 driver.
+
 ## A disk as evidence
 
 In forensics, the disk you investigate is evidence. Nothing may be written to it.
+
+> **A disk that is evidence is never written to**  
+> Note its model and serial number, then make it read-only before anything else, even before mounting it.
 
 First, write down which disk it is, by its model and its serial number.
 
@@ -140,17 +168,14 @@ And lsblk shows the same.
 
 Do this before mounting. Rahim's forensics kit also asked for a working hardware write blocker.
 
-## Your turn
+> **Read-only in software comes first, and works only before the disk is mounted**  
+> A file system already mounted read-write is not affected (blockdev manual). In the field, a hardware write blocker stands between the disk and the computer as well.
 
-Now a spare stick of your own. One with nothing you need on it.
-
-A short check. A disk has four million, one hundred and ninety-four thousand, three hundred and four sectors of five hundred and twelve bytes. How big is it?
-
-Two gibibytes. You typed n, t and a in fdisk, then quit with q. What changed?
-
-Nothing. Check the name, then write. Next, processes.
+Check the name, then write. Next, processes.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Plug it in and find its name, model and serial with lsblk.
 2. Check twice that it is the stick, not your disk.
@@ -185,3 +210,7 @@ Nothing. Check the name, then write. Next, processes.
 - kernelnewbies: Linux 5.15
 - GNU GRUB manual: BIOS installation
 - Wikipedia: Master boot record
+
+---
+
+Previous: [4.4 GRUB, the boot menu](../../module-4-hardware-and-start/4-04-grub-the-boot-menu/) · Next: [4.6 Processes](../../module-4-hardware-and-start/4-06-processes/)

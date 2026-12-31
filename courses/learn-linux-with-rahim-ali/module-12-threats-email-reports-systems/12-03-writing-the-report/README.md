@@ -2,15 +2,19 @@
 
 *The work is only as good as what you can show*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Write it down
 
-This lesson is about writing the report.
+This lesson is about writing the report. Rahim compared a response team to a fire brigade.
 
-Rahim compared a response team to a fire brigade.
+> **A response team works like a fire brigade: trained before, taking notes during, finding the cause after**  
+> Rahim's comparison. The cause found afterwards is what IT uses to close the gap.
 
 And he had one rule above the rest.
+
+> **If you didn't write it down, it didn't happen**  
+> Rahim's words. Write as you go, not from memory at the end.
 
 Every note answers the same questions.
 
@@ -73,6 +77,9 @@ That is why there are three reports.
 
 The executive summary comes first.
 
+> **The executive summary is one page, written last and read first**  
+> Rahim: where notice to a regulator is required, say whether it was needed, and how many records were exposed.
+
 The incident report carries a timeline.
 
 **A timeline, from lesson 11.5**
@@ -86,6 +93,9 @@ The incident report carries a timeline.
 | 10:05 | disk image taken; hash recorded | analyst |
 
 It does more than record.
+
+> **The timeline also shows how long each step took**  
+> Nine minutes from alert to isolation. That is a number the next drill can try to beat.
 
 ## The forensic report
 
@@ -104,23 +114,29 @@ The forensic report is the most detailed.
 
 The output of every tool needs care.
 
+> **Save each tool's output to a file, hash it, and quote only the line that matters**  
+> The full output goes in an appendix, and the report says where it is.
+
 So do conclusions.
+
+> **A hash that matches known malware is a conclusion. Who ran it is a separate question**  
+> Rahim warned against conclusions the evidence does not carry.
 
 And sometimes more than one story fits.
 
+> **When two explanations fit, test both, and report both**  
+> NIST SP 800-86 asks for alternative explanations to be considered, and each one proven or ruled out.
+
 Before it goes out, someone else checks it.
 
-## Your turn
+> **Another analyst should reach your conclusion from your report alone**  
+> Rahim's peer review. In court, someone as qualified as you, or more, will read it looking for gaps.
 
-Now write one yourself.
-
-A short check. Which time belongs in a timeline?
-
-UTC, stated as UTC. Who should be able to reach your conclusion from the report?
-
-Another analyst. The report is built from the notes you took along the way. Next, Windows for the investigator.
+The report is built from the notes you took along the way. Next, Windows for the investigator.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Take your notes from the lesson 11.5 exercise.
 2. Write a one-page executive summary and a timeline in UTC.
@@ -151,3 +167,7 @@ Another analyst. The report is built from the notes you took along the way. Next
 - NIST SP 800-86, Guide to Integrating Forensic Techniques into Incident Response, section 3.4
 - NIST SP 800-61 Rev. 3 (2025), Incident Response Recommendations and Considerations for Cybersecurity Risk Management
 - Rahim's incident response programme, session 4.3
+
+---
+
+Previous: [12.2 Email as evidence](../../module-12-threats-email-reports-systems/12-02-email-as-evidence/) · Next: [12.4 Windows for the investigator](../../module-12-threats-email-reports-systems/12-04-windows-for-the-investigator/)

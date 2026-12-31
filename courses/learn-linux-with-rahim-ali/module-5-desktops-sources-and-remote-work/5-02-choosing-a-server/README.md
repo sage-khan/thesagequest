@@ -2,13 +2,14 @@
 
 *Without a desktop, and beyond Ubuntu*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## A server without a desktop
 
-After the desktops, Rahim turned to machines that have none.
+After the desktops, Rahim turned to machines that have none. As he said, a server needs no desktop.
 
-As he said, a server needs no desktop.
+> **A server usually runs without a desktop**  
+> The memory a desktop would take goes to the work instead. You reach the server over the network, with SSH.
 
 Without a desktop, what you see is a text console. He called it the teletype, the old name behind tty.
 
@@ -18,9 +19,15 @@ Without a desktop, what you see is a text console. He called it the teletype, th
 
 You log in with a name and a password, and get a shell. A desktop machine has these consoles too.
 
+> **Ctrl+Alt+F3 opens a text console, even on a desktop machine**  
+> On our machine, Ctrl+Alt+F2 brought the desktop back.
+
 ## Groups of packages
 
 Then he asked how to install a whole stack at once, such as a web server with its database.
+
+> **tasksel installs a whole group of packages at once**  
+> A web server, a mail server or a desktop. sudo tasksel --list-tasks shows the groups.
 
 On our desktop, tasksel was not there.
 
@@ -49,7 +56,13 @@ Ours is Debian's. His lecture also covered the Red Hat family. The commands diff
 
 The lecture said CentOS uses yum.
 
+> **yum is now only another name for dnf**  
+> On Fedora 45, both /usr/bin/yum and /usr/bin/dnf point to dnf5.
+
 And his notes said only Windows and Ubuntu are signed for Secure Boot.
+
+> **Secure Boot is not only for Windows and Ubuntu**  
+> Fedora, RHEL, Debian, openSUSE and others start with it too, through shim.
 
 ## Programs for every distribution
 
@@ -73,17 +86,14 @@ Our lab machine already has a few.
 
 One more choice belongs at install time, long before anything goes wrong.
 
-## Your turn
+> **Decide at install that the server keeps its logs, and keeps the right time**  
+> On Ubuntu 26.04 journald keeps the journal on disk by default (Storage=persistent); check that nobody changed it. A server that forgets its logs at every restart leaves nothing to investigate.
 
-Now on your own machine.
-
-A short check. On Fedora, which command installs htop?
-
-sudo dnf install htop. Why do servers usually run without a desktop?
-
-To leave memory and processor for the work. Pick the family, then the tools. Next, package sources and their keys.
+Pick the family, then the tools. Next, package sources and their keys.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Press Ctrl+Alt+F3, look at the console, and go back.
 2. Read /etc/os-release and find ID_LIKE.
@@ -118,3 +128,7 @@ To leave memory and processor for the work. Pick the family, then the tools. Nex
 - Flatpak and AppImage documentation
 - Wikipedia: UEFI (Secure Boot)
 - Basics lecture 20
+
+---
+
+Previous: [5.1 Desktops and display managers](../../module-5-desktops-sources-and-remote-work/5-01-desktops-and-display-managers/) · Next: [5.3 Package sources and their keys](../../module-5-desktops-sources-and-remote-work/5-03-package-sources-and-keys/)

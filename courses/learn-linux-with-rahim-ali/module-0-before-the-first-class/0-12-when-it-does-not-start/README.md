@@ -2,11 +2,14 @@
 
 *Find the step that fails, then repair only this step*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The idea
 
 One morning you press the button, and Linux does not start. It happens to everybody who uses computers long enough. So let us practise it now, while nothing is broken. First, stay calm. A computer that does not start has not lost your files. Most of the time one small part is missing.
+
+> **A computer that does not start has not lost your files**  
+> Most of the time one small part is missing. Do not install again before you have looked.
 
 ## How far does it come
 
@@ -45,6 +48,9 @@ What if the computer starts, but the screen stays black? Often it is the graphic
 *The line that begins with linux. At its end: a space, then nomodeset.*
 
 Now the kernel leaves the picture as the firmware made it. It is slow, but you can see. And it holds for one start only. The next start is as it was before.
+
+> **nomodeset holds for one start only**  
+> When you see a picture again, install the right driver. That was lesson 0.11.
 
 ## No system found
 
@@ -110,19 +116,27 @@ Here are all the commands on one page. Stop the video here and copy them.
 
 One limit remains. This repair is for the plain installation. An encrypted disk must be unlocked first, and ZFS needs other commands. We did not test those two.
 
+> **This repair is for the plain installation**  
+> An encrypted disk must first be unlocked, and ZFS needs other commands. We did not test those two.
+
+## When the disk itself is failing
+
+Our repair worked because the disk itself was healthy. If the disk clicks, or the screen fills with read errors, stop. Do not repair it, and do not run a file system check on it. Copy it first, from the stick, onto a good disk. The tool is ddrescue. It reads the good parts first, and a small map file remembers what is still missing.
+
+![ddrescue copies the disk into an image file, and a mapfile notes what was read.](images/image-05-ddrescue.png)
+
+*ddrescue copies the disk into an image file, and a mapfile notes what was read.*
+
+Then you repair the copy. Investigators work the same way. They never repair the original, only a copy of it.
+
+> **A failing disk is copied first. Only the copy is repaired**  
+> Every extra hour of reading can cost a dying disk more sectors. Investigators never repair the original either.
+
+Look first, repair one thing, and try again. In the next part we meet the computer itself, and our first commands.
+
 ## Your turn
 
-Now I want you to open the boot menu once, while everything works. Find the older kernel, go back, and start normally. Then write the names of your two partitions on paper.
-
-## Check yourself
-
-After an update, the system hangs at the start. What do you try first?
-
-The older kernel. It is still there, and trying it changes nothing. The laptop says, no bootable device. What does this tell you about your files?
-
-Nothing. Only the way to start was not found. Look from the stick before you do anything else. Look first, repair one thing, and try again. In the next part we meet the computer itself, and our first commands.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Restart, and press Escape once while the maker's logo is on the screen.
 2. Find the older kernel in Advanced options.
@@ -153,3 +167,9 @@ Nothing. Only the way to start was not found. Look from the stick before you do 
 - Linux kernel documentation: kernel parameters
 - Ubuntu Wiki: RecoveryMode
 - man grub-install, man chroot, man lsblk
+- GNU ddrescue manual, Using ddrescue safely
+- NIST SP 800-86, section 4.2.1
+
+---
+
+Previous: [0.11 The first ten minutes](../../module-0-before-the-first-class/0-11-the-first-ten-minutes/) · Next: [0.13 WSL 2 and a virtual machine](../../module-0-before-the-first-class/0-13-wsl2-and-a-virtual-machine/)

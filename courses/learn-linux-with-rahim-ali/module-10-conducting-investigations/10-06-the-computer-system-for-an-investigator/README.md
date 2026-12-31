@@ -2,13 +2,14 @@
 
 *How it starts, and where things are kept*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## Why it matters
 
-This lesson looks at the computer as an investigator must see it.
+This lesson looks at the computer as an investigator must see it. Rahim's reason was simple.
 
-Rahim's reason was simple.
+> **If you do not know how a machine starts, you can miss evidence, or destroy it**  
+> Rahim added: you will also have to explain it to others, sometimes in a court.
 
 ## How it starts
 
@@ -47,6 +48,9 @@ Our lab machine starts with UEFI.
 
 Secure Boot matters to an investigator.
 
+> **Secure Boot starts only signed boot loaders. An investigator's boot stick may be refused**  
+> Rahim's warning. Ubuntu passes because its first program, shim, is signed.
+
 Here is how Ubuntu gets past it.
 
 ![shimx64.efi runs first and checks GRUB before it starts it.](images/boot-11-efi.png)
@@ -78,7 +82,13 @@ Drives are connected in different ways.
 
 And SSDs behave differently.
 
+> **An SSD can clean up by itself once it has power**  
+> Wear levelling, TRIM and garbage collection run in its firmware. Lesson 10.7 shows what that means for deleted files.
+
 Every drive is made of sectors.
+
+> **The sector is the smallest unit: 512 bytes, or 4,096 on newer drives. They are numbered from 0**  
+> This numbering is logical block addressing, LBA. It replaced counting by cylinder, head and sector.
 
 ## The MBR, byte by byte
 
@@ -126,7 +136,13 @@ Numbers are stored backwards.
 
 Those four bytes decide the limit.
 
+> **Four bytes for the size: at most 2 TiB with 512-byte sectors**  
+> 2 to the power 32 sectors, times 512 bytes. One reason GPT was made.
+
 And four entries were not enough.
+
+> **For more than four partitions, one entry becomes an extended partition: a chain of logical ones inside it**  
+> Each logical partition points to the next. Linux numbers them from 5.
 
 ## GPT
 
@@ -150,7 +166,13 @@ And the last one.
 
 That copy helps an investigator.
 
+> **GPT keeps a copy of its table at the end of the disk**  
+> If the start of a disk is damaged or wiped, the copy can still show where the partitions were. Windows allows up to 128 of them.
+
 Some areas of a drive are hidden on purpose.
+
+> **HPA and DCO: areas a drive can hide from the system**  
+> Makers keep diagnostics or a recovery copy there, and the drive looks smaller. Data can be hidden there too. On Linux, hdparm -N shows a hidden area.
 
 ## Traces of each start
 
@@ -176,17 +198,11 @@ Then we clean up.
 
 *The two files removed again.*
 
-## Your turn
-
-Now read a partition table yourself.
-
-A short check. Which two bytes end a valid MBR?
-
-The last two bytes are 55 and AA, in that order. What do the bytes 00 08 00 00 mean as the first sector?
-
-Sector 2048. Know each step of the start, and read the table yourself. Next, file systems by hand.
+Know each step of the start, and read the table yourself. Next, file systems by hand.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Make a 64 MB file with an MBR table of three partitions.
 2. Find each entry with hexdump, and work out its first sector by hand.
@@ -218,3 +234,7 @@ Sector 2048. Know each step of the start, and read the table yourself. Next, fil
 - A. Brouwer: List of partition identifiers for PCs
 - sfdisk(8), hdparm(8), Ubuntu manual pages
 - Rahim's incident response programme, session 2.5
+
+---
+
+Previous: [10.5 Getting back to normal](../../module-10-conducting-investigations/10-05-getting-back-to-normal/) · Next: [10.7 File systems by hand](../../module-10-conducting-investigations/10-07-file-systems-by-hand/)

@@ -2,7 +2,7 @@
 
 *The window, the program that listens in it, and your first commands*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## The window and the listener
 
@@ -28,7 +28,31 @@ You press a key, and the kernel receives it from the keyboard. The terminal show
 
 ## Hands on, the first commands
 
-Let us ask the computer something simple, the date. Type date and press the enter key. Who am I logged in as? The command whoami answers in one word. Student. And how long has this computer been running? uptime. The time, how long it has been up, and three numbers for how busy it has been. We come back to those numbers when we look at processes. Which shell are we in? The variable SHELL holds the answer. Slash bin slash bash. Bash, as promised.
+Let us ask the computer something simple, the date. Type date and press the enter key.
+
+```bash
+date
+```
+
+Who am I logged in as? The command whoami answers in one word.
+
+```bash
+whoami
+```
+
+Student. And how long has this computer been running? uptime.
+
+```bash
+uptime
+```
+
+The time, how long it has been up, and three numbers for how busy it has been. We come back to those numbers when we look at processes. Which shell are we in? The variable SHELL holds the answer.
+
+```bash
+echo $SHELL
+```
+
+Slash bin slash bash. Bash, as promised.
 
 **Five first commands**
 
@@ -44,11 +68,26 @@ Let us ask the computer something simple, the date. Type date and press the ente
 
 In Rahim's class, one student ran date and got the answer in Urdu. Nothing was broken. The language of the answer comes from the region setting. He had chosen Pakistan and Urdu, so the date came back in Urdu as well.
 
-You can see your own setting with locale. Look at the end of it. U T F eight. That is the encoding, the agreement on how letters become numbers. With U T F eight, one terminal can show English, Urdu and Chinese side by side.
+> **The language of the answer comes from your region setting**  
+> Set Pakistan and Urdu, and date answers in Urdu. UTF-8 is the encoding that lets one terminal show every script.
+
+You can see your own setting with locale.
+
+```bash
+locale
+```
+
+Look at the end of it. U T F eight. That is the encoding, the agreement on how letters become numbers. With U T F eight, one terminal can show English, Urdu and Chinese side by side.
 
 ## What kind of command
 
-Rahim liked to say that every command is a package. That is mostly right, and worth one correction. Ask bash with type. Type date. Date is a program, a file in slash usr slash bin. It came with a package.
+Rahim liked to say that every command is a package. That is mostly right, and worth one correction. Ask bash with type. Type date.
+
+```bash
+type date
+```
+
+Date is a program, a file in slash usr slash bin. It came with a package.
 
 **Not every command is a program**
 
@@ -58,23 +97,44 @@ Rahim liked to say that every command is a package. That is mostly right, and wo
 | type ls | ls is /usr/bin/ls, a program as well |
 | type cd | cd is a shell builtin, part of bash itself |
 
-Ls is the same, a program on the disk. Now type cd. Cd is a shell builtin. It is part of bash itself, and there is no file for it on the disk. And what if a program is not there at all? Type ncal, a calendar program. Command not found. On Windows you would now look for an installer on a website. Linux works differently. Its programs come from repositories, collections that your distribution keeps for you. We will use one in the next lesson.
+Ls is the same, a program on the disk.
+
+```bash
+type ls
+```
+
+Now type cd.
+
+```bash
+type cd
+```
+
+Cd is a shell builtin. It is part of bash itself, and there is no file for it on the disk. And what if a program is not there at all? Type ncal, a calendar program.
+
+```bash
+ncal
+```
+
+Command not found. On Windows you would now look for an installer on a website. Linux works differently. Its programs come from repositories, collections that your distribution keeps for you. We will use one in the next lesson.
 
 ## What the shell remembers
 
-Bash also keeps a list of every command you typed in this window. When the window closes, the list goes into a file in your home folder.
+Bash also keeps a list of every command you typed in this window.
+
+```bash
+history | tail -4
+```
+
+When the window closes, the list goes into a file in your home folder.
+
+> **Bash remembers what you typed, and saves it in ~/.bash_history when the window closes**  
+> After a break-in it is one of the first files an investigator reads. An empty one is a finding too: wiping it is a known trick, MITRE ATT&CK T1070.003.
+
+Command not found means the program is not on the machine yet. In the next lesson we become root for a moment and install it.
 
 ## Your turn
 
-Now it is up to you. Run date, whoami and uptime. Look at your locale. Ask type about cd, ls and pwd, and find out which ones are built in.
-
-A short check now. Which of these is the shell, do you think?
-
-Bash. The Terminal app and Konsole are windows. Bash is the program inside that reads your commands. And when type says that cd is a shell builtin, what does it mean?
-
-Cd is part of bash itself. There is no separate program for it. Command not found means the program is not on the machine yet. In the next lesson we become root for a moment and install it.
-
-## Your turn
+Do these in your practice machine, not on a computer you depend on.
 
 1. Open a terminal and run date, whoami and uptime.
 2. Run locale and find the line that starts with LANG.
@@ -107,3 +167,7 @@ Cd is part of bash itself. There is no separate program for it. Command not foun
 - man bash (SHELL BUILTIN COMMANDS, type)
 - man date, man locale, man uptime, man whoami
 - GNOME Terminal help, help.gnome.org/users/gnome-terminal/stable/
+
+---
+
+Previous: [1.1 What Linux is](../../module-1-meeting-linux/1-01-what-linux-is/) · Next: [1.3 Root, sudo and packages](../../module-1-meeting-linux/1-03-root-sudo-packages/)

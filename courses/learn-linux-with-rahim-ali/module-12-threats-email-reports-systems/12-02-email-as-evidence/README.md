@@ -2,13 +2,14 @@
 
 *What the headers say, and what they cannot hide*
 
-Part of [Learn Linux with Rahim Ali](../../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
 
 ## How mail moves
 
-This lesson is about email as evidence.
+This lesson is about email as evidence. It is where many attacks begin.
 
-It is where many attacks begin.
+> **Many attacks begin with an email**  
+> The kill chain's delivery step, lesson 12.1. Rahim taught how to read one as evidence.
 
 Here is how mail moves.
 
@@ -23,9 +24,15 @@ Here is how mail moves.
 
 And one warning from Rahim.
 
+> **With POP3, the copy on the laptop may be the only copy**  
+> Rahim's warning. Image the disk before anyone opens the mail program.
+
 ## Reading the headers
 
 Now two messages on the lab machine.
+
+> **On the lab machine, two messages: one real, with an attachment, and one with a forged sender**  
+> A mail server set to deliver only on this machine. The forged addresses use domains reserved for examples.
 
 Here is the mailbox.
 
@@ -40,6 +47,9 @@ Now open the headers of the first message.
 *Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top: who passed it on, to whom, and when. Below them, the sender's fields: From, To, Subject, Date. Postfix added Message-Id. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.*
 
 Now look at the last two lines. No server wrote them. Our own mail program added them, just by listing the mailbox. So work on a copy, never on the original. Remember who wrote what.
+
+> **The sender writes From. Servers write Received**  
+> So the lowest Received line is the closest you get to where it started. Each server says only what it saw.
 
 Now the attachment.
 
@@ -61,6 +71,9 @@ Now the forged one.
 
 That is the lesson.
 
+> **A From line proves nothing. Compare it with Return-Path and the Received lines**  
+> Providers add SPF, DKIM and DMARC results in Authentication-Results. Read those too.
+
 ## Where mail is kept
 
 Mail is kept in different places.
@@ -75,23 +88,20 @@ Mail is kept in different places.
 
 Webmail needs a different route.
 
+> **For webmail, ask the provider through the proper legal process. The laptop shows only that it was used**  
+> Rahim: browser history shows the visits and the account; the messages themselves stay with the provider.
+
 Then we clean up.
 
 ![Mail server and mailbox removed, and sudo locked.](images/mail-05-clean.png)
 
 *Mail server and mailbox removed, and sudo locked.*
 
-## Your turn
-
-Now read your own mail as evidence.
-
-A short check. Which header did a server write, not the sender?
-
-The Received header, which each server adds on the way. A suspect read mail with POP3. Where may the only copy be?
-
-On the suspect's computer. Trust what the servers wrote, and check what the sender wrote. Next, writing the report.
+Trust what the servers wrote, and check what the sender wrote. Next, writing the report.
 
 ## Your turn
+
+Do these in your practice machine, not on a computer you depend on.
 
 1. Set up local mail, and send yourself a message with an attachment.
 2. Read its headers from the bottom up, and decode the attachment; compare hashes.
@@ -123,3 +133,7 @@ On the suspect's computer. Trust what the servers wrote, and check what the send
 - Microsoft Support: Outlook data files
 - readpst and GNU Mailutils manuals
 - Rahim's incident response programme, session 4.2
+
+---
+
+Previous: [12.1 Identifying threats](../../module-12-threats-email-reports-systems/12-01-identifying-threats/) · Next: [12.3 Writing the report](../../module-12-threats-email-reports-systems/12-03-writing-the-report/)
