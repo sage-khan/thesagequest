@@ -42,6 +42,14 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 2. Put it in one of Rahim's three classes, and say why.
 3. Find the breach notification rule of your own country, and its deadline.
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Before you begin**
+
+- [Self-check before the incident response modules](self-check.md)
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

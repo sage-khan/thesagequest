@@ -143,6 +143,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the playbook. A playbook, for one scenario.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - NIST SP 800-61 Rev. 2 (2012) and Rev. 3 (April 2025), Table 1

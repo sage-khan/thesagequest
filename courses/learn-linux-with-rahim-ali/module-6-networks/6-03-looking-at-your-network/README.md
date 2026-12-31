@@ -148,6 +148,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>something captures its traffic, or it is a bridge port. Sniffers such as tcpdump switch the card into promiscuous mode. A bridge does the same for its ports.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - ip-link(8), ip-route(8), nmcli(1), tracepath(8)

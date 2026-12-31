@@ -137,6 +137,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>Most likely your USB stick. The size tells you. This is why you write it down before you start.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu documentation: Install Ubuntu Desktop

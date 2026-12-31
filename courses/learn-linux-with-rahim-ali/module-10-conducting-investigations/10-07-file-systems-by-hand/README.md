@@ -238,6 +238,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>from the FAT32 signature in its boot sector. The text FAT32 sits 82 bytes into the boot sector.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Microsoft: FAT32 File System Specification (fatgen103), 2000

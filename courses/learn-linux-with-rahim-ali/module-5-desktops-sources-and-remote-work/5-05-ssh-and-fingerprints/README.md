@@ -194,6 +194,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>its host key. New hardware keeps it, new host keys change it.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - ssh(1), ssh-keygen(1), sshd_config(5), ssh_config(5)

@@ -131,6 +131,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the CEO. Ernest prepares the facts; the decision is the CEO's.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - ENISA, Incident Handling in Live Role Playing, handbook for teachers, September 2014. Reproduction is authorised provided the source is acknowledged

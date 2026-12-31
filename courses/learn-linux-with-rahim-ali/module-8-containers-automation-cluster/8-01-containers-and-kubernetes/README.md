@@ -182,6 +182,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>root-level privileges. Docker's own documentation says so.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Docker](../../rahim-ali/case-studies.md#docker)
+
 ## Sources
 
 - namespaces(7) and cgroups(7) manual pages, Ubuntu 26.04

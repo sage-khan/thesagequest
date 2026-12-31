@@ -203,6 +203,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>ls -a. The letter a stands for all. A dot at the start of the name only hides the file from the usual list. It does not protect it.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man hier

@@ -164,6 +164,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the same owner as before. chown changes only what you name. -R goes inside.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man 5 group, man 5 gshadow

@@ -167,6 +167,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>its AppArmor profile. On 26.04 tshark may open only your own files in /tmp, /var/tmp and ~/tmp.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - tcpdump manual

@@ -254,6 +254,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>every change, with its time. Changes to data and structure, with the time and the server number. Reads are not logged.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [The database exercise](../../rahim-ali/case-studies.md#the-database-exercise)
+
 ## Sources
 
 - MariaDB documentation: DATE, DATETIME, GRANT, mariadb-dump, setting up replication, CHANGE MASTER TO, START REPLICA, binary log, mariadb-binlog, multiple servers

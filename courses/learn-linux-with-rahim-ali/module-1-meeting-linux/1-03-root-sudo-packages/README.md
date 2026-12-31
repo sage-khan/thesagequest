@@ -152,6 +152,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>nothing. It only fetches the new lists. sudo apt upgrade installs the new versions.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - journalctl _COMM=sudo and /var/log/auth.log on the lab machine, Ubuntu 26.04, 2026-12-22

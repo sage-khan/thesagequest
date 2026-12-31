@@ -185,6 +185,12 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>makes a link in sites-enabled. It links the site's file into sites-enabled. A reload makes it live.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Ansible](../../rahim-ali/case-studies.md#ansible)
+- Rahim's case study [Nextcloud server](../../rahim-ali/case-studies.md#nextcloud-server)
+
 ## Sources
 
 - Apache HTTP Server 2.4 documentation: virtual hosts, log files, security tips, core Options

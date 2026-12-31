@@ -111,6 +111,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>sudo apt install ./tree_2.3.1-1_amd64.deb. The ./ and the full name with .deb tell apt it is a file.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - NVD, CVE-2021-44228 (Log4Shell)

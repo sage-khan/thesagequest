@@ -144,6 +144,10 @@ Now count your answers. That is the course. Linux, from the first command to a f
 
    <details><summary>Answer</summary>rebuild from a clean image. You cannot be sure there is no sixth. Lessons 10.5 and 13.4.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - The lessons of this course, Parts 9 to 13

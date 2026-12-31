@@ -105,6 +105,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>In a virtual machine, after saving its state. You go back to the saved state, and nothing has happened.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu 26.04 LTS release notes

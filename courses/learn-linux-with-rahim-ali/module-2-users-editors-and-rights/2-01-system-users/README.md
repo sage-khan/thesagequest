@@ -144,6 +144,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>nobody can log in as this user. It can still run a service, but it cannot open a session.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man lslogins, man id, man passwd

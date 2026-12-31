@@ -165,6 +165,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>/var/log/auth.log. auth.log, or the journal. Ubuntu has no messages file.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man systemd, systemctl, journalctl, systemd.unit (Ubuntu manpages)

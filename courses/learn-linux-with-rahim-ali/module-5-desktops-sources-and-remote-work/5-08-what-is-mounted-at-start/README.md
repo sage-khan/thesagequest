@@ -145,6 +145,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>findmnt --verify and mount -a. A mistake found now is not a machine that will not start.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - fstab(5), findmnt(8), blkid(8), mke2fs(8)

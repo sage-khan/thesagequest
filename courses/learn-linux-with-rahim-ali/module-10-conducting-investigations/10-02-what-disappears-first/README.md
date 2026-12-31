@@ -138,6 +138,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>unplugged. A shutdown can run scripts that destroy evidence.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - RFC 3227 (BCP 55), Guidelines for Evidence Collection and Archiving (February 2002)

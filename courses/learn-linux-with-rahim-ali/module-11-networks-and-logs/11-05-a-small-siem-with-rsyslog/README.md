@@ -124,6 +124,10 @@ The [files](files/) folder holds [`30-lab-siem.conf`](files/30-lab-siem.conf) an
 
    <details><summary>Answer</summary>the logs of all three, together. Correlation across machines.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - rsyslog documentation: imtcp, omfile, filters; rsyslogd manual

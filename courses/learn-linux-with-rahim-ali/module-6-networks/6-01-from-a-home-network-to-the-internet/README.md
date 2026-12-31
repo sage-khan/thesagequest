@@ -111,6 +111,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>in the DMZ. Open to the outside, behind the firewall, apart from the LAN.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - RFC 1918, RFC 3022

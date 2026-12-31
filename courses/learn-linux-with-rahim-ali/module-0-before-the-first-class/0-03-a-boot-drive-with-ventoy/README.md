@@ -199,6 +199,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>Choosing the disk for the install. A wrong name at this point erases the wrong disk. Look at the size, and unplug other drives first.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ventoy: Get started, Disk layout in MBR, About Secure Boot (ventoy.net)

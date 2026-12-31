@@ -146,6 +146,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>Because signs lie in other places on another layout. If the layout is wrong, you type another password than you think, and you cannot log in.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu documentation: Install Ubuntu Desktop

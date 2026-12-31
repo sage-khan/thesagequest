@@ -141,6 +141,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>examination. Collection, examination, analysis, reporting.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - NIST SP 800-86 (2006): phases, 3.1.3, 5.1

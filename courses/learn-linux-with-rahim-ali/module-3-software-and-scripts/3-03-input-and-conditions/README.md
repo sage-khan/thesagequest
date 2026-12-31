@@ -158,6 +158,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>[[ -n $x ]]. -n: not empty. -z would be true for an empty x.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - bash manual: read, readarray (mapfile), CONDITIONAL EXPRESSIONS, [[ expression ]]

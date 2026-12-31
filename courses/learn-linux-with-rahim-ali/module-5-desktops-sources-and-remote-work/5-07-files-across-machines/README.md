@@ -147,6 +147,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>only what changed. That is why rsync is the tool for backups.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Cron and file sharing](../../rahim-ali/case-studies.md#cron-and-file-sharing)
+
 ## Sources
 
 - scp(1), rsync(1), sshfs(1), fusermount3(1), zip(1)

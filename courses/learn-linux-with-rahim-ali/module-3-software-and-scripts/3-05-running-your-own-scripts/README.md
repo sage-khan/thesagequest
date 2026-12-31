@@ -169,6 +169,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the same number twice. The same seed gives the same sequence.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - bash manual: RANDOM; man chmod; Ghidra README (github.com/NationalSecurityAgency/ghidra)

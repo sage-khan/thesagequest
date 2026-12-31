@@ -137,6 +137,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>a protocol between programs and the compositor. The compositor speaks it. On GNOME, that is gnome-shell.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - wayland.freedesktop.org: FAQ and architecture

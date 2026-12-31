@@ -154,6 +154,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>cmd 2> err.txt. 2 is the number of the error stream.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - bash manual, REDIRECTION: >, >>, <, 2>, &>, 2>&1

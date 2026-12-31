@@ -127,6 +127,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>on the suspect's computer. POP3 often deletes the server copy.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - RFC 5321 (SMTP), RFC 5322 (message format), RFC 2045 (MIME), RFC 1939 (POP3), RFC 9051 (IMAP), RFC 8314 (mail over TLS)

@@ -169,6 +169,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>it is still there. A mirror of N disks survives N minus 1 failing.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - lvm(8), vgextend(8), lvextend(8)

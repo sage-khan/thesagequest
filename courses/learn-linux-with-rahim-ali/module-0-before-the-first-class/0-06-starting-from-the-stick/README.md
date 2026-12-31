@@ -127,6 +127,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>No, Ubuntu's boot program is signed. Leave it on. With Ventoy you enrol its key once.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu documentation: Install Ubuntu Desktop

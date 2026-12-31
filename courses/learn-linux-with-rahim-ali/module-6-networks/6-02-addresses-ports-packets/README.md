@@ -150,6 +150,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the neighbours, routes and connections. They change in minutes. The disk can wait.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - RFC 791, RFC 4291, RFC 4632, RFC 6335

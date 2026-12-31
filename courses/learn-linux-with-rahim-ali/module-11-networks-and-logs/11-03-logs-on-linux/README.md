@@ -135,6 +135,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the intruder may change or delete them. Copy, hash, and keep the chain of custody.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - journalctl, sudo, useradd and find manual pages

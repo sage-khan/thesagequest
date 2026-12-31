@@ -150,6 +150,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>:wq. :wq, or :x. :q! leaves without saving, and Ctrl+X belongs to nano.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man nano (^ is Ctrl, M- is Alt or Meta)

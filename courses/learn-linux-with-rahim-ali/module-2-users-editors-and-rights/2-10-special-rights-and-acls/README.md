@@ -115,6 +115,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the sticky bit, the t. On a folder with t, only the file's owner, the folder's owner and root may delete it.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man chmod: setuid, setgid, sticky

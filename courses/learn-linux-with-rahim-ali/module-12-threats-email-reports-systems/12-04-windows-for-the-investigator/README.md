@@ -162,6 +162,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the kernel log. With vendor, product and serial.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Microsoft Learn: Registry hives

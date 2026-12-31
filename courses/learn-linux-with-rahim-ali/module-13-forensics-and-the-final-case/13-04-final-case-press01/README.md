@@ -179,6 +179,10 @@ The [files](files/) folder holds [`build-press01.sh`](files/build-press01.sh), [
 
    <details><summary>Answer</summary>rebuild from a clean image. We cannot be sure we found everything.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Our own staged case on the lab machine

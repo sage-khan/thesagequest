@@ -165,6 +165,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>behaviour. How the attacker keeps a way back in.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Hutchins, Cloppert and Amin, Intelligence-Driven Computer Network Defense, Lockheed Martin, 2011

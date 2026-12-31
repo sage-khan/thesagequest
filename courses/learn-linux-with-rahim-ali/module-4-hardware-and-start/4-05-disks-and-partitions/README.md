@@ -203,6 +203,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>nothing. fdisk keeps changes in memory. Only w writes them.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man fdisk, mkfs.fat (Ubuntu manpages)

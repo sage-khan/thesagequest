@@ -110,6 +110,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>how bad is it. The size of the incident sets the response.</details>
 
+## Read and practise more
+
+- Before you begin this lesson, [Self-check before the incident response modules](../self-check.md)
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - NIST SP 800-61 Rev. 3 (April 2025): event, adverse event, incident; abstract

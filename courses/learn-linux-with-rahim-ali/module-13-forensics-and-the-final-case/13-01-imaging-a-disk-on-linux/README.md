@@ -118,6 +118,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>recomputes the hash and compares. Against the hash stored at acquisition.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - ewfacquire, ewfinfo, ewfverify and ewfmount manuals (libewf, ewf-tools)

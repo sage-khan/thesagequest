@@ -128,6 +128,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>it raised alerts. The alerts came; nobody followed them up.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - US Senate Commerce Committee, majority staff report: A 'Kill Chain' Analysis of the 2013 Target Data Breach (26 March 2014)

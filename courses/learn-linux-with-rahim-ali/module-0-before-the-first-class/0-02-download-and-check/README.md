@@ -174,6 +174,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>No, the stranger may have made both. Take the list from Ubuntu itself, or check the signature of the list.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu tutorial: How to verify your Ubuntu download

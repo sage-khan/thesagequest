@@ -162,6 +162,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>Operation not permitted. dmesg_restrict is 1. Use sudo dmesg, or journalctl -k if you are in the adm group.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man bootup, systemd-analyze, dmesg (Ubuntu manpages)

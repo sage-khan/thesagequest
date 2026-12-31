@@ -169,6 +169,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>ddrescue. And its mapfile lets it resume.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - NIST SP 800-86 (2006), section 4

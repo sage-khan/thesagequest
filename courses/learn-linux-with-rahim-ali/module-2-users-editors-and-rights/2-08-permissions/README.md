@@ -148,6 +148,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>no, the shell must read the script first. Execute alone works for compiled programs, not for scripts.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man chmod (GNU coreutils)

@@ -124,6 +124,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>nothing on its own; it can be set by hand. Name and date are whatever the committer set.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Chacon and Straub, Pro Git, 2nd edition, git-scm.com/book

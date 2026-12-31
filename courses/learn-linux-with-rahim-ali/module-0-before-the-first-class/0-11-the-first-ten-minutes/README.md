@@ -136,6 +136,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>Nothing. It is hidden on purpose. Then nobody behind you can count the letters. Ubuntu 26.04 shows a star for each one instead.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu documentation: Install Ubuntu Desktop, Nvidia drivers

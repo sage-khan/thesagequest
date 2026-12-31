@@ -180,6 +180,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>only the people adding machines, and only for a short time. It lets a machine into the cluster. It expires after 24 hours by default.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Kubernetes documentation 1.38: Installing kubeadm, Creating a cluster with kubeadm, Container runtimes, Swap memory management, Service, kubeadm token, kubeadm reset, Logging architecture

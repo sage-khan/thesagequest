@@ -161,6 +161,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>it loads the modules a module needs. insmod takes one file. modprobe looks up what that module depends on and loads it too.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man lsmod, modprobe, modinfo, insmod, rmmod, depmod (Ubuntu manpages)

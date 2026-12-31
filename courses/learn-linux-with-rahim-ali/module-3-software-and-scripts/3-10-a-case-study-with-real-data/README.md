@@ -263,6 +263,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>3. bash keeps whole numbers and drops the rest. awk would give 3.5.</details>
 
+## Read and practise more
+
+- Rahim's case study [NYC taxi trips](../../rahim-ali/case-studies.md#nyc-taxi-trips)
+
 ## Sources
 
 - NYC TLC, 2025 Yellow Taxi Trip Data, NYC Open Data irx2-vgm4 (metadata and sample saved 2026-12-21)

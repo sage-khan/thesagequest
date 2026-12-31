@@ -161,6 +161,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>72 hours. Article 33: 72 hours from becoming aware, where feasible.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - NIST SP 800-61 Rev. 2 (2012), sections 3.2.6 and 3.4.2

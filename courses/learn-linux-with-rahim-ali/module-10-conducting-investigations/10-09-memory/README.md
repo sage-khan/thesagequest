@@ -150,6 +150,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>in the hibernation image, swap and crash dumps. hiberfil.sys and pagefile.sys on Windows.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Volatility 3 documentation: Linux tutorial, symbol tables

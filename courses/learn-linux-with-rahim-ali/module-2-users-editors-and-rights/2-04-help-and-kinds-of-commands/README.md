@@ -123,6 +123,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>help cd. help explains the commands built into bash.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - bash manual, type: alias, keyword, function, builtin or file

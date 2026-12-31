@@ -140,6 +140,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>ss -ltnp. ss -p shows the process for each socket.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - systemctl, systemd.service, journalctl and ss manual pages, Ubuntu 26.04

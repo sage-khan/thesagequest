@@ -109,6 +109,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>ISO Image mode. The stick can then still be read by Windows, and files can be added to it.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Rufus: home page and FAQ (rufus.ie)

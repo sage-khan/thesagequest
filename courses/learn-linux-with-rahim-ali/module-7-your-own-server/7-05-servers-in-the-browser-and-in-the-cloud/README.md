@@ -131,6 +131,12 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>as ubuntu with your SSH key. Ubuntu images use the user ubuntu, and the key you gave at creation.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Nextcloud server](../../rahim-ali/case-studies.md#nextcloud-server)
+- Rahim's case study [Cloud](../../rahim-ali/case-studies.md#cloud)
+
 ## Sources
 
 - NIST SP 800-145, The NIST Definition of Cloud Computing (2011)

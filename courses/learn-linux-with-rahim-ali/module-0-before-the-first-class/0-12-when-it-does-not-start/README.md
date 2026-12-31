@@ -161,6 +161,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>Nothing. Only the way to start was not found. Start from the stick and look. If the disk is listed, the files are most likely still there.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - our own test computer, Ubuntu 26.04.1

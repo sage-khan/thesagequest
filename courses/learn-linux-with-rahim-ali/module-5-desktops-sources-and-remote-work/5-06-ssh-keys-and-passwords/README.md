@@ -133,6 +133,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>a stolen key file is then hard to use. And with ssh-add you type it only once per session.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Cron and file sharing](../../rahim-ali/case-studies.md#cron-and-file-sharing)
+
 ## Sources
 
 - ssh-keygen(1), ssh-copy-id(1), ssh-agent(1)

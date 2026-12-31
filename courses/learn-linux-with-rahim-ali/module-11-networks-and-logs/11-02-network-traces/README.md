@@ -161,6 +161,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>command and control. Programs call out on a timer; people do not.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - tshark and tcpdump manual pages

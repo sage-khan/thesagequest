@@ -182,6 +182,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>df -h. free shows memory. df shows the disks, by the folder where each is mounted.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man uptime (load averages for the past 1, 5 and 15 minutes)

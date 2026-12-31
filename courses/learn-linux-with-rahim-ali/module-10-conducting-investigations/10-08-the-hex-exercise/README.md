@@ -135,6 +135,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>a hash of the image taken before. The time did not move.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Rahim's digital forensics exercise on disk images and hex

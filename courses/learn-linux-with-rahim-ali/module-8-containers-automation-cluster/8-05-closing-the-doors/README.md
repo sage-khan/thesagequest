@@ -174,6 +174,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>auid. auid, the audit user id, stays with the login.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - ufw(8), jail.conf(5), fail2ban-client(1), auditctl(8), ausearch(8), aa-status(8), sudoers(5) and visudo(8), Ubuntu 26.04; sudo-rs sudoers(5)

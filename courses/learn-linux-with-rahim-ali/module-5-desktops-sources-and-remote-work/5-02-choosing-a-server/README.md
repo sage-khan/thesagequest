@@ -121,6 +121,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>to leave memory and processor for the work. And they are managed over the network anyway.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - tasksel(8), Debian manpages

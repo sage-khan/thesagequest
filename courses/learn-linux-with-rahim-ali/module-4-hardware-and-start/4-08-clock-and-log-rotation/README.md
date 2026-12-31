@@ -152,6 +152,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>four weeks. One new copy a week, four kept.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu Server docs: time sync with chrony

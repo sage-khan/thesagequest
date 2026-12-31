@@ -135,6 +135,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>A separate partition for /home, not formatted. Only the partition of the system is formatted. But a backup comes first, because a wrong tick is enough.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man fstab, man lsblk

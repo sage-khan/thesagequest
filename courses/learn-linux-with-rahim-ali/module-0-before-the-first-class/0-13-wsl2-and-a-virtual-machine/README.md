@@ -99,6 +99,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>a way back to an earlier state. Break it, then return.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Microsoft Learn: Install WSL; Comparing WSL versions; Working across file systems; Basic commands

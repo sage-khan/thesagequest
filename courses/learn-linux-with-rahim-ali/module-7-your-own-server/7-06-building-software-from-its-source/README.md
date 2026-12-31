@@ -181,6 +181,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>its trigger in the tarball, its payload in git. The tarballs carried a build script that was not in git, and it pulled the payload out of test files that were.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - cmatrix README, github.com/abishekvashok/cmatrix

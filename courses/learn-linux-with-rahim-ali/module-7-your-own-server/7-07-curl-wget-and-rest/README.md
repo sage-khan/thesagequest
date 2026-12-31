@@ -144,6 +144,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>each request carries what the server needs. State such as a login travels with every request, as a cookie or a token.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - RFC 9110, HTTP Semantics (2022); RFC 6265, HTTP State Management (2011)

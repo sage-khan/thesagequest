@@ -151,6 +151,11 @@ The [files](files/) folder holds [`setup-project.sh`](files/setup-project.sh), [
 
    <details><summary>Answer</summary>read the FAIL lines and fix one thing at a time. The calm order from lesson 8.3.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Final exercise](../../rahim-ali/case-studies.md#final-exercise)
+
 ## Sources
 
 - Rahim's final exercise, NextCloud and cron case studies

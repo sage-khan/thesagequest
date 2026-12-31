@@ -166,6 +166,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the bridge. The card is only a port. The bridge carries the address.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Netplan documentation: netplan try, NetworkManager integration, bridge examples

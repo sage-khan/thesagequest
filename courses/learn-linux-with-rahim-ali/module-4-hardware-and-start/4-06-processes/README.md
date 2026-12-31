@@ -184,6 +184,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>4.1 Gi. available includes the cache Linux will hand back.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man ps, top, free, uptime, kill, signal(7) (Ubuntu manpages)

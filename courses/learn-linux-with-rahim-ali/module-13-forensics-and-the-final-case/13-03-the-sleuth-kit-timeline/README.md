@@ -119,6 +119,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>a body file for mactime. mactime sorts it into a timeline.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - fls, mactime and istat manuals (The Sleuth Kit)

@@ -178,6 +178,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>a DHCP server. It is lent for a time, then renewed.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - RFC 1035, RFC 2131, RFC 9076

@@ -154,6 +154,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the file is opened by tee, running as root. With > the file would be opened by our own shell, without root.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - sources.list(5), apt-secure(8), apt-key(8)

@@ -153,6 +153,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>a.txt only. Only names with a dot inside them. Names that start with a dot are skipped.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man cp, man mv, man rm (GNU coreutils)

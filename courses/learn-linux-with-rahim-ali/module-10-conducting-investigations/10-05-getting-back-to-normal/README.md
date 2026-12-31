@@ -147,6 +147,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>systems attacked once are often attacked again. NIST's reason in SP 800-61.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - NIST SP 800-61 Rev. 2 (2012), 3.3.1 and 3.3.4

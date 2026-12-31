@@ -169,6 +169,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>echo ready, caught with $( ). return takes only a number from 0 to 255.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [NYC taxi trips](../../rahim-ali/case-studies.md#nyc-taxi-trips)
+
 ## Sources
 
 - bash manual: Compound Commands (case, for, while, until), Shell Functions, builtins return and local

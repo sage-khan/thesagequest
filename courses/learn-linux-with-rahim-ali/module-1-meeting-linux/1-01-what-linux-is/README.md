@@ -140,6 +140,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>cat /etc/os-release. uname -r gives the version of the kernel. The file /etc/os-release names the distribution.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - GNU Project, initial announcement, 27 September 1983, gnu.org/gnu/initial-announcement.html

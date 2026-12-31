@@ -146,6 +146,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>virt-manager guests on Linux. The other three each bring a hypervisor of their own.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Nextcloud server](../../rahim-ali/case-studies.md#nextcloud-server)
+
 ## Sources
 
 - linux-kvm.org main page

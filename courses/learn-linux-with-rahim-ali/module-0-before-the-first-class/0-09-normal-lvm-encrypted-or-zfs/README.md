@@ -142,6 +142,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>Normally not, because there is no second copy. The checksum shows the damage. For the repair you need a second disk, or your backup.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu documentation: Advanced disk setup

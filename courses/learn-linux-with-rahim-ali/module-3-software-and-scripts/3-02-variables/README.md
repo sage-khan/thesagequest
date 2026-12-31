@@ -210,6 +210,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>5. Without an index, the first item. ${list[@]} gives all.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [NYC taxi trips](../../rahim-ali/case-studies.md#nyc-taxi-trips)
+
 ## Sources
 
 - bash manual: Parameter Expansion (${var:offset:length}, ${!name}), Arithmetic Expansion, Arrays, Brace Expansion, Quoting

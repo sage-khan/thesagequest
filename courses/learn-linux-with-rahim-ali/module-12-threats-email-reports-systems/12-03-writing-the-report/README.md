@@ -162,6 +162,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>another analyst. That is the point of peer review.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - NIST SP 800-86, Guide to Integrating Forensic Techniques into Incident Response, section 3.4

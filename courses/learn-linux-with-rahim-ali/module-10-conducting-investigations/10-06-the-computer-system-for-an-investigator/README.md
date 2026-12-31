@@ -228,6 +228,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>sector 2048. Read backwards: 0x800, which is 2048.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Microsoft Learn: Windows and GPT FAQ

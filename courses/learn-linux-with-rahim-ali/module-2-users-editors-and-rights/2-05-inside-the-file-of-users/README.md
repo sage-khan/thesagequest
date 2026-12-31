@@ -156,6 +156,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>xdg-user-dirs, at the first desktop login. /etc/skel gives the hidden files and anything you add.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - man passwd (5), man shadow (5), man login.defs, man crypt (5), man useradd, man usermod, man userdel, man xdg-user-dirs-update

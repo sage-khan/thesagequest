@@ -109,6 +109,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>memory. It disappears first.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - The lessons of this course, Modules 1 to 12

@@ -137,6 +137,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>in the folders listed in PATH. In order, until it finds one.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - POSIX.1-2024, Base Definitions, chapter 8, Environment Variables

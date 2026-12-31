@@ -140,6 +140,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>skipping known files and flagging known bad ones. Hash sets such as the NSRL.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Autopsy 4.22 user documentation: quick start, ingest modules, reporting (sleuthkit.org)

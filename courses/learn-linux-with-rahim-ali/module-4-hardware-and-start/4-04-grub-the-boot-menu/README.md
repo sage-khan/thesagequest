@@ -125,6 +125,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>/etc/grub.d/40_custom. grub.cfg is written again by every update-grub. 40_custom is copied into it each time.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - GNU GRUB manual (docs/grub.texi): Simple configuration, Shell-like scripting, Menu entry editor, Changes from GRUB Legacy

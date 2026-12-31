@@ -114,6 +114,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>The disk runs in RAID or RST mode. Read the documentation before you change the mode. Windows has to be prepared first.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Ubuntu documentation: Install Ubuntu Desktop, BitLocker, Intel RST

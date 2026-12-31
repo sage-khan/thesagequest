@@ -133,6 +133,10 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>4697 and 7045. 4697 in Security, 7045 in System.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+
 ## Sources
 
 - Microsoft Learn: events 4624, 4625, 4672, 4688, 4697, 4720, 4769, 5140; event log location

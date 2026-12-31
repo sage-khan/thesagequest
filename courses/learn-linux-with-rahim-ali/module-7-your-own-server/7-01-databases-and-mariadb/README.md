@@ -207,6 +207,12 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>in a ~/.my.cnf of mode 600. An option file only its owner can read. Or no password at all, with the Unix socket.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [The database exercise](../../rahim-ali/case-studies.md#the-database-exercise)
+- Rahim's case study [Nextcloud server](../../rahim-ali/case-studies.md#nextcloud-server)
+
 ## Sources
 
 - MariaDB documentation: authentication, CREATE USER, client, option files, remote access, CONNECTION_ID

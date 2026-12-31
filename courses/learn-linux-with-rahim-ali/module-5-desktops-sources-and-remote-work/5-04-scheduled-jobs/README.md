@@ -155,6 +155,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>the minute. %m is the month, %h its name, %s the seconds since 1970.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Cron and file sharing](../../rahim-ali/case-studies.md#cron-and-file-sharing)
+
 ## Sources
 
 - crontab(1), crontab(5)

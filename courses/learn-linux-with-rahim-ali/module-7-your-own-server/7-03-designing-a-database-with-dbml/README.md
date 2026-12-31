@@ -160,6 +160,11 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>a foreign key found no customer 99. The link in the design became a foreign key, and the database enforces it.</details>
 
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
+- Rahim's case study [Exercise on DBML](../../rahim-ali/case-studies.md#exercise-on-dbml)
+
 ## Sources
 
 - DBML documentation and CLI (dbml.dbdiagram.io)
