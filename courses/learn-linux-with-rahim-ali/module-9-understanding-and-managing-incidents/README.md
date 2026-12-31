@@ -15,7 +15,7 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 **[9.1](9-01-what-an-incident-is/) What an incident is, and what a good response saves**
 
 1. Write down three adverse events from your own week, at work or at home.
-2. For each, decide: incident or not? Use the NIST words.
+2. For each, decide whether it is an incident or not. Use the NIST words.
 3. For one that is, answer his two questions in two lines each.
 
 **[9.2](9-02-the-order-of-work/) The order of work: NIST, SANS and CSF 2.0 side by side**
@@ -26,14 +26,14 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 
 **[9.3](9-03-managing-an-incident/) Managing an incident: normal first, triage, an audit trail, detection**
 
-1. Write the normal profile of your lab machine: uptime, load, top processes, listening ports.
+1. Write the normal profile of your lab machine, with uptime, load, top processes and listening ports.
 2. Find how long your system keeps auth.log, and where that is set.
 3. Check that the clock is in step, and write the command you used.
 
 **[9.4](9-04-a-breach-through-a-supplier/) Case: a breach through a supplier (Target, 2013)**
 
 1. List every outside company that can log in to your systems.
-2. For each: what can it reach, does it need a second factor, who reads its logins?
+2. For each, ask what it can reach, whether it needs a second factor, and who reads its logins.
 3. Pick one of the five missed chances and write how you would close it on Linux.
 
 **[9.5](9-05-priorities-notification-metrics/) Priorities, notification and metrics**

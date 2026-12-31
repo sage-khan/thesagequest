@@ -44,7 +44,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 16. **c**, a remote desktop logon. Lesson 11.4.
 
-17. **b**, a beacon to an attacker's server. Check it, though: some normal programs poll too. Lesson 11.2.
+17. **b**, a beacon to an attacker's server. Check it, though, since some normal programs poll too. Lesson 11.2.
 
 18. **d**, patching the servers. It watches; it does not fix. Lesson 11.5.
 

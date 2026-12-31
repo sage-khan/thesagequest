@@ -19,7 +19,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md).
    the pattern itself to the command, so `ls` looks for a file whose name really is `*.gif`. (The `nullglob` option of
    `shopt` changes this; the bash manual describes it under "Pattern Matching".)
 
-3. 160: the 120 photos and the 40 scans.
+3. 160, i.e. the 120 photos and the 40 scans.
 
    ```
    mkdir jpeg

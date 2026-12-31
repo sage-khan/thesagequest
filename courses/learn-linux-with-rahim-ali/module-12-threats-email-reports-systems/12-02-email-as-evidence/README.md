@@ -31,7 +31,7 @@ And one warning from Rahim.
 
 Now two messages on the lab machine.
 
-> **On the lab machine, two messages: one real, with an attachment, and one with a forged sender**  
+> **The lab machine holds two messages, one real with an attachment and one with a forged sender**  
 > A mail server set to deliver only on this machine. The forged addresses use domains reserved for examples.
 
 Here is the mailbox.
@@ -42,9 +42,9 @@ Here is the mailbox.
 
 Now open the headers of the first message.
 
-![Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top: who passed it on, to whom, and when. Below them, the sender's fields: From, To, Subject, Date. Postfix added Message-Id. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.](images/mail-01-headers.png)
+![Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top, saying who passed it on, to whom, and when. Below them come the sender's fields, From, To, Subject and Date. Postfix added Message-Id. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.](images/mail-01-headers.png)
 
-*Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top: who passed it on, to whom, and when. Below them, the sender's fields: From, To, Subject, Date. Postfix added Message-Id. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.*
+*Read from the bottom up. The server adds Return-Path, the envelope sender, when it delivers. Each server adds a Received line on top, saying who passed it on, to whom, and when. Below them come the sender's fields, From, To, Subject and Date. Postfix added Message-Id. No server wrote these two. Our own mail program added them when it listed the mailbox. Work on a copy.*
 
 Now look at the last two lines. No server wrote them. Our own mail program added them, just by listing the mailbox. So work on a copy, never on the original. Remember who wrote what.
 
@@ -65,9 +65,9 @@ Decode it, and check it.
 
 Now the forged one.
 
-![Return-Path: the envelope sender, not the chief executive. Received: written by Postfix here, taking it from local user 1000. From: whatever the sender typed.](images/mail-04-spoof.png)
+![Return-Path gives the envelope sender, not the chief executive. Received was written by Postfix here, taking it from local user 1000. From holds whatever the sender typed.](images/mail-04-spoof.png)
 
-*Return-Path: the envelope sender, not the chief executive. Received: written by Postfix here, taking it from local user 1000. From: whatever the sender typed.*
+*Return-Path gives the envelope sender, not the chief executive. Received was written by Postfix here, taking it from local user 1000. From holds whatever the sender typed.*
 
 That is the lesson.
 
@@ -89,7 +89,7 @@ Mail is kept in different places.
 Webmail needs a different route.
 
 > **For webmail, ask the provider through the proper legal process. The laptop shows only that it was used**  
-> Rahim: browser history shows the visits and the account; the messages themselves stay with the provider.
+> Rahim noted that browser history shows the visits and the account, while the messages themselves stay with the provider.
 
 Then we clean up.
 

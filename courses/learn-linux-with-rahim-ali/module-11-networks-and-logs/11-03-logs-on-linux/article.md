@@ -45,7 +45,7 @@ Then the intrusion, in four small steps. We typed a wrong sudo password, made a 
 grep -a 'sudo' /var/log/auth.log | grep -a 'authentication failure\|incorrect password' | tail -2 | cut -c1-150
 ```
 
-The last line read 2026-12-22T13:37:34.692400+05:00 linux-lab sudo: pam_unix(sudo:auth): authentication failure; logname=student uid=1000 euid=0, and so on. It is logged to the microsecond, with the time zone attached. The line comes from PAM, the login library, and not from sudo itself. Ubuntu 26.04 uses sudo-rs, and its notes say that "logging is always done via syslog" and that its log_denied setting is ignored, because "denied invocations are not logged" (Trifecta Tech Foundation, sudo-rs README) [1]. A command refused by the rules leaves no line of its own, then, while a wrong password does, through PAM.
+The last line read `2026-12-22T13:37:34.692400+05:00 linux-lab sudo: pam_unix(sudo:auth): authentication failure; logname=student uid=1000 euid=0`, and so on. It is logged to the microsecond, with the time zone attached. The line comes from PAM, the login library, and not from sudo itself. Ubuntu 26.04 uses sudo-rs, and its notes say that "logging is always done via syslog" and that its log_denied setting is ignored, because "denied invocations are not logged" (Trifecta Tech Foundation, sudo-rs README) [1]. A command refused by the rules leaves no line of its own, then, while a wrong password does, through PAM.
 
 ## Every Command Run with sudo
 

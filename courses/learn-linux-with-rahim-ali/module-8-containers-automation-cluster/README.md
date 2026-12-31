@@ -23,7 +23,7 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 
 1. Install ansible-core on one and give it an SSH key to the other.
 2. Write an inventory and ping the second machine.
-3. His task: a playbook that installs Apache and MariaDB. Run it twice and compare.
+3. His task was a playbook that installs Apache and MariaDB. Run it twice and compare.
 
 **[8.3](8-03-finding-faults-in-a-calm-order/) Finding faults in a calm order**
 

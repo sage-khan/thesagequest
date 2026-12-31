@@ -17,7 +17,7 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 1. Find your address, your router and your own LAN with ip -br addr and ip route.
 2. Check whether your address is in one of the three private blocks.
 3. In a virtual machine, make a VLAN interface with id 10, look at it, then delete it.
-4. Draw your own home network: devices, router, ISP.
+4. Draw your own home network with its devices, router and ISP.
 
 **[6.2](6-02-addresses-ports-packets/) Addresses, ports, packets; IPv4 and IPv6**
 

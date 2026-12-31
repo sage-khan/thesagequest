@@ -173,7 +173,7 @@ Questions from the lessons of [Module 0](README.md). Write down a letter for eac
    - b) Start the older kernel from Advanced options
    - c) Delete the EFI partition
 
-24. The laptop says: No bootable device. What does this tell you about your files?
+24. The laptop says "No bootable device". What does this tell you about your files?
 
    - a) They are deleted
    - b) Nothing. Only the way to start was not found

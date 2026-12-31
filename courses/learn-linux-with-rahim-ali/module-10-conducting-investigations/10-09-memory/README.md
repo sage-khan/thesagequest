@@ -8,7 +8,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md)
 
 This lesson is about memory. Rahim had a picture for it.
 
-> **RAM is the computer's kitchen table: everything in use is laid out on it**  
+> **RAM is the computer's kitchen table, with everything in use laid out on it**  
 > Rahim's picture. A disk is the cupboard; memory shows what was being done when you arrived.
 
 Here is what it can hold.
@@ -24,7 +24,7 @@ Here is what it can hold.
 But there is a cost.
 
 > **Capturing memory changes it. No two captures are the same**  
-> Rahim: you change evidence when you collect RAM. So write down what you ran, and when. Lesson 10.2: memory comes first.
+> Rahim taught that you change evidence when you collect RAM. So write down what you ran, and when. As lesson 10.2 said, memory comes first.
 
 ## How memory works
 
@@ -56,8 +56,8 @@ And if it is still on, capture it.
 
 **Ways to capture**
 
-1. A virtual machine: from the hypervisor, without touching the guest.
-2. A real Linux machine: a small capture tool run from your own drive, such as AVML.
+1. A virtual machine is captured from the hypervisor, without touching the guest.
+2. A real Linux machine needs a small capture tool run from your own drive, such as AVML.
 3. Write the capture to your drive, never to the suspect's disk.
 4. Hash it, and note the time in UTC.
 
@@ -71,15 +71,15 @@ In the lab, a program holds a note.
 
 It is not in any file.
 
-![Searching the home folder and /tmp: no file contains it.](images/mem-01-disk.png)
+![Searching the home folder and /tmp finds no file that contains it.](images/mem-01-disk.png)
 
-*Searching the home folder and /tmp: no file contains it.*
+*Searching the home folder and /tmp finds no file that contains it.*
 
 Now capture the memory, and hash it.
 
-![On a separate analysis machine: the capture taken from the hypervisor, the size of the VM's memory. And its hash, first.](images/mem-02-dump.png)
+![On a separate analysis machine sits the capture taken from the hypervisor, the size of the VM's memory. And its hash, first.](images/mem-02-dump.png)
 
-*On a separate analysis machine: the capture taken from the hypervisor, the size of the VM's memory. And its hash, first.*
+*On a separate analysis machine sits the capture taken from the hypervisor, the size of the VM's memory. And its hash, first.*
 
 Then read it with Volatility.
 
@@ -105,9 +105,9 @@ That is a lesson in itself.
 
 The bytes still answer our question.
 
-![The bytes are enough for this: the note is in the capture. Where it sits in the capture.](images/mem-05-grep.png)
+![The bytes are enough for this, as the note is in the capture. Where it sits in the capture.](images/mem-05-grep.png)
 
-*The bytes are enough for this: the note is in the capture. Where it sits in the capture.*
+*The bytes are enough for this, as the note is in the capture. Where it sits in the capture.*
 
 One warning from building this lab. If you type the note itself into a search on the suspect machine, your search sits in memory too, and the capture finds your own words. So on the lab machine we searched with a pattern that matches the note but never spells it out.
 

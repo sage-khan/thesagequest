@@ -153,7 +153,7 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>bash. The Terminal app and Konsole are windows. Bash is the program inside the window that reads your commands.</details>
 
-2. type cd answers: cd is a shell builtin. What does that mean?
+2. type cd answers "cd is a shell builtin". What does that mean?
 
    - cd is broken
    - cd is part of bash itself

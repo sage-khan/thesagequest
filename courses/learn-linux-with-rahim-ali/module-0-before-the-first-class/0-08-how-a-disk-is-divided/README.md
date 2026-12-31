@@ -77,8 +77,8 @@ The root partition for the system. Ubuntu asks for twenty five gigabytes. Give i
 
 **One partition or a separate home?**
 
-1. One partition: nothing to decide, and no room can be too small. Right for most people.
-2. A separate /home: you can install a new system and keep your files. You have to guess the sizes.
+1. One partition leaves nothing to decide, and no room can be too small. Right for most people.
+2. A separate /home lets you install a new system and keep your files. You have to guess the sizes.
 3. In both cases you need a backup on another disk.
 
 With a separate home you can install a new system later and keep your files. But you must guess the sizes today. And neither of them is a backup. A backup is on another disk.

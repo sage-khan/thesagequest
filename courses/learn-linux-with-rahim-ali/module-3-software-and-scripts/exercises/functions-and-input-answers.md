@@ -101,5 +101,5 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
 
    The pattern test comes first, so that `(( ))` never sees a word like `x`, which it would read as a variable name.
 
-9. Change the `read` to `read -r -N1 -p "$a + $b = " answer; echo`, and draw the numbers so that their sum stays below 10:
+9. Change the `read` to `read -r -N1 -p "$a + $b = " answer; echo`, and draw the numbers so that their sum stays below 10, for instance with
    `a=$(( RANDOM % 10 )); b=$(( RANDOM % (10 - a) ))`. The `echo` moves to a new line, since the key you pressed did not.

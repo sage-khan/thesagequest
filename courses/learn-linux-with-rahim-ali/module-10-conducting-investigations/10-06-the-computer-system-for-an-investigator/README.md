@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md)
 This lesson looks at the computer as an investigator must see it. Rahim's reason was simple.
 
 > **If you do not know how a machine starts, you can miss evidence, or destroy it**  
-> Rahim added: you will also have to explain it to others, sometimes in a court.
+> Rahim added that you will also have to explain it to others, sometimes in a court.
 
 ## How it starts
 
@@ -17,9 +17,9 @@ A machine starts step by step, like a ladder.
 
 **The start, one step after another**
 
-1. The power-on self-test: the firmware checks the hardware. Beeps report errors.
-2. The firmware: BIOS on older machines, UEFI on newer ones.
-3. It finds the boot loader: through the MBR, or in the EFI partition of a GPT disk.
+1. In the power-on self-test, the firmware checks the hardware. Beeps report errors.
+2. The firmware is BIOS on older machines, UEFI on newer ones.
+3. It finds the boot loader through the MBR, or in the EFI partition of a GPT disk.
 4. The boot loader starts the kernel.
 5. The kernel starts systemd, which starts the rest. Lesson 4.3.
 
@@ -87,7 +87,7 @@ And SSDs behave differently.
 
 Every drive is made of sectors.
 
-> **The sector is the smallest unit: 512 bytes, or 4,096 on newer drives. They are numbered from 0**  
+> **The sector is the smallest unit, of 512 bytes, or 4,096 on newer drives. They are numbered from 0**  
 > This numbering is logical block addressing, LBA. It replaced counting by cylinder, head and sector.
 
 ## The MBR, byte by byte
@@ -118,51 +118,51 @@ Each entry is sixteen bytes.
 
 Let us make one in the lab.
 
-![A 64 MB file with an MBR table: a bootable Linux partition, an extended one, and partition 5 inside it.](images/mbr-00-make.png)
+![A 64 MB file with an MBR table holds a bootable Linux partition, an extended one, and partition 5 inside it.](images/mbr-00-make.png)
 
-*A 64 MB file with an MBR table: a bootable Linux partition, an extended one, and partition 5 inside it.*
+*A 64 MB file with an MBR table holds a bootable Linux partition, an extended one, and partition 5 inside it.*
 
 And read it.
 
-![At 1B8, the disk signature and two zero bytes. At 1BE the first entry starts: 80, bootable. 83: Linux. Then 00 08 00 00: the first sector. The second entry: type 05, extended. The last two bytes of the sector: 55 AA.](images/mbr-01-hex.png)
+![At 1B8, the disk signature and two zero bytes. At 1BE the first entry starts with 80, bootable. 83 means Linux. Then 00 08 00 00 gives the first sector. The second entry has type 05, extended. The last two bytes of the sector are 55 AA.](images/mbr-01-hex.png)
 
-*At 1B8, the disk signature and two zero bytes. At 1BE the first entry starts: 80, bootable. 83: Linux. Then 00 08 00 00: the first sector. The second entry: type 05, extended. The last two bytes of the sector: 55 AA.*
+*At 1B8, the disk signature and two zero bytes. At 1BE the first entry starts with 80, bootable. 83 means Linux. Then 00 08 00 00 gives the first sector. The second entry has type 05, extended. The last two bytes of the sector are 55 AA.*
 
 Numbers are stored backwards.
 
-![The bytes are stored backwards. 00 08 00 00 is 0x800: sector 2048, one MiB in.](images/mbr-02-le.png)
+![The bytes are stored backwards. 00 08 00 00 is 0x800, which is sector 2048, one MiB in.](images/mbr-02-le.png)
 
-*The bytes are stored backwards. 00 08 00 00 is 0x800: sector 2048, one MiB in.*
+*The bytes are stored backwards. 00 08 00 00 is 0x800, which is sector 2048, one MiB in.*
 
 Those four bytes decide the limit.
 
-> **Four bytes for the size: at most 2 TiB with 512-byte sectors**  
+> **Four bytes for the size allow at most 2 TiB with 512-byte sectors**  
 > 2 to the power 32 sectors, times 512 bytes. One reason GPT was made.
 
 And four entries were not enough.
 
-> **For more than four partitions, one entry becomes an extended partition: a chain of logical ones inside it**  
+> **For more than four partitions, one entry becomes an extended partition holding a chain of logical ones**  
 > Each logical partition points to the next. Linux numbers them from 5.
 
 ## GPT
 
 Now the same with GPT.
 
-![The same size of file, with GPT: an EFI partition and a Linux one.](images/mbr-03-gpt.png)
+![The same size of file, with GPT, holds an EFI partition and a Linux one.](images/mbr-03-gpt.png)
 
-*The same size of file, with GPT: an EFI partition and a Linux one.*
+*The same size of file, with GPT, holds an EFI partition and a Linux one.*
 
 Read the first two sectors.
 
-![Sector 0 still holds one MBR entry, type EE. Old tools see a full disk, not an empty one. Sector 1: the GPT header. It starts with EFI PART.](images/mbr-04-gpthex.png)
+![Sector 0 still holds one MBR entry, type EE. Old tools see a full disk, not an empty one. Sector 1 holds the GPT header. It starts with EFI PART.](images/mbr-04-gpthex.png)
 
-*Sector 0 still holds one MBR entry, type EE. Old tools see a full disk, not an empty one. Sector 1: the GPT header. It starts with EFI PART.*
+*Sector 0 still holds one MBR entry, type EE. Old tools see a full disk, not an empty one. Sector 1 holds the GPT header. It starts with EFI PART.*
 
 And the last one.
 
-![The last sector of the disk: a copy of the header.](images/mbr-05-backup.png)
+![The last sector of the disk keeps a copy of the header.](images/mbr-05-backup.png)
 
-*The last sector of the disk: a copy of the header.*
+*The last sector of the disk keeps a copy of the header.*
 
 That copy helps an investigator.
 
@@ -171,7 +171,7 @@ That copy helps an investigator.
 
 Some areas of a drive are hidden on purpose.
 
-> **HPA and DCO: areas a drive can hide from the system**  
+> **HPA and DCO are areas a drive can hide from the system**  
 > Makers keep diagnostics or a recovery copy there, and the drive looks smaller. Data can be hidden there too. On Linux, hdparm -N shows a hidden area.
 
 ## Traces of each start
@@ -226,7 +226,7 @@ Do these in your practice machine, not on a computer you depend on.
    - 8 MB
    - partition 8
 
-   <details><summary>Answer</summary>sector 2048. Read backwards: 0x800, which is 2048.</details>
+   <details><summary>Answer</summary>sector 2048. Read backwards, it is 0x800, which is 2048.</details>
 
 ## Read and practise more
 

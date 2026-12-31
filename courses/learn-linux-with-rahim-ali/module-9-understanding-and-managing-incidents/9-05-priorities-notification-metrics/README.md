@@ -87,7 +87,7 @@ Then comes notification.
 
 **Who may need to be told**
 
-1. The people named in the plan: management, legal, communications.
+1. The people named in the plan, such as management, legal and communications.
 2. Anyone whose data was affected.
 3. The regulator, where the law says so.
 4. Partners whose data was in your hands.

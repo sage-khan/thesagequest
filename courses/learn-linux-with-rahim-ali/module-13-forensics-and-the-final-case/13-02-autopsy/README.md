@@ -9,14 +9,14 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 13](../README.md)
 This lesson is about Autopsy. It is the tool Rahim's lab guide was written for.
 
 > **Autopsy is a graphical front end for The Sleuth Kit, free and open source**  
-> Apache 2.0, from Sleuth Kit Labs. On Ubuntu: sudo snap install autopsy. Rahim's lab guide was its manual.
+> Apache 2.0, from Sleuth Kit Labs. On Ubuntu it installs with sudo snap install autopsy. Rahim's lab guide was its manual.
 
 The work has a fixed order.
 
 **The order of work**
 
-1. Create a case: a name, a folder, a case number, the examiner.
-2. Add a data source: a disk image, a local disk, or files.
+1. Create a case with a name, a folder, a case number and the examiner.
+2. Add a data source, such as a disk image, a local disk, or files.
 3. Choose the ingest modules that analyse it.
 4. Review the results, and tag what matters.
 5. Generate a report.
@@ -54,20 +54,20 @@ The modules do the analysis.
 
 Now a practice disk on the lab machine.
 
-> **On the lab machine: a practice disk with three things planted in it**  
+> **On the lab machine sits a practice disk with three things planted in it**  
 > A document renamed to .jpg, a deleted note, and the word invoice in a text file.
 
 Create the case.
 
-![A new case: a name and a folder for it.](images/aut-00-case.png)
+![A new case gets a name and a folder.](images/aut-00-case.png)
 
-*A new case: a name and a folder for it.*
+*A new case gets a name and a folder.*
 
 Add the image.
 
-![The data source: our E01.](images/aut-01-source.png)
+![The data source is our E01.](images/aut-01-source.png)
 
-*The data source: our E01.*
+*The data source is our E01.*
 
 Pick the modules.
 

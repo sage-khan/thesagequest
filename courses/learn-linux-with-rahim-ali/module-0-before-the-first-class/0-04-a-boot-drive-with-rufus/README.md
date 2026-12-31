@@ -39,7 +39,7 @@ Rufus says that this is an ISO hybrid image. It only means that the same file wo
 
 1. "ISOHybrid image detected". Keep "Write in ISO Image mode".
 2. Rufus may ask to download a small file. Say yes.
-3. The last warning: everything on the stick will be destroyed. Read the name of the stick once more.
+3. The last warning says everything on the stick will be destroyed. Read the name of the stick once more.
 
 What is the difference? In ISO mode the files are unpacked onto the stick, and Windows can still read it.
 

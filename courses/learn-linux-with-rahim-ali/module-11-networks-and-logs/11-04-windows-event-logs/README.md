@@ -19,7 +19,7 @@ Here is where they live.
 Copy them before anyone shuts the machine down.
 
 > **Copy them before the machine is shut down, with a collection tool run from your own drive**  
-> Rahim used CyLR, free and open source: it gathers the logs, the registry and the file table onto the USB drive or to another machine.
+> Rahim used CyLR, free and open source, which gathers the logs, the registry and the file table onto the USB drive or to another machine.
 
 ## Event numbers
 
@@ -54,11 +54,11 @@ A logon event also says how someone logged on.
 Put together, they show movement.
 
 > **A type 3 logon with admin rights, from another office machine, is how attackers move sideways**  
-> 4624 type 3, then 4672, then a new service: a pattern worth searching for.
+> 4624 type 3, then 4672, then a new service make a pattern worth searching for.
 
 And one attack has its own trace.
 
-> **Kerberoasting: ask for service tickets, then crack them offline**  
+> **Kerberoasting means asking for service tickets, then cracking them offline**  
 > It shows as many 4769 requests from one account. Rahim's slide described it differently; this follows MITRE ATT&CK, T1558.003.
 
 ## Reading real attacks
@@ -76,27 +76,27 @@ First, count.
 
 Here is a password spray.
 
-![Event 4648 from one address, against 41 accounts, a few tries each: a password spray.](images/win-01-spray.png)
+![Event 4648 from one address, against 41 accounts with a few tries each, is a password spray.](images/win-01-spray.png)
 
-*Event 4648 from one address, against 41 accounts, a few tries each: a password spray.*
+*Event 4648 from one address, against 41 accounts with a few tries each, is a password spray.*
 
 A new account.
 
-![Event 4720: a new account, IEUser, and the account that made it.](images/win-02-user.png)
+![Event 4720 records a new account, IEUser, and the account that made it.](images/win-02-user.png)
 
-*Event 4720: a new account, IEUser, and the account that made it.*
+*Event 4720 records a new account, IEUser, and the account that made it.*
 
 A new service.
 
-![Event 7045: a service with a random name, running a random program.](images/win-03-service.png)
+![Event 7045 shows a service with a random name, running a random program.](images/win-03-service.png)
 
-*Event 7045: a service with a random name, running a random program.*
+*Event 7045 shows a service with a random name, running a random program.*
 
 And failed logons from the network.
 
-![Event 4625, type 3: 3,560 wrong passwords for Administrator, from one address.](images/win-04-logon.png)
+![Event 4625, type 3, counts 3,560 wrong passwords for Administrator, from one address.](images/win-04-logon.png)
 
-*Event 4625, type 3: 3,560 wrong passwords for Administrator, from one address.*
+*Event 4625, type 3, counts 3,560 wrong passwords for Administrator, from one address.*
 
 One caution.
 

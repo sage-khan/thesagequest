@@ -153,7 +153,7 @@ Do these in your practice machine, not on a computer you depend on.
 
    <details><summary>Answer</summary>Start the older kernel from Advanced options. The older kernel is still there, and trying it changes nothing on the disk.</details>
 
-2. The laptop says: No bootable device. What does this tell you about your files?
+2. The laptop says "No bootable device". What does this tell you about your files?
 
    - They are deleted
    - Nothing. Only the way to start was not found

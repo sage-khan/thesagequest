@@ -15,8 +15,8 @@ So four things must be in place.
 
 **What must be in place before anything happens**
 
-1. A profile of each system: what runs, how busy it usually is.
-2. A baseline of the network: who talks to whom, how much, when.
+1. A profile of each system, showing what runs and how busy it usually is.
+2. A baseline of the network, i.e. who talks to whom, how much and when.
 3. A rule for how long logs are kept.
 4. Clocks kept in step on every machine.
 
@@ -132,7 +132,7 @@ When it is over, the team asks these questions.
 **Lessons learned: the questions**
 
 1. Exactly what happened, and when?
-2. Who noticed first: a person, or a system?
+2. Who noticed first, a person or a system?
 3. Was the priority right? Were the first steps right?
 4. What did we need to know sooner?
 5. Did anything we did slow the recovery?
@@ -149,7 +149,7 @@ Normal first, then the signs, then the trail they leave. Next, a breach that cam
 
 Do these in your practice machine, not on a computer you depend on.
 
-1. Write the normal profile of your lab machine: uptime, load, top processes, listening ports.
+1. Write the normal profile of your lab machine, with uptime, load, top processes and listening ports.
 2. Find how long your system keeps auth.log, and where that is set.
 3. Check that the clock is in step, and write the command you used.
 

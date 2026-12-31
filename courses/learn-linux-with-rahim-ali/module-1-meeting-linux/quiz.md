@@ -27,7 +27,7 @@ Questions from the lessons of [Module 1](README.md). Write down a letter for eac
    - c) the kernel
    - d) Konsole
 
-4. type cd answers: cd is a shell builtin. What does that mean?
+4. type cd answers "cd is a shell builtin". What does that mean?
 
    - a) cd is broken
    - b) cd is part of bash itself
@@ -52,7 +52,7 @@ Questions from the lessons of [Module 1](README.md). Write down a letter for eac
 
 ## Lesson 1.4
 
-7. uptime shows load average: 0.50, 1.20, 2.40. What happens?
+7. uptime shows "load average: 0.50, 1.20, 2.40". What happens?
 
    - a) the load is going up
    - b) the load is going down

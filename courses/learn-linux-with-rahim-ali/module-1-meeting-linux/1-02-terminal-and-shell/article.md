@@ -79,7 +79,7 @@ The answers to these exercises are in [article-answers.md](article-answers.md).
 
 ## Check yourself
 
-1. Which of these is the shell: GNOME Terminal, bash, the kernel or Konsole?
+1. Which of these is the shell, GNOME Terminal, bash, the kernel or Konsole?
    <details><summary>Answer</summary>Bash. GNOME Terminal and Konsole are windows. Bash is the program inside the window that reads your commands.</details>
 2. `type cd` answers "cd is a shell builtin". What does that mean?
    <details><summary>Answer</summary>cd is part of bash itself. There is no separate program for it on the disk.</details>

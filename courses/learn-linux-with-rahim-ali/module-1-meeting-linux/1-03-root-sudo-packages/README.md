@@ -89,7 +89,7 @@ Not found, but the answer already tells us how to get it. sudo apt install ncal.
 **Where programs come from**
 
 1. A repository is a collection of programs, kept by your distribution
-2. Each program comes in a package: .deb on Ubuntu and Debian, .rpm on Red Hat and Fedora
+2. Each program comes in a package, .deb on Ubuntu and Debian and .rpm on Red Hat and Fedora
 3. apt fetches the package, checks it and puts every file in its place
 
 Each program comes in a package. Ubuntu and Debian use dot deb files, Red Hat and Fedora use dot r p m. And apt is the tool that fetches a package, checks it, and puts every file where it belongs. First we tell apt to read the newest lists, with sudo apt update.

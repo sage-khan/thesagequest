@@ -105,7 +105,7 @@ The alarm rang. A response plan decides who answers it. Next, priorities, notifi
 Do these in your practice machine, not on a computer you depend on.
 
 1. List every outside company that can log in to your systems.
-2. For each: what can it reach, does it need a second factor, who reads its logins?
+2. For each, ask what it can reach, whether it needs a second factor, and who reads its logins.
 3. Pick one of the five missed chances and write how you would close it on Linux.
 
 ## Check yourself

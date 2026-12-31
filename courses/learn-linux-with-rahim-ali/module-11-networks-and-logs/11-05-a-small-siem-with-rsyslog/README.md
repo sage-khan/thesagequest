@@ -17,7 +17,7 @@ This lesson builds a small SIEM. Here is what one does.
 
 The name says it.
 
-> **SIEM: security information and event management**  
+> **SIEM stands for security information and event management**  
 > In Rahim's decks, the security team runs it and the SOC analysts watch it. Products range from free and open source, such as Wazuh, to large commercial ones.
 
 And the core is small.
@@ -29,9 +29,9 @@ And the core is small.
 
 Here is the whole configuration.
 
-![Listen on TCP port 10514. In the lab only on this machine; a real collector listens on the network. One file per machine, named after it. And one rule: copy every failed login to an alerts file.](images/siem-00-conf.png)
+![Listen on TCP port 10514. In the lab only on this machine; a real collector listens on the network. One file per machine, named after it. And one rule copies every failed login to an alerts file.](images/siem-00-conf.png)
 
-*Listen on TCP port 10514. In the lab only on this machine; a real collector listens on the network. One file per machine, named after it. And one rule: copy every failed login to an alerts file.*
+*Listen on TCP port 10514. In the lab only on this machine; a real collector listens on the network. One file per machine, named after it. And one rule copies every failed login to an alerts file.*
 
 Check it, and start it.
 
@@ -41,7 +41,7 @@ Check it, and start it.
 
 Now three machines send their logs.
 
-> **Three machines now send their logs here: web01, db01 and mail01**  
+> **Three machines, web01, db01 and mail01, now send their logs here**  
 > Made up for the lab. The addresses in their lines come from blocks reserved for examples.
 
 Each gets its own file.

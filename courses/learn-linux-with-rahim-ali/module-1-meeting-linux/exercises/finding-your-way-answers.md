@@ -19,7 +19,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md).
 5. You are back in `~/music`, and `cd -` printed the full path of the folder it took you to, `/home/YOUR_USER/music`. A second
    `cd -` takes you to the sitar folder again. It swaps between the last two places.
 
-6. Three: `cd ../../..` goes from `sitar` to `plucked`, to `strings`, to `music`.
+6. Three, since `cd ../../..` goes from `sitar` to `plucked`, to `strings`, to `music`.
 
 7. In your home folder. `pwd` prints `/home/YOUR_USER`.
 

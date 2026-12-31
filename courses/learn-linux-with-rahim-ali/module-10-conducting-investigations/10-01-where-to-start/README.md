@@ -25,17 +25,17 @@ And left a reminder for each. Scope first.
 Impact sets the size of the response.
 
 > **The impact decides how many people and how much time the response gets**  
-> Measured against the three parts of security: confidentiality, integrity, availability. Lesson 9.5 gave the scales.
+> It is measured against the three parts of security, i.e. confidentiality, integrity and availability. Lesson 9.5 gave the scales.
 
 The cause is usually a chain.
 
 > **The root cause is rarely one weakness. It is a chain of events and conditions**  
-> As in lesson 9.4: a supplier's login, no second factor, flat networks, alerts left unread.
+> As in lesson 9.4, the causes were a supplier's login, no second factor, flat networks and alerts left unread.
 
 And on who was behind it, he was practical.
 
 > **Who was behind it costs much time and returns little. Document well, and hand it on**  
-> Rahim's advice: if attribution is required, give full records to those whose work it is. This course stops at the evidence.
+> Rahim advised that if attribution is required, you give full records to those whose work it is. This course stops at the evidence.
 
 ## The forensic process
 
@@ -52,8 +52,8 @@ NIST describes the forensic work in four phases.
 
 The first one is urgent.
 
-> **Collection cannot wait: connections close, and batteries run down**  
-> NIST SP 800-86 names both: network connections and battery-powered devices such as phones.
+> **Collection cannot wait, because connections close and batteries run down**  
+> NIST SP 800-86 names both network connections and battery-powered devices such as phones.
 
 Because some data does not survive.
 
@@ -68,7 +68,7 @@ Because some data does not survive.
 
 We start with the phone.
 
-> **A phone: cut it off from every radio network first**  
+> **Cut a phone off from every radio network first**  
 > New messages can overwrite old evidence, and new data may fall outside what you are allowed to take. NIST SP 800-101.
 
 There are three ways, and each costs something.
@@ -88,12 +88,12 @@ And take what goes with it.
 
 A laptop is different.
 
-> **A laptop: decide with the team before pulling a cable**  
-> Unplugging the network stops the attacker; switching off loses memory. NIST: the choice follows the policy and the risk.
+> **With a laptop, decide with the team before pulling a cable**  
+> Unplugging the network stops the attacker, while switching off loses memory. For NIST the choice follows the policy and the risk.
 
 A server even more so.
 
-> **A server: switching it off may stop the business. Collect what is live, then copy the disk**  
+> **Switching a server off may stop the business. Collect what is live, then copy the disk**  
 > NIST warns that taking a critical system offline for hours to copy it can hurt the organisation more than the attack.
 
 One caution about live copies.
@@ -106,9 +106,9 @@ On a running Linux server, you already know the first commands.
 **On a running Linux server, before anything else**
 
 1. Start the notes, with the time in UTC.
-2. Who is logged in, and who was: who, last.
-3. What is running: ps.
-4. Who is talking to whom: ss.
+2. who and last show who is logged in, and who was.
+3. ps lists what is running.
+4. ss shows who is talking to whom.
 5. Then decide, with the owners, what to stop.
 
 Scope first, live data before the plug, and notes from the first minute. Next, what disappears first.

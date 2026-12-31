@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 11](../README.md)
 This lesson is about logs on Linux. The work starts before any incident.
 
 > **Decide what to log, and for how long, before anything happens**  
-> Rahim: the incident team should help write the logging policy, because they know which logs answer which questions.
+> Rahim held that the incident team should help write the logging policy, because they know which logs answer which questions.
 
 Rahim listed what makes logs hold up later.
 
@@ -26,7 +26,7 @@ Rahim listed what makes logs hold up later.
 And one warning.
 
 > **Logs on a broken-into machine may have been changed. Copy them off early, and hash the copies**  
-> Keep a chain of custody for each copy, as for any evidence. Lesson 10.2. Sending logs to another machine as they are written is better still: lesson 11.5.
+> Keep a chain of custody for each copy, as for any evidence. Lesson 10.2. Sending logs to another machine as they are written is better still, as lesson 11.5 shows.
 
 Here is where to look on Ubuntu.
 
@@ -78,9 +78,9 @@ The new service.
 
 And everything that changed.
 
-![Every file changed since our marker: the user, the job, the service.](images/logs-05-changed.png)
+![Every file changed since our marker points to the user, the job and the service.](images/logs-05-changed.png)
 
-*Every file changed since our marker: the user, the job, the service.*
+*Every file changed since our marker points to the user, the job and the service.*
 
 Remember these three.
 

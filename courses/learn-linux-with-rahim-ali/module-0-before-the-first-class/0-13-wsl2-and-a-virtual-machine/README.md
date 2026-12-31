@@ -36,7 +36,7 @@ Then install it.
 1. Open PowerShell as administrator.
 2. Type wsl --install, and press Enter.
 3. Restart the computer when it asks.
-4. Ubuntu opens: choose a user name and a password for Linux.
+4. When Ubuntu opens, choose a user name and a password for Linux.
 
 What you get is real Linux.
 

@@ -87,7 +87,7 @@ Something was put at risk. Now, how bad, and how? Next, the order of work.
 Do these in your practice machine, not on a computer you depend on.
 
 1. Write down three adverse events from your own week, at work or at home.
-2. For each, decide: incident or not? Use the NIST words.
+2. For each, decide whether it is an incident or not. Use the NIST words.
 3. For one that is, answer his two questions in two lines each.
 
 ## Check yourself

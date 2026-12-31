@@ -164,7 +164,7 @@ Do these in your practice machine, not on a computer you depend on.
 
 ## Check yourself
 
-1. uptime shows load average: 0.50, 1.20, 2.40. What happens?
+1. uptime shows "load average: 0.50, 1.20, 2.40". What happens?
 
    - the load is going up
    - the load is going down

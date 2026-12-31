@@ -11,7 +11,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
 
 3. 1024, 3 and 2. Bash arithmetic is whole numbers only, so `17 / 5` drops the fraction, and `%` gives the remainder.
 
-4. 1, 1, 2, 3, 5, 8, 13 and on: each number is the sum of the two before it. Europe knows it from Fibonacci's book of 1202, but
+4. 1, 1, 2, 3, 5, 8, 13 and on, where each number is the sum of the two before it. Europe knows it from Fibonacci's book of 1202, but
    Indian scholars of poetic metre wrote the same numbers down earlier, among them Gopala before 1135 and Hemachandra around 1150.
 
 5. ```
@@ -36,7 +36,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
 
    The last prints `10 7 4 1`.
 
-8. `wc` prints ` 3 19 88 lines.txt`: 3 lines, 19 words and 88 characters.
+8. `wc` prints ` 3 19 88 lines.txt`, meaning 3 lines, 19 words and 88 characters.
 
    ```
    OUT=$(wc lines.txt)

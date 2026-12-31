@@ -37,9 +37,9 @@ And every step in FTK Imager has a Linux match.
 
 First, attach the practice disk.
 
-![Our practice disk, attached read-only: 1 means no writes. 64 MB, with a FAT file system named EVIDENCE.](images/ewf-00-attach.png)
+![Our practice disk is attached read-only, and 1 means no writes. 64 MB, with a FAT file system named EVIDENCE.](images/ewf-00-attach.png)
 
-*Our practice disk, attached read-only: 1 means no writes. 64 MB, with a FAT file system named EVIDENCE.*
+*Our practice disk is attached read-only, and 1 means no writes. 64 MB, with a FAT file system named EVIDENCE.*
 
 Copy it with dcfldd.
 
@@ -61,15 +61,15 @@ Read what it holds.
 
 Verify it.
 
-![ewfverify reads it again: the MD5 matches the one stored. No SHA-256 was stored. Ours matches dcfldd's by eye; MD5 gives success.](images/ewf-04-verify.png)
+![ewfverify reads it again, and the MD5 matches the one stored. No SHA-256 was stored. Ours matches dcfldd's by eye; MD5 gives success.](images/ewf-04-verify.png)
 
-*ewfverify reads it again: the MD5 matches the one stored. No SHA-256 was stored. Ours matches dcfldd's by eye; MD5 gives success.*
+*ewfverify reads it again, and the MD5 matches the one stored. No SHA-256 was stored. Ours matches dcfldd's by eye; MD5 gives success.*
 
 Compare the copies.
 
-![The E01 is smaller: empty space compresses well. The device itself gives the same SHA-256 that dcfldd logged.](images/ewf-05-compare.png)
+![The E01 is smaller because empty space compresses well. The device itself gives the same SHA-256 that dcfldd logged.](images/ewf-05-compare.png)
 
-*The E01 is smaller: empty space compresses well. The device itself gives the same SHA-256 that dcfldd logged.*
+*The E01 is smaller because empty space compresses well. The device itself gives the same SHA-256 that dcfldd logged.*
 
 And look inside.
 
@@ -85,7 +85,7 @@ Then clean up.
 
 Which one to use?
 
-> **Raw for any tool. E01 when the image travels: its details and its hash go with it**  
+> **Raw for any tool. E01 when the image travels, since its details and its hash go with it**  
 > Whichever you choose, write the hashes into your notes as well, lesson 12.3.
 
 One disk, three copies, one hash. Next, Autopsy.

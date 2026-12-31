@@ -4,7 +4,7 @@ For the exercises in [article.md](article.md). Do them first, then compare.
 
 Answers 1 and 2 are judgement, and these are sound versions. Answers 3 and 4 belong on your lab machine and describe what you should see.
 
-1. Phone: note the time, photograph the screen, put it into flight mode or a shielded bag so it cannot be wiped from afar, and keep it charged. Laptop: note the time, photograph the screen, and if it runs, collect memory and the running state before anything else; if it is off, leave it off. Server: note the time, ask the owner what it does, and collect the volatile state from it running, since it may be needed online.
+1. For a phone, note the time, photograph the screen, put it into flight mode or a shielded bag so it cannot be wiped from afar, and keep it charged. For a laptop, note the time, photograph the screen, and if it runs, collect memory and the running state before anything else; if it is off, leave it off. For a server, note the time, ask the owner what it does, and collect the volatile state from it running, since it may be needed online.
 2. The person who owns the risk, not the investigator. For a company phone or laptop that is usually the security lead or the manager responsible; for a server, the owner of the service, because switching it off stops the business.
 3. ```
    { date -u +%FT%TZ; who; last -n 5; ps -ef; ss -tunap; } > ~/live-1.txt

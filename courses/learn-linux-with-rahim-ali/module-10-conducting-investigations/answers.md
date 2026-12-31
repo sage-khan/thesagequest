@@ -36,7 +36,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 11. **c**, 55 AA. The last two bytes of sector 0.
 
-12. **b**, sector 2048. Read backwards: 0x800, which is 2048.
+12. **b**, sector 2048. Read backwards, it is 0x800, which is 2048.
 
 ## Lesson 10.7
 

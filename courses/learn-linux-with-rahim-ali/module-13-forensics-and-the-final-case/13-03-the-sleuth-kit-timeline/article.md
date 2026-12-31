@@ -33,7 +33,7 @@ NIST SP 800-86 lists the reasons a file time may mislead. The computer's clock m
 fls -r -p disk.raw | grep -v lost+found
 ```
 
-fls read the names straight from the image, without mounting it. -r recurses and -p gives "the full path for each entry" (The Sleuth Kit, fls(1)) [5]. The list held docs as inode 13, docs/report.txt as 14 and docs/note.txt as 15, then a virtual folder $OrphanFiles, inode 16385, and the line -/r * 16: $OrphanFiles/OrphanFile-16. The star marks a deleted entry. ext4 had cleared the plan's name from its folder, so fls could list it only as an orphan, by its inode number.
+fls read the names straight from the image, without mounting it. -r recurses and -p gives "the full path for each entry" (The Sleuth Kit, fls(1)) [5]. The list held docs as inode 13, docs/report.txt as 14 and docs/note.txt as 15, then a virtual folder $OrphanFiles, inode 16385, and the line `-/r * 16: $OrphanFiles/OrphanFile-16`. The star marks a deleted entry. ext4 had cleared the plan's name from its folder, so fls could list it only as an orphan, by its inode number.
 
 ```
 fls -r -d -p disk.raw

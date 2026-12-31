@@ -69,9 +69,9 @@ Now a capture of our own.
 
 Our first read fails. tshark is not allowed to open files in the home folder.
 
-![tshark may not open it, though anyone may read the file. The kernel says why: AppArmor's profile for tshark, lesson 8.5.](images/net-00b-denied.png)
+![tshark may not open it, though anyone may read the file. The kernel names the cause, AppArmor's profile for tshark (lesson 8.5).](images/net-00b-denied.png)
 
-*tshark may not open it, though anyone may read the file. The kernel says why: AppArmor's profile for tshark, lesson 8.5.*
+*tshark may not open it, though anyone may read the file. The kernel names the cause, AppArmor's profile for tshark (lesson 8.5).*
 
 The kernel log tells us why. On Ubuntu, tshark is fenced in by AppArmor, the guard we met in lesson 8.5. So we copy the capture to a working folder and check that the copy has the same hash. From here on we work on the copy, never on the original.
 
@@ -87,9 +87,9 @@ First, who talked to whom.
 
 Here is a scan.
 
-![One attempt on each of eleven ports in a row: a scan.](images/net-02-scan.png)
+![One attempt on each of eleven ports in a row is a scan.](images/net-02-scan.png)
 
-*One attempt on each of eleven ports in a row: a scan.*
+*One attempt on each of eleven ports in a row is a scan.*
 
 Here are the web requests.
 
@@ -100,7 +100,7 @@ Here are the web requests.
 Always with the real time.
 
 > **Show packets with their real date and time, so they line up with the logs**  
-> In Wireshark: View, Time Display Format. Captures store UTC; set the display, and note UTC.
+> In Wireshark it is under View, Time Display Format. Captures store UTC, so set the display, and note UTC.
 
 Look at the repeated request.
 
@@ -110,15 +110,15 @@ Look at the repeated request.
 
 Now follow the download.
 
-![Following the stream: the request as it was sent. And the answer: 200 OK, 30 bytes labelled as Word.](images/net-05-follow.png)
+![Following the stream shows the request as it was sent. And the answer, 200 OK, carries 30 bytes labelled as Word.](images/net-05-follow.png)
 
-*Following the stream: the request as it was sent. And the answer: 200 OK, 30 bytes labelled as Word.*
+*Following the stream shows the request as it was sent. And the answer, 200 OK, carries 30 bytes labelled as Word.*
 
 And take the file out.
 
-![Every file sent over HTTP, taken out of the capture. The same hash as the file on the server: this is what was sent.](images/net-06-export.png)
+![Every file sent over HTTP, taken out of the capture. The same hash as the file on the server proves this is what was sent.](images/net-06-export.png)
 
-*Every file sent over HTTP, taken out of the capture. The same hash as the file on the server: this is what was sent.*
+*Every file sent over HTTP, taken out of the capture. The same hash as the file on the server proves this is what was sent.*
 
 One warning about names.
 

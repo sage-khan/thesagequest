@@ -118,7 +118,7 @@ Do these in your practice machine, not on a computer you depend on.
 
 1. Install ansible-core on one and give it an SSH key to the other.
 2. Write an inventory and ping the second machine.
-3. His task: a playbook that installs Apache and MariaDB. Run it twice and compare.
+3. His task was a playbook that installs Apache and MariaDB. Run it twice and compare.
 
 ## Check yourself
 

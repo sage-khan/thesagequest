@@ -14,7 +14,7 @@ When something breaks, the hardest part is staying calm. Rahim compared it to me
 And he kept coming back to one habit.
 
 > **The answer is usually written on the screen. Read the whole error**  
-> In his own words in class, whatever your problem is, it is written right there.
+> His own words in class were that whatever your problem is, it is written right there.
 
 Put together, that gives an order to follow.
 
@@ -23,7 +23,7 @@ Put together, that gives an order to follow.
 1. What exactly fails, and since when?
 2. Is the service running? Read its status.
 3. Read its own log lines.
-4. Check the usual suspects: disk, memory, network, rights, ports.
+4. Check the usual suspects, i.e. disk, memory, network, rights and ports.
 5. Change one thing, then test again.
 6. Write down each step with the time.
 

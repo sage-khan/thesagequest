@@ -58,7 +58,7 @@ Linux has tools to read them.
 
 ## USB history
 
-One question comes up again and again: which USB sticks were used?
+One question comes up again and again. Which USB sticks were used?
 
 > **Windows notes when each new device is installed, in setupapi.dev.log**  
 > The SYSTEM hive keeps the devices themselves. Together they give the first time a stick was plugged in.
@@ -81,15 +81,15 @@ Now on the lab machine.
 
 Before the stick goes in.
 
-![Before: only the machine's own disk.](images/usb-00-before.png)
+![Before, there is only the machine's own disk.](images/usb-00-before.png)
 
-*Before: only the machine's own disk.*
+*Before, there is only the machine's own disk.*
 
 Plug it in, and read the kernel log.
 
-![The kernel sees a new USB device: vendor and product numbers. Its maker, its product name, and the serial number. And the disk it becomes.](images/usb-01-kernel.png)
+![The kernel sees a new USB device, with its vendor and product numbers. Its maker, its product name, and the serial number. And the disk it becomes.](images/usb-01-kernel.png)
 
-*The kernel sees a new USB device: vendor and product numbers. Its maker, its product name, and the serial number. And the disk it becomes.*
+*The kernel sees a new USB device, with its vendor and product numbers. Its maker, its product name, and the serial number. And the disk it becomes.*
 
 The disk list agrees.
 
@@ -105,9 +105,9 @@ The udev messages say the same thing.
 
 Now we pull the stick out of the machine.
 
-![Pulled out: the disk is gone. The log records the moment it left.](images/usb-04-gone.png)
+![Once pulled out, the disk is gone. The log records the moment it left.](images/usb-04-gone.png)
 
-*Pulled out: the disk is gone. The log records the moment it left.*
+*Once pulled out, the disk is gone. The log records the moment it left.*
 
 The record stays while the journal keeps it.
 

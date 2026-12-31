@@ -16,7 +16,7 @@ These were Rahim's steps.
 **The steps, in his order**
 
 1. Protect the original from writes.
-2. Hash it: the value before.
+2. Hash it, to get the value before.
 3. Copy every bit into an image file.
 4. Hash the image, then the original again.
 5. All three must match. Write them down.
@@ -24,21 +24,21 @@ These were Rahim's steps.
 The first step needs a tool of its own.
 
 > **A write-blocker lets the computer read a disk and never write to it**  
-> NIST SP 800-86: hardware blockers are the surest; software ones depend on the system they run on.
+> By NIST SP 800-86, hardware blockers are the surest, whereas software ones depend on the system they run on.
 
 ## Copying with dd
 
 Our evidence is a small disk file made for this lesson.
 
-![Our evidence: a 64 MB disk file made for this lesson, with a file system on it.](images/image-00-suspect.png)
+![Our evidence is a 64 MB disk file made for this lesson, with a file system on it.](images/image-00-suspect.png)
 
-*Our evidence: a 64 MB disk file made for this lesson, with a file system on it.*
+*Our evidence is a 64 MB disk file made for this lesson, with a file system on it.*
 
 Attach it read-only.
 
-![losetup -r attaches it as a read-only device. blockdev --getro answers 1: the kernel refuses writes.](images/image-01-attach.png)
+![losetup -r attaches it as a read-only device. blockdev --getro answers 1, which means the kernel refuses writes.](images/image-01-attach.png)
 
-*losetup -r attaches it as a read-only device. blockdev --getro answers 1: the kernel refuses writes.*
+*losetup -r attaches it as a read-only device. blockdev --getro answers 1, which means the kernel refuses writes.*
 
 Hash it.
 
@@ -72,13 +72,13 @@ Disks that fail need a gentler tool.
 
 Here it is.
 
-![ddrescue: source, image, mapfile.](images/image-05-ddrescue.png)
+![ddrescue takes the source, the image and a mapfile.](images/image-05-ddrescue.png)
 
-*ddrescue: source, image, mapfile.*
+*ddrescue takes the source, the image and a mapfile.*
 
-![A plus sign: this whole range was read without error.](images/image-06-map.png)
+![A plus sign means this whole range was read without error.](images/image-06-map.png)
 
-*A plus sign: this whole range was read without error.*
+*A plus sign means this whole range was read without error.*
 
 And the result.
 
@@ -88,7 +88,7 @@ And the result.
 
 One warning from its manual.
 
-> **Never copy a disk that is mounted read-write. Better: not mounted at all**  
+> **Never copy a disk that is mounted read-write. Better still, do not mount it at all**  
 > The ddrescue manual's own warning. A mounted file system keeps changing under the copy.
 
 ## Opening the image
@@ -119,9 +119,9 @@ In FTK Imager, the program asked for case details, and we keep them here too.
 
 We also write one line in the notes.
 
-![One line, with the time in UTC: what was made, from what, and that the hashes match.](images/image-10-notes.png)
+![One line, with the time in UTC, says what was made, from what, and that the hashes match.](images/image-10-notes.png)
 
-*One line, with the time in UTC: what was made, from what, and that the hashes match.*
+*One line, with the time in UTC, says what was made, from what, and that the hashes match.*
 
 What you copy decides what you can find.
 

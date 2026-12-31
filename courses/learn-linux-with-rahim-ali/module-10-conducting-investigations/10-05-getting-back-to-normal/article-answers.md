@@ -4,8 +4,8 @@ For the exercises in [article.md](article.md). Do them first, then compare.
 
 We ran answers 3 and 4 on an Ubuntu 24.04 laptop on the file itself, without the loop device, which needs root. Answers 1, 2 and 5 are written.
 
-1. A stolen password for the shop's admin account, weighed on NIST's six points: damage, data may leave now; evidence, keep the logs and memory; availability, the shop should stay open; resources, one administrator for two hours; effectiveness, locking one account closes this door; duration, until the password and keys are changed. The choice is to lock the account and end its sessions at once, keep the site running, and copy the logs before anything else changes.
-2. In order, with the lesson for each: restore from a clean backup (8.6) or rebuild (Part 1), install the missing updates (8.5), change passwords and keys (5.6), tighten the firewall (8.5), and watch the logs more closely for a while (4.7, 8.5).
+1. A stolen password for the shop's admin account, weighed on NIST's six points, namely damage (data may leave now), evidence (keep the logs and memory), availability (the shop should stay open), resources (one administrator for two hours), effectiveness (locking one account closes this door) and duration (until the password and keys are changed). The choice is to lock the account and end its sessions at once, keep the site running, and copy the logs before anything else changes.
+2. In order, with the lesson for each, restore from a clean backup (8.6) or rebuild (Part 1), install the missing updates (8.5), change passwords and keys (5.6), tighten the firewall (8.5), and watch the logs more closely for a while (4.7, 8.5).
 3. ```
    truncate -s 64M wipe.img
    sudo losetup -f --show wipe.img

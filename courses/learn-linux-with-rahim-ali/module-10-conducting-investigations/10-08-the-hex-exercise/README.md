@@ -18,15 +18,15 @@ Part one has four steps.
 **Part one**
 
 1. Make a disk image with a file system.
-2. Put a long text on it: a book.
+2. Put a long text on it, such as a book.
 3. Find exactly which bytes hold the book.
 4. Prove it.
 
 Here is our image.
 
-![An 8 MB FAT image with two files: a book, the licence text Ubuntu ships, and a short note.](images/hex-00-files.png)
+![An 8 MB FAT image holds two files, a book (the licence text Ubuntu ships) and a short note.](images/hex-00-files.png)
 
-*An 8 MB FAT image with two files: a book, the licence text Ubuntu ships, and a short note.*
+*An 8 MB FAT image holds two files, a book (the licence text Ubuntu ships) and a short note.*
 
 Find where the book starts.
 
@@ -42,13 +42,13 @@ Then where it ends, and prove it.
 
 The hash settles it.
 
-> **Same hash: the range holds exactly the book, byte for byte**  
+> **The same hash proves the range holds exactly the book, byte for byte**  
 > Without the hash, a range is only a claim.
 
 Write the answer the way Rahim asked.
 
 > **Write a range as its first and last byte, both counted**  
-> Rahim's form: 0x10-0x1f,0x30-0x4b. A file in pieces needs one range for each piece.
+> Rahim wrote it as 0x10-0x1f,0x30-0x4b. A file in pieces needs one range for each piece.
 
 ## Hidden bytes and a quiet change
 
@@ -69,7 +69,7 @@ First, a sentence where no file points.
 Remember this.
 
 > **Unused space is not empty space**  
-> Lesson 10.7: deleted files, slack, and anything written there on purpose.
+> Lesson 10.7 showed deleted files, slack, and anything written there on purpose.
 
 Now the note, written before we start.
 
@@ -79,9 +79,9 @@ Now the note, written before we start.
 
 Change it in place.
 
-![Seven bytes overwritten in place: 100 becomes 900.](images/hex-05-edit.png)
+![Seven bytes are overwritten in place, and 100 becomes 900.](images/hex-05-edit.png)
 
-*Seven bytes overwritten in place: 100 becomes 900.*
+*Seven bytes are overwritten in place, and 100 becomes 900.*
 
 And again after the change.
 

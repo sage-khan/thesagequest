@@ -59,9 +59,9 @@ Then recovery, with tools you already know.
 
 A restore is checked before it is trusted.
 
-![From lesson 8.6: the backup restored into a test database first. Its order count matches the live one.](images/final-03-restore.png)
+![As in lesson 8.6, the backup is restored into a test database first. Its order count matches the live one.](images/final-03-restore.png)
 
-*From lesson 8.6: the backup restored into a test database first. Its order count matches the live one.*
+*As in lesson 8.6, the backup is restored into a test database first. Its order count matches the live one.*
 
 And watching does not stop at the restore.
 
@@ -71,13 +71,13 @@ And watching does not stop at the restore.
 Big incidents are fixed in phases.
 
 > **Quick changes worth a lot come first. Long changes follow**  
-> NIST: days to weeks for the first phase; for large incidents, recovery may take months.
+> NIST expects days to weeks for the first phase, and for large incidents recovery may take months.
 
 ## Wiping the drive
 
 One step remains.
 
-> **Rahim's last step: wipe the evidence drive before it is used again**  
+> **Rahim's last step was to wipe the evidence drive before it is used again**  
 > Old data from one case must never mix with the next. He did it in a Windows tool; Linux needs one command, and a check.
 
 NIST names three levels.
@@ -93,7 +93,7 @@ NIST names three levels.
 An old habit has changed.
 
 > **Many overwrite passes were once the habit. For clear on a hard disk, NIST asked for at least one pass**  
-> Revision 1 (2014): one pass of a fixed value such as zeros. Revision 2 (2025): runs of up to 39 passes belong to the past.
+> Revision 1 (2014) asks for one pass of a fixed value such as zeros. In Revision 2 (2025), runs of up to 39 passes belong to the past.
 
 And flash is different.
 
@@ -102,20 +102,20 @@ And flash is different.
 
 In the lab, we wipe a small drive.
 
-![In the lab: a 64 MB drive, attached as a loop device, filled with zeros.](images/image-12-wipe.png)
+![In the lab, a 64 MB drive, attached as a loop device, is filled with zeros.](images/image-12-wipe.png)
 
-*In the lab: a 64 MB drive, attached as a loop device, filled with zeros.*
+*In the lab, a 64 MB drive, attached as a loop device, is filled with zeros.*
 
 And check it.
 
-![hexdump shows one line of zeros and a star: everything after is the same. cmp against zeros, the whole length: all zeros.](images/image-13-verify.png)
+![hexdump shows one line of zeros and a star, meaning everything after is the same. cmp against zeros over the whole length finds all zeros.](images/image-13-verify.png)
 
-*hexdump shows one line of zeros and a star: everything after is the same. cmp against zeros, the whole length: all zeros.*
+*hexdump shows one line of zeros and a star, meaning everything after is the same. cmp against zeros over the whole length finds all zeros.*
 
 The check is part of the job.
 
 > **A wipe without a check is a hope. Verify, and write it down**  
-> NIST asks for a certificate per drive: make, model, serial number, method, tool and version, how it was checked, by whom, and the date.
+> NIST asks for a certificate per drive with the make, model, serial number, method, tool and version, how it was checked, by whom, and the date.
 
 Evidence first, then clean, restore, check, and wipe with proof. Next, the computer system as an investigator sees it.
 

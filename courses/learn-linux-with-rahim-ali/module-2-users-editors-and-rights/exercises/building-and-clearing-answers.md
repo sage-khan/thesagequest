@@ -42,7 +42,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md).
    cp ~/music/strings/plucked/sitar/notes.txt sitar-notes.txt
    ```
 
-10. `-r`, for recursive: `cp -r ~/music/percussion .`. Without it, `cp` says `-r not specified; omitting directory`.
+10. `-r`, for recursive, as in `cp -r ~/music/percussion .`. Without it, `cp` says `-r not specified; omitting directory`.
 
 11. ```
     cp -r -v ~/music/keyboards ~/music/winds/brass .
@@ -85,7 +85,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md).
     enters `rock/drums` and removes `beat.txt`; with no to the rest, `rock` keeps both folders, `drums` (now empty) and
     `guitar` with `chords.txt`.
 
-17. Once: `rm: remove 1 argument recursively?`. `-I` asks a single time for the whole job, and only when it removes more than
+17. Once, with the question `rm: remove 1 argument recursively?`. `-I` asks a single time for the whole job, and only when it removes more than
     three files or works recursively, which is gentler than `-i` and still catches a slip of the finger.
 
 18. ```

@@ -49,7 +49,7 @@ The first stop is Charlie's.
 So he escalates.
 
 > **Escalate now. A deleted share and a user account with powers it should not have is a security incident**  
-> Charlie calls Ernest, the company's CERT officer. Lesson 9.3: triage.
+> Charlie calls Ernest, the company's CERT officer. This is the triage of lesson 9.3.
 
 Then it gets worse.
 
@@ -60,7 +60,7 @@ Now Ernest decides what comes first.
 
 **Stop 2: Ernest decides what comes first**
 
-1. Keep the evidence: the logs, the account, the server as it is. Lesson 10.2.
+1. Keep the evidence, i.e. the logs, the account and the server as it is. Lesson 10.2.
 2. Lock Alice's account and change her password, from a clean machine.
 3. Restore the files from backup, into a test place first. Lesson 10.5.
 4. Tell the CEO. Paying, police and customers are his decisions.
@@ -68,7 +68,7 @@ Now Ernest decides what comes first.
 And the CEO is at home.
 
 > **The CEO wants to stay at the party. The decision still has to be his**  
-> Give him a short, clear summary: what happened, what is done, what he must decide, by when.
+> Give him a short, clear summary of what happened, what is done, and what he must decide by when.
 
 ## Outside help
 

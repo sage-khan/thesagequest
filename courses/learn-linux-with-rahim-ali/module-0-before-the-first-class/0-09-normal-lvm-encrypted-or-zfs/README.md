@@ -80,7 +80,7 @@ It can also freeze the state of your files in a moment. We call that a snapshot.
 1. It writes a checksum for all data, so it notices when something is damaged.
 2. It can freeze the state of your files in a moment. This is a snapshot.
 3. With one disk it finds the damage, but it has no second copy to repair it.
-4. It wants more memory: 4 GB or more is advised for daily work.
+4. It wants more memory, with 4 GB or more advised for daily work.
 5. It has its own commands, and fewer people can help you.
 
 It wants more memory, and it has its own commands. If something breaks at night, fewer people can help you. And please remember this sentence. A snapshot is not a backup. It lies on the same disk, and it dies with the disk.

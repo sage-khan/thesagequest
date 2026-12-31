@@ -66,9 +66,9 @@ Live copying has a price, and the guide states it. "It is still preferable not t
 On a running Linux server, the first commands are ones we already know.
 
 1. Start the notes, with the time in UTC.
-2. Who is logged in, and who was: who, last.
-3. What is running: ps.
-4. Who is talking to whom: ss.
+2. who and last show who is logged in, and who was.
+3. ps lists what is running.
+4. ss shows who is talking to whom.
 5. Then decide, with the owners, what to stop.
 
 ```

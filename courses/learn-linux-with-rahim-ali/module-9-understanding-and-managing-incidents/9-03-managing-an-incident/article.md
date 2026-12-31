@@ -94,7 +94,7 @@ Rahim added one of his own, who noticed first, a person or a system? The answer 
 
 Allow thirty minutes, in a virtual machine.
 
-1. Write the normal profile of your lab machine: uptime, load, top processes, listening ports (ss -ltn).
+1. Write the normal profile of your lab machine, with uptime, load, top processes and listening ports (ss -ltn).
 2. Take sha256sum of five files you care about, and keep the list off the machine.
 3. Find how long your system keeps auth.log, and in which file under /etc/logrotate.d that is set.
 4. Check that the clock is in step, and write the command you used in your notes.

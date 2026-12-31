@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md)
 This lesson takes file systems apart by hand. First, one word to get right.
 
 > **A file system records where each file is. It hands out space in clusters**  
-> A cluster is one or more sectors. Rahim kept repeating it: the sector belongs to the disk, the cluster to the file system.
+> A cluster is one or more sectors. Rahim kept repeating that the sector belongs to the disk, the cluster to the file system.
 
 A FAT32 file system has three parts.
 
@@ -17,13 +17,13 @@ A FAT32 file system has three parts.
 
 1. The reserved area, starting with the boot sector.
 2. Two copies of the file allocation table, the FAT.
-3. The data area: folders and files.
+3. The data area, which holds folders and files.
 
 Here is its boot sector, in the lab.
 
-![A jump, then mkfs.fat: the program that formatted it. 00 02: 512 bytes per sector. 01: one sector per cluster. 20 00: 32 reserved sectors. 02: two FATs. F8: a fixed disk. 29, then the serial number, the label EVIDENCE and the type FAT32.](images/fs-00-vbr.png)
+![A jump, then mkfs.fat, the program that formatted it. 00 02 means 512 bytes per sector, 01 one sector per cluster, and 20 00 gives 32 reserved sectors. 02 stands for two FATs, and F8 for a fixed disk. 29, then the serial number, the label EVIDENCE and the type FAT32.](images/fs-00-vbr.png)
 
-*A jump, then mkfs.fat: the program that formatted it. 00 02: 512 bytes per sector. 01: one sector per cluster. 20 00: 32 reserved sectors. 02: two FATs. F8: a fixed disk. 29, then the serial number, the label EVIDENCE and the type FAT32.*
+*A jump, then mkfs.fat, the program that formatted it. 00 02 means 512 bytes per sector, 01 one sector per cluster, and 20 00 gives 32 reserved sectors. 02 stands for two FATs, and F8 for a fixed disk. 29, then the serial number, the label EVIDENCE and the type FAT32.*
 
 These fields matter most.
 
@@ -42,11 +42,11 @@ These fields matter most.
 One of them can matter in a case.
 
 > **The serial number is written when the drive is formatted. It can help tie a USB stick to a case**  
-> Rahim's point. The label is less reliable: it is easy to change.
+> Rahim's point. The label is less reliable, since it is easy to change.
 
 Next comes the table that gives FAT its name.
 
-> **The FAT is a chain: each cluster of a file points to the next**  
+> **The FAT is a chain in which each cluster of a file points to the next**  
 > 0 means free. From 0x0FFFFFF8 up means the end of the file; FAT32 uses only 28 of the 32 bits.
 
 And files can be in pieces.
@@ -58,9 +58,9 @@ And files can be in pieces.
 
 Each file has an entry in its folder.
 
-![One directory entry, 32 bytes: NOTE.TXT, its times, its first cluster and its size.](images/fs-01-entry.png)
+![One directory entry of 32 bytes holds NOTE.TXT, its times, its first cluster and its size.](images/fs-01-entry.png)
 
-*One directory entry, 32 bytes: NOTE.TXT, its times, its first cluster and its size.*
+*One directory entry of 32 bytes holds NOTE.TXT, its times, its first cluster and its size.*
 
 Thirty-two bytes, laid out like this.
 
@@ -81,9 +81,9 @@ Now we delete the file.
 
 And look again.
 
-![After rm: E5 in place of the N. Everything else in the entry is still there. And the text of the file is still on the disk.](images/fs-02-deleted.png)
+![After rm, E5 stands in place of the N. Everything else in the entry is still there. And the text of the file is still on the disk.](images/fs-02-deleted.png)
 
-*After rm: E5 in place of the N. Everything else in the entry is still there. And the text of the file is still on the disk.*
+*After rm, E5 stands in place of the N. Everything else in the entry is still there. And the text of the file is still on the disk.*
 
 Rahim taught how to bring it back.
 
@@ -98,7 +98,7 @@ Rahim taught how to bring it back.
 One step needs care.
 
 > **The first letter is lost. Never present a guess as a fact**  
-> Rahim's warning: a wrong letter can change the meaning of a name, or bias the case.
+> Rahim warned that a wrong letter can change the meaning of a name, or bias the case.
 
 ## Slack
 
@@ -111,7 +111,7 @@ A small file still takes a whole block.
 The rest has a name.
 
 > **The space between the end of a file and the end of its cluster is slack**  
-> Rahim's point: on a used disk, slack can still hold pieces of an older file, until it is written over.
+> On a used disk, Rahim pointed out, slack can still hold pieces of an older file, until it is written over.
 
 ## A lost partition table
 
@@ -122,9 +122,9 @@ Now we lose the partition table.
 
 Wipe it.
 
-![Sector 0 overwritten with zeros: no partition table.](images/fs-04-wipe.png)
+![With sector 0 overwritten with zeros, there is no partition table.](images/fs-04-wipe.png)
 
-*Sector 0 overwritten with zeros: no partition table.*
+*With sector 0 overwritten with zeros, there is no partition table.*
 
 Find the file system.
 
@@ -140,9 +140,9 @@ Write the table again.
 
 And open it.
 
-![Mounted read-only: the file that was not deleted is back.](images/fs-07-back.png)
+![Mounted read-only, the file that was not deleted is back.](images/fs-07-back.png)
 
-*Mounted read-only: the file that was not deleted is back.*
+*Mounted read-only, the file that was not deleted is back.*
 
 With GPT, it is easier.
 
@@ -152,15 +152,15 @@ With GPT, it is easier.
 
 And the copy can repair the original.
 
-![fdisk reads the copy once more, then writes the table again. Listed again, with no warning: the first copy is repaired. On evidence, do this only on an image.](images/fs-09-gptfix.png)
+![fdisk reads the copy once more, then writes the table again. Listed again, with no warning, so the first copy is repaired. On evidence, do this only on an image.](images/fs-09-gptfix.png)
 
-*fdisk reads the copy once more, then writes the table again. Listed again, with no warning: the first copy is repaired. On evidence, do this only on an image.*
+*fdisk reads the copy once more, then writes the table again. Listed again, with no warning, so the first copy is repaired. On evidence, do this only on an image.*
 
 ## NTFS, ext4 and SSDs
 
 NTFS works differently.
 
-> **In NTFS everything is a file, even the list of all files: the master file table, $MFT**  
+> **In NTFS everything is a file, even the list of all files, which is the master file table, $MFT**  
 > Each record is usually 1,024 bytes and starts with FILE. A damaged record says BAAD.
 
 Here are its records.
@@ -176,9 +176,9 @@ And deleting leaves them for a while.
 
 The ext4 file system has its own signature, and keeps names too.
 
-![53 EF at byte 1080: ext4's signature, the first thing a recovery tool looks for. In angle brackets: note.txt, deleted, its name still in the folder.](images/fs-10-ext.png)
+![53 EF at byte 1080 is ext4's signature, the first thing a recovery tool looks for. In angle brackets stands note.txt, deleted, its name still in the folder.](images/fs-10-ext.png)
 
-*53 EF at byte 1080: ext4's signature, the first thing a recovery tool looks for. In angle brackets: note.txt, deleted, its name still in the folder.*
+*53 EF at byte 1080 is ext4's signature, the first thing a recovery tool looks for. In angle brackets stands note.txt, deleted, its name still in the folder.*
 
 SSDs change all of this.
 
@@ -187,9 +187,9 @@ SSDs change all of this.
 
 On Ubuntu, a systemd timer does that job.
 
-![Ubuntu trims its disks once a week: last on Monday, next on Monday.](images/fs-12-trim.png)
+![Ubuntu trims its disks once a week, last on Monday and next on Monday.](images/fs-12-trim.png)
 
-*Ubuntu trims its disks once a week: last on Monday, next on Monday.*
+*Ubuntu trims its disks once a week, last on Monday and next on Monday.*
 
 So this is what you can hope to find.
 

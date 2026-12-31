@@ -32,9 +32,9 @@ So the rule is simple.
 
 You have seen one of these already.
 
-![ip neigh shows the ARP cache: which addresses this machine spoke to lately. Switch off, and it is gone.](images/addr-07-neigh.png)
+![ip neigh shows the ARP cache, the addresses this machine spoke to lately. Switch off, and it is gone.](images/addr-07-neigh.png)
 
-*ip neigh shows the ARP cache: which addresses this machine spoke to lately. Switch off, and it is gone.*
+*ip neigh shows the ARP cache, the addresses this machine spoke to lately. Switch off, and it is gone.*
 
 ## Collection, step by step
 
@@ -54,11 +54,11 @@ He gave a procedure.
 One step surprises people.
 
 > **Why pull the plug and not shut down? A shutdown runs scripts, and an attacker may have changed them**  
-> RFC 3227: they can be set to destroy evidence. But the plug is pulled only after the memory is captured.
+> RFC 3227 warns that they can be set to destroy evidence. But the plug is pulled only after the memory is captured.
 
 And one needs an update.
 
-> **His step said: remove the laptop battery too. Many laptops today have one built in**  
+> **His step said to remove the laptop battery too. Many laptops today have one built in**  
 > If it cannot come out, write that down. The notes matter more than any single step.
 
 The same RFC lists what not to do.
@@ -67,13 +67,13 @@ The same RFC lists what not to do.
 
 1. Do not shut down before collection is done.
 2. Do not trust the programs on the machine. Bring your own, on protected media.
-3. Do not run tools that touch every file, such as tar: they change access times.
-4. Careful with the network cable: a disconnect can trigger a wipe.
+3. Do not run tools that touch every file, such as tar, because they change access times.
+4. Be careful with the network cable, as a disconnect can trigger a wipe.
 
 And reminds us of privacy.
 
 > **What you collect stays with those allowed to see it**  
-> RFC 3227: logs show how people behave, and disks hold personal files. Follow the rules of your company and your country.
+> RFC 3227 reminds us that logs show how people behave, and disks hold personal files. Follow the rules of your company and your country.
 
 ## The chain of custody
 
@@ -84,7 +84,7 @@ From the moment evidence is found, a record follows it.
 1. Where, when and by whom it was found and collected.
 2. Where, when and by whom it was handled or examined.
 3. Who held it, for how long, and how it was stored.
-4. Every handover: when, how, and the shipping number.
+4. Every handover is recorded with when, how, and the shipping number.
 
 Why so strict?
 

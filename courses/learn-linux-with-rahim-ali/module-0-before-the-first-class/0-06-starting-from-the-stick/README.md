@@ -106,7 +106,7 @@ Do these in your practice machine, not on a computer you depend on.
 
 1. Find the key for the boot menu of your computer. Often the first screen names it.
 2. Start from the stick, and choose Try Ubuntu.
-3. Test five things: Wi-Fi, sound, touchpad, camera, screen brightness.
+3. Test five things, namely Wi-Fi, sound, touchpad, camera and screen brightness.
 4. Restart without the stick. Is everything as before?
 
 ## Check yourself

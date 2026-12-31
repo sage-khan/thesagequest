@@ -6,14 +6,14 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 13](../README.md)
 
 ## The call
 
-This is the final case: press01. Meet the shop.
+This is the final case, press01. Meet the shop.
 
-> **Lantern Print House runs one server, press01: its order database, and logins for its designers**  
+> **Lantern Print House runs one server, press01, with its order database and logins for its designers**  
 > A made-up shop. Everything in this case was staged by us on the lab machine, and removed afterwards.
 
 And the call that started it.
 
-> **The owner calls: a process called kworker is busy on press01, and nobody started it**  
+> **The owner calls to say a process called kworker is busy on press01, and nobody started it**  
 > We are asked to find out what happened, and to write it up.
 
 We work in order.
@@ -22,7 +22,7 @@ We work in order.
 
 1. Memory and connections first, then the disk, lesson 10.2.
 2. Who logged in, and from where.
-3. What changed: accounts, programs, ways back in.
+3. What changed in accounts, programs and ways back in.
 4. What crossed the network, and what was read.
 5. A timeline, alternative explanations, then the report.
 
@@ -30,9 +30,9 @@ We work in order.
 
 Start with the logins. We read the log only from the time the trouble began, so older lines do not get in the way.
 
-![Only the log from the break-in on: twelve failed passwords for designer1, all from one address. A guess every few seconds: a program, not a person.](images/press-00-fails.png)
+![From the break-in on, the log shows twelve failed passwords for designer1, all from one address. A guess every few seconds means a program, not a person.](images/press-00-fails.png)
 
-*Only the log from the break-in on: twelve failed passwords for designer1, all from one address. A guess every few seconds: a program, not a person.*
+*From the break-in on, the log shows twelve failed passwords for designer1, all from one address. A guess every few seconds means a program, not a person.*
 
 Then we find the login that worked.
 
@@ -56,9 +56,9 @@ Check the accounts.
 
 Look for SUID files.
 
-![A new SUID file, hidden by its dot: a shell that runs as root for anyone.](images/press-04-suid.png)
+![A new SUID file, hidden by its dot, is a shell that runs as root for anyone.](images/press-04-suid.png)
 
-*A new SUID file, hidden by its dot: a shell that runs as root for anyone.*
+*A new SUID file, hidden by its dot, is a shell that runs as root for anyone.*
 
 Check the services.
 
@@ -80,9 +80,9 @@ Check the scheduled jobs.
 
 And then the SSH keys of each user.
 
-![A key added to designer1's account: a way in without the password.](images/press-08-key.png)
+![A key added to designer1's account gives a way in without the password.](images/press-08-key.png)
 
-*A key added to designer1's account: a way in without the password.*
+*A key added to designer1's account gives a way in without the password.*
 
 What was installed?
 
@@ -106,9 +106,9 @@ And look at the data they wanted.
 
 Now put it in order.
 
-![The story in order: the login, the script as root, the new account.](images/press-12-timeline.png)
+![In order, the story runs from the login to the script as root and the new account.](images/press-12-timeline.png)
 
-*The story in order: the login, the script as root, the new account.*
+*In order, the story runs from the login to the script as root and the new account.*
 
 Here is the story.
 

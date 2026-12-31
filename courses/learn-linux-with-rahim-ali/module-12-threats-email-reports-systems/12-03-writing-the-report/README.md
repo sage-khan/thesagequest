@@ -8,7 +8,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md)
 
 This lesson is about writing the report. Rahim compared a response team to a fire brigade.
 
-> **A response team works like a fire brigade: trained before, taking notes during, finding the cause after**  
+> **Like a fire brigade, a response team trains before, takes notes during and finds the cause after**  
 > Rahim's comparison. The cause found afterwards is what IT uses to close the gap.
 
 And he had one rule above the rest.
@@ -78,7 +78,7 @@ That is why there are three reports.
 The executive summary comes first.
 
 > **The executive summary is one page, written last and read first**  
-> Rahim: where notice to a regulator is required, say whether it was needed, and how many records were exposed.
+> Where notice to a regulator is required, Rahim had the report say whether it was needed, and how many records were exposed.
 
 The incident report carries a timeline.
 

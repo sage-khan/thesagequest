@@ -39,26 +39,26 @@ Three commands build the timeline.
 
 Now a practice disk.
 
-> **On a practice disk: a report, a note backdated to 2020, and a plan that was deleted**  
+> **A practice disk holds a report, a note backdated to 2020, and a plan that was deleted**  
 > An ext4 file system made with room in each inode for the birth time.
 
 List the names.
 
-![fls reads the names straight from the image. A star marks a deleted file. Here its name is gone, so fls lists it as an orphan, by its inode: 16.](images/tsk-00-fls.png)
+![fls reads the names straight from the image. A star marks a deleted file. Here its name is gone, so fls lists it as an orphan, by its inode, 16.](images/tsk-00-fls.png)
 
-*fls reads the names straight from the image. A star marks a deleted file. Here its name is gone, so fls lists it as an orphan, by its inode: 16.*
+*fls reads the names straight from the image. A star marks a deleted file. Here its name is gone, so fls lists it as an orphan, by its inode, 16.*
 
 Only the deleted ones.
 
-![With -d, only the deleted entries: our plan, known now by its inode number.](images/tsk-01-deleted.png)
+![With -d it lists only the deleted entries, i.e. our plan, known now by its inode number.](images/tsk-01-deleted.png)
 
-*With -d, only the deleted entries: our plan, known now by its inode number.*
+*With -d it lists only the deleted entries, i.e. our plan, known now by its inode number.*
 
 Write the body file.
 
-![The body file: one line per file, times as numbers.](images/tsk-02-body.png)
+![The body file has one line per file, with times as numbers.](images/tsk-02-body.png)
 
-*The body file: one line per file, times as numbers.*
+*The body file has one line per file, with times as numbers.*
 
 Then we sort it into a timeline.
 

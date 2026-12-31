@@ -11,7 +11,7 @@ This is the assessment. Here is how it works.
 > **Pause on each question and pick your answer before it is shown**  
 > Rahim gave his class an assessment like this. Every answer names the lesson to go back to.
 
-> **Twelve or more: you are ready for a real case. Fewer: the answers point you to the lessons**  
+> **With twelve or more, you are ready for a real case. With fewer, the answers point you to the lessons**  
 > Then do the final case again, lesson 13.4, without looking at the steps.
 
 Now count your answers. That is the course. Linux, from the first command to a full investigation.
@@ -97,7 +97,7 @@ Now count your answers. That is the course. Linux, from the first command to a f
    - a time server
    - nothing
 
-   <details><summary>Answer</summary>a beacon to an attacker's server. Check it, though: some normal programs poll too. Lesson 11.2.</details>
+   <details><summary>Answer</summary>a beacon to an attacker's server. Check it, though, since some normal programs poll too. Lesson 11.2.</details>
 
 10. Which is not a job of a SIEM?
 

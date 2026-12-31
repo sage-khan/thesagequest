@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md)
 This lesson is about identifying threats. Start with what intelligence means.
 
 > **Threat intelligence is information you can act on**  
-> Rahim's test: it rests on evidence, it fits your situation, and it leads to a decision. A list of bad addresses nobody uses is only data.
+> Rahim's test asks whether it rests on evidence, fits your situation, and leads to a decision. A list of bad addresses nobody uses is only data.
 
 Then who attacks, and why.
 
@@ -24,7 +24,7 @@ Then who attacks, and why.
 
 One kind of attacker has its own name.
 
-> **Advanced, persistent, a threat: skilled attackers who keep at one target for months**  
+> **Advanced, persistent, a threat, i.e. skilled attackers who keep at one target for months**  
 > APT. Patience is what sets them apart; they will skip easy targets to reach the one they want.
 
 What they leave behind comes in three kinds.
@@ -95,9 +95,9 @@ Now a sweep on the lab machine.
 
 Here are the indicators.
 
-![Our indicators: a hash, an address and a file name.](images/ioc-00-iocs.png)
+![Our indicators are a hash, an address and a file name.](images/ioc-00-iocs.png)
 
-*Our indicators: a hash, an address and a file name.*
+*Our indicators are a hash, an address and a file name.*
 
 Sweep by hash.
 

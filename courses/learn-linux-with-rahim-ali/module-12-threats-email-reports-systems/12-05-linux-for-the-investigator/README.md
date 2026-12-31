@@ -13,7 +13,7 @@ This lesson is about Linux, for the investigator. None of it is new.
 
 First, the order of work.
 
-> **Collect what disappears first: memory, connections, processes. Then the disk**  
+> **Collect what disappears first, such as memory, connections and processes. Then the disk**  
 > Rahim's order, lesson 10.2. A reboot loses the first three.
 
 Who was on the machine.
@@ -77,7 +77,7 @@ And the files themselves.
 Whatever you run, keep the output.
 
 > **Run every command on a copy where you can, and save each output with its hash**  
-> Lesson 12.3: the report is built from those files.
+> In lesson 12.3, the report is built from those files.
 
 Every lesson so far was also a lesson in where to look. Next, imaging a disk on Linux.
 

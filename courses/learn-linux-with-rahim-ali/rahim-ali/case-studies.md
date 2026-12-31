@@ -4,7 +4,7 @@ Part of [Learn Linux with Rahim Ali](../README.md).
 
 These are the tasks Rahim Ali set us in his class in Karachi, in his own words. I corrected the typing and the numbering and changed
 nothing else, except where his text held an address, a user name or a password of his lab. Those places are marked
-*[in your lab: ...]*, and you choose your own. Under each task I name the lessons it needs, checked against what those lessons
+*[in your lab, ...]*, and you choose your own. Under each task I name the lessons it needs, checked against what those lessons
 actually teach, so take them first. Where his task needed a second computer, the note under it says how to do it on your one
 practice machine.
 
@@ -22,7 +22,7 @@ class, and they are the best test of whether the lessons stuck.
    table:
    1. ID (auto increment, primary key)
    2. Date and time
-5. Create a backup server of the database on the instructor's PC *[in your lab: a second server on your own machine, with an
+5. Create a backup server of the database on the instructor's PC *[in your lab, a second server on your own machine, with an
    address, user and password you choose]*.
 
 In class most of us first made the column a `DATE`, and every row then showed the same day with no time, which is why the task says
@@ -57,7 +57,7 @@ Create a cron program that
 6. does this via sshfs or scp,
 7. after completion disconnects from my system.
 
-*[in your lab: the remote machine can be a second user on your own practice machine, reached as that user over SSH at
+*[in your lab, the remote machine can be a second user on your own practice machine, reached as that user over SSH at
 `localhost`.]* Cron runs with no one at the keyboard, so it cannot type a password. That is why lesson 5.6 comes before this one,
 so that you can give the job an SSH key of its own. A date and time in the name of each zip, as in `date +%F-%H%M%S`, keeps one copy from
 overwriting the next.
@@ -97,7 +97,7 @@ machine, open it from the host through the address of the virtual machine.
 1. Install a web server that is suitable for Nextcloud.
 2. Install and configure Nextcloud on a separate virtual machine that can be accessed over the network.
 
-*[in your lab: Nextcloud needs a database password; choose your own and keep it out of anything you share. These notes write it as
+*[in your lab, Nextcloud needs a database password; choose your own and keep it out of anything you share. These notes write it as
 YOUR_PASSWORD.]* Lesson 4.1 makes the separate virtual machine, lessons 7.1 and 7.4 give it a database and a web server, and lesson
 7.5 is where Nextcloud comes up.
 

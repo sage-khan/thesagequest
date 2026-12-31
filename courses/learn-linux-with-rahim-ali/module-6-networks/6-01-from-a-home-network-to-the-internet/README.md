@@ -89,7 +89,7 @@ Do these in your practice machine, not on a computer you depend on.
 1. Find your address, your router and your own LAN with ip -br addr and ip route.
 2. Check whether your address is in one of the three private blocks.
 3. In a virtual machine, make a VLAN interface with id 10, look at it, then delete it.
-4. Draw your own home network: devices, router, ISP.
+4. Draw your own home network with its devices, router and ISP.
 
 ## Check yourself
 
