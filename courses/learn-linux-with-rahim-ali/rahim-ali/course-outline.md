@@ -2,46 +2,12 @@
 
 Course designed by **Rahim Ali**. Part of [Learn Linux with Rahim Ali](../README.md); typing mistakes corrected, and the registration and contact details of the class left out.
 
-
-Linux is a more dependable and secure operating system than other operating systems (OS). Its source code is available to everyone. As a result, anti-virus software will not be required to safeguard your computer from malware and viruses. It's safe since it's open-source, which means you can look at the source code. As a result, defects in the Linux OS will be fixed more quickly than faults in other operating systems.
-
-Windows collects data from its users at all times. Almost all of it. Even if they provide you with the option to see diagnostic data, many people believe it is only a ruse. 
-
-If you're tech-savvy enough, you can actually view everything that is transmitted from your machine when using Linux. Even if you aren't, there are tens of thousands of eyes scanning the source code for faults that might expose the system to any vulnerability.
-
-Supercomputers, game consoles, smart TVs, smart watches, automobile infotainment systems, flight entertainment systems, self-driving cars, nuclear submarines, and many more devices can all run Linux. For data transfer from satellites and telescopes, NASA largely relies on Linux.
+His outline opened with a few general paragraphs on why Linux is worth learning and a list of the course's main features. They are left out here, and [lesson 1.1](../module-1-meeting-linux/1-01-what-linux-is/) covers the same ground with its sources.
 
 ## This Course
 
 Is designed to teach you Linux so you can use the operating system as your personal machine, or as a professional developer or as a cyber security expert doing various analysis. From personal use, to program development, to building IoT based solutions to conducting cyber security testing, in this program you will get hands on knowledge to understand the use of this operating system to achieve all your goals. 
 
-## Key Features of this program
-
-In in this program you will learn
-
-1. You'll swiftly advance to the Linux filesystem structure and learn a range of basic Linux commands after starting with the history of Linux.
-
-2. How to get the most out of Linux's rich documentation and help tools
-
-3. Course educates you how to manage users and groups, as well as how to install and administer applications on Linux systems.
-
-4. How to communicate with Linux processes and diagnose network issues
-5. Learning to use the command line, which is the most versatile and powerful means of processing data and automating different day-to-day operations.
-6. You'll also learn how to put these programmes together using redirection and pipelines to tackle complicated issues.
-7. How to write bash scripts and using Cron jobs to automate administrative chores.
-
-8. Create your own Linux commands and research different disc management methods.
-9. You'll learn how to install and remove Linux distributions, as well as how to use different package managers.
-10. Using the command-line interface (CLI) to manipulate files and processes, as well as creating, monitoring, terminating, restarting, and changing processes.
-11. Learn how to establish, edit, and remove user accounts and groups, as well as how to automate operations, by working with display managers.
-12. You'll learn about several Internet Protocols as well as network configuration, security administration, Shell scripting, and SQL administration.
-13. Deployment of Live Ubuntu Server with implementation of above concepts in a practical working environment. 
-14. Setting up the Ubuntu server as a web and a database server 
-15. Automation of Server configuration
-16. Building virtualization, containers and orchestration 
-17. Setting up your server in the cloud environment with automation
-18. Securing and preventing disasters on your server
-19. Troubleshooting Ubuntu Servers in live environment. 
 
 ## Requirement for Registration
 
@@ -75,7 +41,7 @@ The overall program is divided into eight weeks and following will be the weekly
 4. Manipulation and file management
 5. Understanding the Manuals and Documentation
 6. Management of Users and Administration
-7. Package management and installation are two of the most important aspects of the package management process.
+7. Package management and installation
 8. Networking and network configuration troubleshooting
 
 ### Week Two- Getting deeper with the Command Line

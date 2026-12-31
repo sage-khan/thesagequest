@@ -10,8 +10,7 @@ course grew out of them.
 To make them useful to you I did three things. Every address, password, user name and machine name of our lab is replaced by a
 placeholder that you set yourself, written in capitals such as `REMOTE_USER`, `REMOTE_HOST` and `YOUR_PASSWORD`. Where I had pasted a
 paragraph from a web page, I wrote the point again in my own words. And where my notes were wrong, because I misheard something,
-because I typed too fast or because things have changed since 2022, a line marked **Today** puts it right. Rahim never minded being
-corrected by a manual, and he would not have wanted his students to learn a mistake from my typing.
+because I typed too fast or because things have changed since 2022, a paragraph set in from the margin, as a quotation, puts it right.
 
 The placeholders, set once in your terminal if you like:
 
@@ -29,9 +28,9 @@ lslogins
 `lslogins` lists every account on the system, with its number, and shows which ones are logged in. Every service runs as some
 user, either your own or one made just for it. Number 0 is always root, and root is there from the moment the system starts.
 
-**Today:** my notes said no system has more than 65,000 users. That was the old 16-bit limit. User numbers are 32-bit now, so the
-limit is about four billion, and a directory service such as LDAP is used when many machines share accounts, not because of a limit.
-On Ubuntu, numbers 1 to 999 are for system accounts and the first person you create gets 1000.
+> My notes said no system has more than 65,000 users. That was the old 16-bit limit. User numbers are 32-bit now, so the
+> limit is about four billion, and a directory service such as LDAP is used when many machines share accounts, not because of a limit.
+> On Ubuntu, numbers 1 to 999 are for system accounts and the first person you create gets 1000.
 
 ## Disks are block devices
 
@@ -60,8 +59,9 @@ many times, which is not to switch off a machine you are investigating before yo
 
 `/var` holds logs, caches and other files that change while the system runs.
 
-**Today:** my notes said that if you delete `/var` it is made again on reboot. It is not; deleting it breaks the system. And `tmpfs`,
-the file system that lives in memory, is mounted on folders such as `/run` and `/dev/shm`, not inside `/var`.
+> My notes said that if you delete `/var` it is made again on reboot. It is not; deleting it breaks the system. And `tmpfs`,
+> the file system that lives in memory, is mounted on folders such as `/run` and `/dev/shm`. `/var` itself is on the disk; only
+> `/var/run` and `/var/lock` are links into `/run`, which is why what they hold is gone after a restart.
 
 In editors and in manuals `^` stands for the Ctrl key, so `^X` in nano means Ctrl+X.
 
@@ -77,7 +77,7 @@ vi opens a file in its command mode, where the keys are commands, not text. Pres
 to go back to command mode. In command mode `:q` quits, `:wq` writes the file and then quits, and `:q!` quits without saving. If vi
 answers "no previous regular expression", you typed a `/` or a command in the wrong mode; press Escape and try again.
 
-**Today:** `:qw` is not a shortcut for anything useful, and `:x` does the same as `:wq`. gvim is vim in its own window.
+> In vi, `:qw` is not a shortcut for anything useful, and `:x` does the same as `:wq`. gvim is vim in its own window.
 
 `touch` makes an empty file, never a folder.
 
@@ -91,8 +91,8 @@ rm ~/R.txt
 rm -r ~/Documents/old   # a folder and everything in it
 ```
 
-**Today:** my notes said there is no command for renaming. `mv` is the usual way, and there is also a `rename` command for many files
-at once. And `rm *.*` removes only the names that contain a dot, not everything in the folder.
+> My notes said there is no command for renaming. `mv` is the usual way, and there is also a `rename` command for many files
+> at once. And `rm *.*` removes only the names that contain a dot, not everything in the folder.
 
 Every file type has a signature in its first bytes, its magic number, whatever its name says. `file` reads it:
 
@@ -126,7 +126,7 @@ Each line has seven fields, namely user name, `x`, user number, group number, co
 password hash is kept in `/etc/shadow`, which only root may read. The prompt `username@hostname:folder $` tells you the same things
 about yourself.
 
-**Today:** my notes said the hash is MD5 by default. Ubuntu uses yescrypt now; its hashes in `/etc/shadow` begin with `$y$`.
+> My notes said the hash is MD5 by default. Ubuntu uses yescrypt now; its hashes in `/etc/shadow` begin with `$y$`.
 
 The user name is what identifies you to people; the number is what the system uses, and it can be changed:
 
@@ -198,10 +198,10 @@ chmod 750 Videos
 Each digit is read 4, write 2, execute 1, added up, and the three digits are for the owner, the group and everyone else, in that
 order. So 7 is rwx, 6 rw-, 5 r-x, 4 r--, 3 -wx, 2 -w-, 1 --x and 0 nothing.
 
-**Today:** I wrote that 3 means rx; it is write and execute. I also wrote that 741 and 761 are the best rights to set. They are not:
-execute without read is useless for a script, and write for the group is rarely what you want. Use 644 for files, 755 for folders
-and programs, and 600 or 700 for private ones, as lesson 2.8 explains. And the digits are not "executed" one after another; each
-simply belongs to one class of user.
+> I wrote that 3 means rx; it is write and execute. I also wrote that 741 and 761 are the best rights to set. They are not:
+> execute without read is useless for a script, and write for the group is rarely what you want. Use 644 for files, 755 for folders
+> and programs, and 600 or 700 for private ones, as lesson 2.8 explains. And the digits are not "executed" one after another; each
+> simply belongs to one class of user.
 
 ## Output into files
 
@@ -227,8 +227,8 @@ which cmatrix
 sudo dpkg -i some-package.deb
 ```
 
-**Today:** I wrote that Fedora uses rpm as its package manager. rpm is the package format and the low-level tool; the manager is
-`dnf`. A `.deb` is an archive, not a program you run. And `cmatrix` lands in `/usr/bin`, which `/bin` points to on Ubuntu.
+> I wrote that Fedora uses rpm as its package manager. rpm is the package format and the low-level tool; the manager is
+> `dnf`. A `.deb` is an archive, not a program you run. And `cmatrix` lands in `/usr/bin`, which `/bin` points to on Ubuntu.
 
 ## Variables, quotes and sums
 
@@ -279,8 +279,8 @@ echo ${list[@]}          # all of them
 echo $(( list[1] + list[2] + list[3] ))   # 9
 ```
 
-**Today:** my notes wrote the list with curly brackets and said `echo ${list}` prints 1234. An array is made with round brackets,
-and `${list}` without an index gives only the first value, 1. And 2 + 3 + 4 is 9, not 6.
+> My notes wrote the list with curly brackets and said `echo ${list}` prints 1234. An array is made with round brackets,
+> and `${list}` without an index gives only the first value, 1. And 2 + 3 + 4 is 9, not 6.
 
 ## Braces and eval
 
@@ -326,8 +326,8 @@ B=photo.jpg
 
 Inside `[[ ]]` the right side can be a pattern without quotes, with `*` for anything and `?` for one character.
 
-**Today:** I had written that `-n` is true when the string is empty and that `>` means less than. `-n` is true when it is not empty,
-and `<` is less than.
+> I had written that `-n` is true when the string is empty and that `>` means less than. `-n` is true when it is not empty,
+> and `<` is less than.
 
 ```bash
 if [[ condition ]]; then
@@ -399,8 +399,8 @@ KVM runs virtual machines with the help of the kernel and the processor, so they
 analysis too. Containers such as Docker share the kernel of the host and only keep processes apart, which suits server
 applications. VirtualBox is a hypervisor that runs as a program on top of your system.
 
-**Today:** my notes called VirtualBox a "file level" VM and containers "process level" VMs. A container is not a virtual machine at
-all, since it has no kernel of its own, and VirtualBox also uses the processor's virtualisation features. Lesson 4.1 compares them.
+> My notes called VirtualBox a "file level" VM and containers "process level" VMs. A container is not a virtual machine at
+> all, since it has no kernel of its own, and VirtualBox also uses the processor's virtualisation features. Lesson 4.1 compares them.
 
 ## What the hardware commands read
 
@@ -424,9 +424,9 @@ dd if=/dev/zero of=zeros.img bs=1M count=100
 `dd` reads from `if` and writes to `of`. `/dev/zero` gives an endless stream of zero bytes, and `/dev/null` swallows whatever is
 written to it.
 
-**Today:** I wrote that `/dev/null` gives one zero and that 1M is a block size of count 1024. Reading `/dev/null` gives nothing at all.
-`bs=1M` makes each block one mebibyte, and `count` is how many blocks to copy; without `count`, `dd` goes on until the input ends or
-the target is full.
+> I wrote that `/dev/null` gives one zero and that 1M is a block size of count 1024. Reading `/dev/null` gives nothing at all.
+> `bs=1M` makes each block one mebibyte, and `count` is how many blocks to copy; without `count`, `dd` goes on until the input ends or
+> the target is full.
 
 A device asks for the processor's attention with an interrupt. The kernel handles it quickly in a short handler and leaves the
 slower work for later. `cat /proc/interrupts` shows which device uses which interrupt and on which processor core.
@@ -469,10 +469,10 @@ shows the tree that results. A daemon is a program that runs in the background; 
 prints the kernel's messages since it started. `grub.cfg` is generated from the scripts in `/etc/grub.d` and from
 `/etc/default/grub`, so you change those and run `sudo update-grub`, never `grub.cfg` itself.
 
-**Today:** my notes said the kernel comes in two pieces, `initrd` and `vmlinuz`, and that initrd loads first. `vmlinuz` is the kernel
-itself, compressed (the z), and the boot loader loads both; the kernel starts first and unpacks the initial RAM file system
-(initramfs), which holds the drivers needed to reach the real root file system. On Ubuntu the service is `ssh`, and `sshd` is its
-alias. I also wrote a size for systemd's code that I cannot confirm, so it is left out.
+> My notes said the kernel comes in two pieces, `initrd` and `vmlinuz`, and that initrd loads first. `vmlinuz` is the kernel
+> itself, compressed (the z), and the boot loader loads both; the kernel starts first and unpacks the initial RAM file system
+> (initramfs), which holds the drivers needed to reach the real root file system. On Ubuntu the service is `ssh`, and `sshd` is its
+> alias. I also wrote a size for systemd's code that I cannot confirm, so it is left out.
 
 ```bash
 ln -s /var/log/syslog ~/syslog-link
@@ -490,9 +490,9 @@ on a small FAT partition, the EFI system partition, reads GPT partition tables o
 offers Secure Boot, which starts only boot loaders signed with a trusted key. Many UEFI machines can still pretend to be a BIOS, a
 mode called legacy or CSM, and Intel planned to drop it from its platforms from 2020.
 
-**Today:** I had written that UEFI runs at 256 bits and that GPT requires BIOS. UEFI firmware runs in 32-bit or 64-bit mode, and GPT is
-the partition table that UEFI expects. Secure Boot does not only accept Windows and Ubuntu, since many distributions boot under it through
-a small boot loader called shim, signed by Microsoft. Lesson 0.6 has the rest.
+> I had written that UEFI runs at 256 bits and that GPT requires BIOS. UEFI firmware runs in 32-bit or 64-bit mode, and GPT is
+> the partition table that UEFI expects. Secure Boot does not only accept Windows and Ubuntu, since many distributions boot under it through
+> a small boot loader called shim, signed by Microsoft. Lesson 0.6 has the rest.
 
 ## Remaking a USB drive
 
@@ -515,10 +515,12 @@ Inside `fdisk`, `m` shows the help and `q` quits without saving. `n` makes a par
 sector is 2048 by default (sectors, not bytes, so 1 MiB in), and for the last sector you can type a size such as `+16G`. `t` changes
 the type and `L` lists the types with their codes; `a` marks a partition bootable; `w` writes everything to the disk.
 
-**Today:** I wrote that `hda` and `hdb` are hard disks and `sda` USB drives. `hd` names belonged to the old IDE disks. Today SATA, SCSI
-and USB disks are all `sd`, and NVMe drives are `nvme0n1`. The type code `07` is for NTFS and exFAT; FAT32 is `0c`. And `vfat` is not
-the same as exFAT, because `mkfs.vfat` makes FAT32 and `mkfs.exfat` makes exFAT. Writing zeros once is fine for reusing a stick, but it does
-not reliably erase flash memory, so it is not a secure wipe (lesson 10.5).
+> I wrote that `hda` and `hdb` are hard disks and `sda` USB drives. `hd` names belonged to the old IDE disks. Today SATA, SCSI
+> and USB disks are all `sd`, and NVMe drives are `nvme0n1`. On a disk with the old MBR (dos) partition table, the type code `7` is
+> for NTFS and exFAT, and FAT32 is `b`, or `c` in the form used on larger disks; on a GPT disk all three are "Microsoft basic data".
+> And `vfat` is not the same as exFAT. `mkfs.vfat` makes a FAT file system and picks FAT12, FAT16 or FAT32 to fit the size (FAT32 on
+> any stick of a few gigabytes, or always with `-F 32`), while `mkfs.exfat`, from the exfatprogs package, makes exFAT. Writing zeros once is fine for reusing a stick, but it does
+> not reliably erase flash memory, so it is not a secure wipe (lesson 10.5).
 
 Partitions, not whole drives, are mounted on folders, usually under `/media` or `/mnt`:
 
@@ -559,8 +561,8 @@ Xorg, the X11 server, draws the screen for programs that connect to it as client
 in which the desktop's own compositor draws the screen, without a separate X server, and XWayland runs the old X programs inside it.
 `$XDG_SESSION_TYPE` tells you whether you are on `x11`, `wayland` or a text console (`tty`).
 
-**Today:** my notes had memory figures for each display manager and said Wayland needs 20 percent more resources. I cannot back those
-numbers, so they are out. GNOME and KDE both default to Wayland now.
+> My notes had memory figures for each display manager and said Wayland needs 20 percent more resources. I cannot back those
+> numbers, so they are out. GNOME and KDE both default to Wayland now.
 
 If a machine starts in text mode and you want the desktop:
 
@@ -595,10 +597,10 @@ echo "deb [signed-by=/etc/apt/keyrings/dbeaver.gpg] https://dbeaver.io/debs/dbea
 sudo apt update && sudo apt install dbeaver-ce
 ```
 
-**Today:** in class we used `apt-key add`, and later my notes moved the keys to `/etc/apt/trusted.gpg.d/`. `apt-key` is gone, and a key
-in `trusted.gpg.d` is trusted for every repository. The way above ties the key to its own repository. A PPA (`add-apt-repository
-ppa:...`) is a repository on Launchpad and does the same in one step. The components on Ubuntu are main, restricted, universe and
-multiverse; main, contrib, non-free and non-free-firmware are Debian's. Lesson 5.3 goes through all of it.
+> In class we used `apt-key add`, and later my notes moved the keys to `/etc/apt/trusted.gpg.d/`. `apt-key` is gone, and a key
+> in `trusted.gpg.d` is trusted for every repository. The way above ties the key to its own repository. A PPA (`add-apt-repository
+> ppa:...`) is a repository on Launchpad and does the same in one step. The components on Ubuntu are main, restricted, universe and
+> multiverse; main, contrib, non-free and non-free-firmware are Debian's. Lesson 5.3 goes through all of it.
 
 Rahim's view on distributions: AlmaLinux, Rocky and Ubuntu Server for servers; Arch for a personal machine rather than a server.
 Fedora and RHEL come from Red Hat, and CentOS did until it ended. SUSE has its own enterprise system and the free openSUSE. Ubuntu is
@@ -647,7 +649,7 @@ md5sum file.txt
 sha256sum file.txt
 ```
 
-**Today:** MD5 and SHA-1 are broken for security purposes; use SHA-256 or SHA-512 when it matters (lesson 0.2).
+> MD5 and SHA-1 are broken for security purposes; use SHA-256 or SHA-512 when it matters (lesson 0.2).
 
 ```bash
 ssh-keygen -t ed25519
@@ -710,8 +712,8 @@ fusermount -u "$mnt"
 
 It needs the SSH key from above, because cron cannot type a password.
 
-**Today:** my first version used `%h-%m-%s` in the date, which gives the month's short name, the month number and the seconds since
-1970, so the name changed but meant nothing. `%F-%H%M%S` gives date, hour, minute and second.
+> My first version used `%h-%m-%s` in the date, which gives the month's short name, the month number and the seconds since
+> 1970, so the name changed but meant nothing. `%F-%H%M%S` gives date, hour, minute and second.
 
 ## Disks at start-up
 
@@ -732,7 +734,7 @@ An `sshfs` folder can be mounted at start as well, once the key is in place:
 REMOTE_USER@REMOTE_HOST:/home/REMOTE_USER  /home/YOUR_USER/Documents/remote  fuse.sshfs  noauto,x-systemd.automount,_netdev,IdentityFile=/home/YOUR_USER/.ssh/id_ed25519  0  0
 ```
 
-**Today:** I wrote "first initramfs, then the kernel"; the kernel comes first, as above. The type is `fuse.sshfs`.
+> I wrote "first initramfs, then the kernel"; the kernel comes first, as above. The type is `fuse.sshfs`.
 
 Network interface names describe where the card sits. `en` is Ethernet and `wl` Wi-Fi, `p0` is PCI bus 0, `s29` slot 29, and `u1u1` a
 chain of USB ports, so `enp0s29u1u1` is a USB network adapter. My notes had read it as "port 0, serial, on bus 20".
@@ -786,9 +788,9 @@ ALTER TABLE cron AUTO_INCREMENT = 1;
 mariadb -e "INSERT INTO mydb.cron (Date) VALUES (NOW());"
 ```
 
-**Today:** in class the password went on the command line, as `-p` followed by it, where other users can read it. Put it in
-`~/.my.cnf` with mode 600 instead, and the command needs no password at all, as lesson 7.2 shows. Our column was `DATE`, which loses
-the time; it should be `DATETIME`.
+> In class the password went on the command line, as `-p` followed by it, where other users can read it. Put it in
+> `~/.my.cnf` with mode 600 instead, and the command needs no password at all, as lesson 7.2 shows. Our column was `DATE`, which loses
+> the time; it should be `DATETIME`.
 
 ```bash
 mariadb-dump mydb > mydb.sql
@@ -820,7 +822,7 @@ ls -lah /var/www
 
 `-R` changes a folder and everything inside it.
 
-**Today:** I noted 755 for everything during deployment. Folders 755 and files 644 is the usual choice:
+> I noted 755 for everything during deployment. Folders 755 and files 644 is the usual choice:
 
 ```bash
 sudo find /var/www/example.test -type d -exec chmod 755 {} +
@@ -838,9 +840,9 @@ edition. Rahim told us to make accounts on GitHub and on a cloud provider for th
 `host_key_checking = False` on real servers, because that switches off the check that you are talking to the right machine. The
 manual is at https://docs.ansible.com.
 
-**Today:** I wrote that Ansible is made by Red Hat; it was started by Michael DeHaan in 2012, and Red Hat bought the company behind
-it in 2015. "MASS" in my notes is Canonical's MAAS, Metal as a Service, which installs systems on bare servers rather than
-configuring them.
+> I wrote that Ansible is made by Red Hat; it was started by Michael DeHaan in 2012, and Red Hat bought the company behind
+> it in 2015. "MASS" in my notes is Canonical's MAAS, Metal as a Service, which installs systems on bare servers rather than
+> configuring them.
 
 ## A bridge for virtual machines
 
@@ -901,8 +903,8 @@ In virt-manager, set the network source of each virtual machine to `br0`. Now th
 can reach each other and any machine on the network. A connection is deleted by name with `nmcli connection delete NAME`. Lesson
 6.4 does all of this on our practice machine.
 
-**Today:** a bridge does not work over most Wi-Fi cards, only over a wired card. Use `netplan try` before `netplan apply` on any
-machine you cannot reach by hand.
+> A bridge does not work over most Wi-Fi cards, only over a wired card. Use `netplan try` before `netplan apply` on any
+> machine you cannot reach by hand.
 
 ## wget, curl and REST
 
@@ -919,7 +921,7 @@ stands alone, and the server keeps nothing between them unless something is sent
 change only when the browser asks for it again. A REST API uses that statelessness on purpose; every request carries all it needs,
 including its token. On Apache, `index.html` is served first because it is the default page of the document root.
 
-**Today:** my notes called curl and wget stateless protocols. They are tools that speak HTTP and other protocols.
+> My notes called curl and wget stateless protocols. They are tools that speak HTTP and other protocols.
 
 ## Cockpit
 
@@ -1049,9 +1051,9 @@ lxc launch ubuntu:24.04 mycontainer
 lxc exec mycontainer -- bash
 ```
 
-**Today:** we first installed Docker from Docker's own repository with `apt-key`, and also piped `curl -sSL get.docker.com` into a
-shell. Ubuntu's own `docker.io` package is enough for learning, and piping a script from the internet straight into a shell runs it
-before you have read it. Compose is now `docker compose`, a plugin, rather than `docker-compose`.
+> We first installed Docker from Docker's own repository with `apt-key`, and also piped `curl -sSL get.docker.com` into a
+> shell. Ubuntu's own `docker.io` package is enough for learning, and piping a script from the internet straight into a shell runs it
+> before you have read it. Compose is now `docker compose`, a plugin, rather than `docker-compose`.
 
 ## Kubernetes
 
@@ -1083,7 +1085,7 @@ sudo kubeadm join CONTROL_PLANE_IP:6443 --token YOUR_TOKEN --discovery-token-ca-
 
 The token and hash are a password into your cluster; never share them. Lesson 8.4 builds the cluster step by step.
 
-**Today:** I wrote that sudo is built into systemd and is a kernel process. sudo is a separate program that runs with root's rights;
-Ubuntu 26.04 uses a rewrite of it called sudo-rs. Kubernetes has supported swap in a limited way since version 1.28, but `kubeadm`
-still expects it off unless you configure otherwise. The repository Rahim used, on packages.cloud.google.com, was closed in 2024;
-the packages are on pkgs.k8s.io now.
+> I wrote that sudo is built into systemd and is a kernel process. sudo is a separate program that runs with root's rights;
+> Ubuntu 26.04 uses a rewrite of it called sudo-rs. Kubernetes has supported swap in a limited way since version 1.28, but `kubeadm`
+> still expects it off unless you configure otherwise. The repository Rahim used, on packages.cloud.google.com, was closed in 2024;
+> the packages are on pkgs.k8s.io now.

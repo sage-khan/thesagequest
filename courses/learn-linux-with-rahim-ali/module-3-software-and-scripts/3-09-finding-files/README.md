@@ -69,9 +69,9 @@ find . -name '*.zip'
 Three, including the one inside notes. Without quotes it can be worse. With one zip in the folder there is no error, just a wrong answer.
 
 ```bash
-cd finds/notes
+cd ~/finds/notes
 find ~/finds -name *.zip
-cd ..
+cd ~/finds
 ```
 
 Only c dot zip. His slides also search slash var slash log slash star dot log. That is the same mistake. The shell lists one folder, and find never looks deeper.

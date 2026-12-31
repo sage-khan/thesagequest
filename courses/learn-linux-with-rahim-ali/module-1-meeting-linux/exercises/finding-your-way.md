@@ -4,8 +4,8 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md).
 
 Lesson 1.5 showed the tree of folders on a fresh system. Here you get a tree of your own to walk through, one built from
 musical instruments: four families, the way the instruments make their sound, and one folder per instrument with a small
-`notes.txt` inside. Some of the instruments in it, the sitar, the rubab, the bansuri, the tabla and the harmonium, are the ones I
-grew up hearing; the rest you will find in any orchestra.
+`notes.txt` inside. Some of the instruments in it, the sitar, the rubab, the bansuri, the tabla and the harmonium, belong to the
+music of South Asia, and the rest you will find in any orchestra.
 
 ## Build the Tree
 

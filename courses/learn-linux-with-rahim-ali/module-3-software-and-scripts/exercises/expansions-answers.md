@@ -11,8 +11,8 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
 
 3. 1024, 3 and 2. Bash arithmetic is whole numbers only, so `17 / 5` drops the fraction, and `%` gives the remainder.
 
-4. 1, 1, 2, 3, 5, 8, 13 and on: each number is the sum of the two before it. Indian scholars of poetic metre, Virahanka and later
-   Hemachandra, described it before Fibonacci's book of 1202, which is why some books give both names.
+4. 1, 1, 2, 3, 5, 8, 13 and on: each number is the sum of the two before it. Europe knows it from Fibonacci's book of 1202, but
+   Indian scholars of poetic metre wrote the same numbers down earlier, among them Gopala before 1135 and Hemachandra around 1150.
 
 5. ```
    echo {first,middle,morning}/{log,orders}
@@ -99,3 +99,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
     expands those eight pieces into the letters L A N I M R E T, and `tr -d ' '` removes the spaces between them. Nobody
     writes code like this for work; `rev` or the loop is what you would use. The point of the puzzle is to see, step by
     step, the order in which the shell does its expansions, which the bash manual lists under "Shell Expansions".
+
+The history in answer 4 is from Scott, T.C. and Marketos, P., 23 March 2014, "On the origin of the Fibonacci Sequence," MacTutor
+History of Mathematics, https://mathshistory.st-andrews.ac.uk/Publications/fibonacci.pdf, which quotes Knuth, *The Art of Computer
+Programming*, volume 1.
