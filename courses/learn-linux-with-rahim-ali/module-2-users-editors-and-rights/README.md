@@ -93,6 +93,10 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 
 Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
 
+**Reading**
+
+- [Help beyond the manual pages](reading/help-beyond-the-manual.md), lesson 2.4
+
 **Exercises**
 
 - [Building and clearing a tree of folders](exercises/building-and-clearing.md), lesson 2.3

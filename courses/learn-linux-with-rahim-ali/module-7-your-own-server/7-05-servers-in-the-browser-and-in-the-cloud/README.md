@@ -134,6 +134,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [The cloud or your own machines](../reading/cloud-or-your-own-machines.md) (reading)
 - Rahim's case study [Nextcloud server](../../rahim-ali/case-studies.md#nextcloud-server)
 - Rahim's case study [Cloud](../../rahim-ali/case-studies.md#cloud)
 

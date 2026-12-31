@@ -100,6 +100,10 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 
 Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
 
+**Reading**
+
+- [How the shell runs a command, and how to watch it](reading/how-the-shell-runs-a-command.md), lessons 3.2 and 3.5
+
 **Exercises**
 
 - [What the shell fills in before a command runs](exercises/expansions.md), lesson 3.2

@@ -214,6 +214,7 @@ Do these in your practice machine, not on a computer you depend on.
 
 - [The article for this lesson](article.md), with exercises
 - [What the shell fills in before a command runs](../exercises/expansions.md) (exercises with answers)
+- [How the shell runs a command, and how to watch it](../reading/how-the-shell-runs-a-command.md) (reading)
 - Rahim's case study [NYC taxi trips](../../rahim-ali/case-studies.md#nyc-taxi-trips)
 
 ## Sources

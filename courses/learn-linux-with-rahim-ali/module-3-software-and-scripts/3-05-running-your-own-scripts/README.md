@@ -172,6 +172,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [How the shell runs a command, and how to watch it](../reading/how-the-shell-runs-a-command.md) (reading)
 
 ## Sources
 

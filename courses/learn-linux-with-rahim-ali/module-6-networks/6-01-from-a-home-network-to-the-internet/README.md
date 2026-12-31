@@ -114,6 +114,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Kinds of networks, near and far](../reading/kinds-of-networks.md) (reading)
 
 ## Sources
 

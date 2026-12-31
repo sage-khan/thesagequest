@@ -69,6 +69,14 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 2. Commit them, change one, and read git diff and git log.
 3. Commit a made-up secret, delete it, and find it again with git log -S.
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Reading**
+
+- [The cloud or your own machines](reading/cloud-or-your-own-machines.md), lesson 7.5
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

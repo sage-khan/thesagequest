@@ -78,6 +78,14 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 4. Look at /etc/logrotate.d/rsyslog.
 5. Find an old .gz log in /var/log and read it with zcat.
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Reading**
+
+- [Watching the disks, and logs in a window](reading/watching-the-machine.md), lessons 4.6 and 4.7
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

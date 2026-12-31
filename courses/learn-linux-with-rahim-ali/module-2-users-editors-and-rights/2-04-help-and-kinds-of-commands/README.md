@@ -126,6 +126,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Help beyond the manual pages](../reading/help-beyond-the-manual.md) (reading)
 
 ## Sources
 

@@ -51,6 +51,14 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 
 Files for it: [8-06-the-final-project/files](8-06-the-final-project/files/)
 
+## Reading and exercises
+
+Written material for this module, beyond the lesson notes. Each says which lessons it goes with.
+
+**Reading**
+
+- [A floating address, and machines that fetch their own settings](reading/failover-and-pull-automation.md), lessons 8.2 and 8.4
+
 ## Quiz
 
 Answer every question of [quiz.md](quiz.md) on paper first, without the notes, then check yourself with [answers.md](answers.md).

@@ -183,6 +183,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [A floating address, and machines that fetch their own settings](../reading/failover-and-pull-automation.md) (reading)
 
 ## Sources
 

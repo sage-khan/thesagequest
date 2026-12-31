@@ -187,6 +187,7 @@ Do these in your practice machine, not on a computer you depend on.
 ## Read and practise more
 
 - [The article for this lesson](article.md), with exercises
+- [Watching the disks, and logs in a window](../reading/watching-the-machine.md) (reading)
 
 ## Sources
 
