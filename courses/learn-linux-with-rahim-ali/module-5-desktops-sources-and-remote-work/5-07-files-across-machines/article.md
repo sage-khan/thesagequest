@@ -106,6 +106,8 @@ Allow thirty minutes, with a second machine or account.
 5. Compare the sha256sum of one backup on both machines.
 6. Change the cron line to once an hour when it works.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You copy a folder with scp and get "not a regular file". What is missing?

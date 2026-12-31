@@ -76,6 +76,8 @@ Allow thirty minutes, most of it waiting for downloads.
 3. Make a file in your Linux home folder with `touch hello.txt`, then find it from Windows.
 4. If you chose a virtual machine, take a snapshot now and give it a name with today's date.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Where should your course files live in WSL?

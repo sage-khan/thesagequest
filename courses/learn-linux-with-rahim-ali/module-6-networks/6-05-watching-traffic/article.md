@@ -99,6 +99,8 @@ Allow thirty minutes, in a virtual machine.
 4. List the connections, the HTTP requests and the TLS server names.
 5. Export the HTTP objects and look at what came out.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. A site uses HTTPS without Encrypted Client Hello. What can the capture still show?

@@ -98,6 +98,8 @@ Allow thirty minutes.
 3. Find the breach notification rule of your own country, its deadline, and the authority it goes to.
 4. Open a tracked incident with a number, as above, and add three actions under it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. A laptop with encrypted confidential data is lost. Which of his classes?

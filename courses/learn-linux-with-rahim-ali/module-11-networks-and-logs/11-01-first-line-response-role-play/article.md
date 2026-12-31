@@ -87,6 +87,8 @@ Allow three hours with your team.
 4. Spend twenty minutes on how it felt and what went wrong.
 5. Write a one-page note of what your real team would do at each of the three stops.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Alice's files are gone. What does Charlie do before changing anything?

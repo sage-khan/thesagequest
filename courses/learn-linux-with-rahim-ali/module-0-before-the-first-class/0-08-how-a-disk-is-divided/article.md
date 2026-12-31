@@ -92,6 +92,8 @@ These change nothing. Allow fifteen minutes.
 4. On paper, draw its partitions as rooms, with their sizes.
 5. Mark which one is the starting partition, which one holds Windows, and which one is recovery.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What is a mount point?

@@ -98,6 +98,8 @@ Allow thirty minutes, in a virtual machine you can afford to lose the network on
 4. Look at `/etc/netplan` again, and run `ip -d link` on the card. Note its promiscuity.
 5. Delete br0 and bring the old connection back.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What does `sudo netplan try` do if you do not confirm?

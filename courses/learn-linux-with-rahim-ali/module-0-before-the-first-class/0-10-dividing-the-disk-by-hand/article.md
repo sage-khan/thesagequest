@@ -94,6 +94,8 @@ Do these in a virtual machine, where you may be wrong as often as you like. Allo
 4. Check every line, then press Back.
 5. Install once with a separate `/home`. Put a file there. Install again, reusing `/home` without Format, and check that the file survived.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You reinstall and want to keep the files in `/home`. What do you do with that partition?

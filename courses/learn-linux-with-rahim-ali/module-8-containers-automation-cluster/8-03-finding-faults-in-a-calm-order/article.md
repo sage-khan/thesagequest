@@ -102,6 +102,8 @@ Allow thirty minutes, in a virtual machine.
 3. Keep notes with UTC times from the first step to the last.
 4. Decide whether your problem was a fault or an incident, and rate its impact.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. A service fails. What do you read first?

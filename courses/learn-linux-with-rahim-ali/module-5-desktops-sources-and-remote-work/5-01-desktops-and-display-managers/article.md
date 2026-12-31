@@ -79,6 +79,8 @@ Allow twenty minutes, most of it in a virtual machine.
 4. In a virtual machine, install lightdm and choose it when asked.
 5. Log out, look at the new login screen, and log in to GNOME from it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which program shows the login screen on Ubuntu?

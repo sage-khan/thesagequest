@@ -71,6 +71,8 @@ Allow twenty minutes. No virtual machine is needed for the first two.
 3. For one that is, answer his two questions in two lines each.
 4. On your lab machine, start a notes file with one line in UTC, as above.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Does an incident always mean data was stolen?

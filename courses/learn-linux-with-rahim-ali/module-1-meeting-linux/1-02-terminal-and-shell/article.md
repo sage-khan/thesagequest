@@ -75,6 +75,8 @@ Allow ten minutes.
 4. Ask `type` about `cd`, `ls` and `pwd`. Write down which ones are built in.
 5. Type `ncal` and read what the shell answers. Keep the message for lesson 1.3.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which of these is the shell: GNOME Terminal, bash, the kernel or Konsole?

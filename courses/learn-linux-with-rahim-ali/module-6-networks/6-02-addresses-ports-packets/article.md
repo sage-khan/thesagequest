@@ -89,6 +89,8 @@ Allow twenty minutes, on your own machine or a virtual one.
 4. Open a web page, and find that connection with `ss -tn`.
 5. Save `date -u`, `ip neigh`, `ip route` and `ss -tun` into one file, and hash it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. How many addresses does a /24 network hold?

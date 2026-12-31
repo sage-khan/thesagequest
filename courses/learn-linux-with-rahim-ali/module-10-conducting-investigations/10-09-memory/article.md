@@ -2,7 +2,7 @@
 
 *An article to go with lesson 10.9 of Learn Linux with Rahim Ali. By Dan Sage Khan.*
 
-Rahim had a picture for memory that I still use. RAM is the computer's kitchen table, and everything in use is laid out on it. The disk is the cupboard. The cupboard tells you what the household owns, and the table tells you what was being done when you walked in. His memory practicals used captures of real malware, which this course does not use. Here we capture our own lab machine, Ubuntu 26.04.1, from outside, and read the capture with Volatility 3 and with plain grep. One part of it fails, and that failure is a lesson of its own.
+Rahim had a simple picture for memory. RAM is the computer's kitchen table, and everything in use is laid out on it. The disk is the cupboard. The cupboard tells you what the household owns, and the table tells you what was being done when you walked in. His memory practicals used captures of real malware, which this course does not use. Here we capture our own lab machine, Ubuntu 26.04.1, from outside, and read the capture with Volatility 3 and with plain grep. One part of it fails, and that failure is a lesson of its own.
 
 ## What Lies on the Table
 
@@ -123,6 +123,8 @@ Allow forty-five minutes, with a virtual machine and its host.
 3. Run Volatility's banners plugin and write down the exact kernel.
 4. Look for a matching symbol table before you try linux.pslist.
 5. Find your text in the capture with grep -obUa, and note its offsets.
+
+The answers to these exercises are in [article-answers.md](article-answers.md).
 
 ## Check yourself
 

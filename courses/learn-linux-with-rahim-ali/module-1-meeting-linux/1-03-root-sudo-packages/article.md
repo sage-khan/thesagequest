@@ -83,6 +83,8 @@ Allow fifteen minutes.
 
 Do not run commands as root that you do not understand.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You type `sudo apt install ncal`. Whose password does sudo want?

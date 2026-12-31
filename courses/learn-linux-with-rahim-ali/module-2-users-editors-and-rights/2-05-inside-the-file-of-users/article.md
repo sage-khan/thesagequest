@@ -95,6 +95,8 @@ Allow twenty minutes.
 4. Put a folder into `/etc/skel`, make a user with `useradd -m`, and look inside the new home.
 5. Change that user's comment with `usermod -c`, then remove the user with `userdel -r`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. The second field of a line in `/etc/passwd` is x. What does it mean?

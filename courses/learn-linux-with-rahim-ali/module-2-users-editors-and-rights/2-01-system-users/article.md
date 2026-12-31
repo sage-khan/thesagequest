@@ -85,6 +85,8 @@ Allow fifteen minutes.
 5. Run `ls -l /dev` and find one `b` and one `c`.
 6. Run the `awk` line above and check that only root has user id 0.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which user id does root have?

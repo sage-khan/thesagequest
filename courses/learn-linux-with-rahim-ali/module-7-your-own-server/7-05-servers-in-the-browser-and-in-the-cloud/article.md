@@ -72,6 +72,8 @@ Allow thirty minutes, in a virtual machine.
 2. Find which addresses port 9090 listens on, and list /etc/cockpit/ws-certs.d right after the install and again after your first visit.
 3. Write down the five choices you would make for a cloud server, and the user you would log in as.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What does a self-signed certificate give you?

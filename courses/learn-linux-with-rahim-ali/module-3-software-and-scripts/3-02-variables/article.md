@@ -138,6 +138,8 @@ Allow twenty minutes.
 6. Store the output of `date +%Y` in a variable and print it in a sentence.
 7. In a temporary folder, make a file called `my notes.txt` and remove it through a variable, first without quotes and then with them.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What does the second line print?

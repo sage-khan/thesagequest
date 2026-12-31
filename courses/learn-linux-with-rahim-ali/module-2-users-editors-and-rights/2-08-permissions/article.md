@@ -118,6 +118,8 @@ Allow fifteen minutes.
 5. Run `umask`, make a new file and a new folder, and check their modes.
 6. Run the `find` line above and look up one of the files it lists.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What does `chmod 640` give?

@@ -96,6 +96,8 @@ Allow forty minutes, in a virtual machine.
 3. Copy the folder to another machine and check it with sha256sum -c.
 4. Change one byte in one output file, check again, and read which line fails.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Where would you look for a key that lets an attacker log in without a password?

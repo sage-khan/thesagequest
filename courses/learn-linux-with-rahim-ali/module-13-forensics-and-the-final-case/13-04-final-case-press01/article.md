@@ -155,6 +155,8 @@ Allow two hours, in a virtual machine.
 4. Put every trace on a timeline in UTC, converting each source.
 5. Write the executive summary and the incident report of lesson 12.3, with two alternative explanations.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which evidence shows how the attacker got in?

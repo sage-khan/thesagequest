@@ -121,6 +121,8 @@ Allow twenty minutes.
 6. Compare 10 and 9 with `<` and with `-lt`.
 7. Run `dash -c '[[ 1 -eq 1 ]] && echo ok'`, then the same line with single brackets.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. `[[ 10 < 9 ]]` is true. Why?

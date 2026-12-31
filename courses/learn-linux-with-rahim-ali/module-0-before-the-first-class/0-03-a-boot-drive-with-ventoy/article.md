@@ -90,6 +90,8 @@ Do these before the next lesson. Allow half an hour, most of it copying.
 4. Restart from the stick until the Ventoy menu appears. Stop there; installing comes later.
 5. If the blue screen appears, enrol the key and write down that you did it on this computer.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You have a Ventoy stick and you want a second system on it. What do you do?

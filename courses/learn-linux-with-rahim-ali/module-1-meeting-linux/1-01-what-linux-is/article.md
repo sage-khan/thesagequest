@@ -87,6 +87,8 @@ Allow ten minutes.
 3. Run `tty`. Open a second terminal window, run it again and compare the numbers.
 4. Write a short case header for your own machine with the four commands above.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Strictly speaking, which part is Linux?

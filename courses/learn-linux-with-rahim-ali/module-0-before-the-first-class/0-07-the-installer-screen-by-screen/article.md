@@ -79,6 +79,8 @@ This one is safe, and it takes fifteen minutes. Do it in a virtual machine or fr
 4. Press Back three times and close the installer.
 5. Note which drives the installer listed, with their sizes.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. From which moment on is your disk changed?

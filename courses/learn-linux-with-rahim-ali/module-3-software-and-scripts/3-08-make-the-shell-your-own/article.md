@@ -2,7 +2,7 @@
 
 *An article to go with lesson 3.8 of Learn Linux with Rahim Ali. By Dan Sage Khan.*
 
-Rahim gave three of his short lessons to the same small file, the one bash reads every time it opens a window. In it live your aliases, your history settings and anything else you want every terminal to know. The lesson has no live chapter, so it is built from those three lessons and from my own notes of the day, which open the file with `cat ~/.bashrc` and then with `sudo nano !/.bashrc`. That second line holds two mistakes in seven characters, and both teach something.
+Rahim gave three of his short lessons to the same small file, the one bash reads every time it opens a window. In it live your aliases, your history settings and anything else you want every terminal to know. The lesson has no live chapter, so it is built from those three lessons and from his notes of the day, which open the file with `cat ~/.bashrc` and then with `sudo nano !/.bashrc`. That second line holds two mistakes in seven characters, and both teach something.
 
 ## The File Every Window Reads
 
@@ -11,7 +11,7 @@ ls -a ~ | grep bash
 ls -l ~/.bashrc
 ```
 
-The name starts with a dot, so a plain `ls` hides it, and `-a` shows it. The `!` in my notes was a typo for `~`, the sign for your home folder. And no `sudo` is needed, because `ls -l` shows that you own the file. Opening your own settings as root is a habit worth dropping early, since a file that root creates in your home folder belongs to root, and then you cannot change it yourself.
+The name starts with a dot, so a plain `ls` hides it, and `-a` shows it. The `!` in his notes was a typo for `~`, the sign for your home folder. And no `sudo` is needed, because `ls -l` shows that you own the file. Opening your own settings as root is a habit worth dropping early, since a file that root creates in your home folder belongs to root, and then you cannot change it yourself.
 
 The bash manual says exactly when the file is read. "When an interactive shell that is not a login shell is started, bash reads and executes commands from /etc/bash.bashrc and ~/.bashrc" (GNU Bash, bash(1)) [1]. Every terminal window you open on the desktop is such a shell. A login over SSH is a login shell, which reads `~/.profile` instead, and on Ubuntu `~/.profile` in turn reads `~/.bashrc`, so your settings reach you there as well.
 

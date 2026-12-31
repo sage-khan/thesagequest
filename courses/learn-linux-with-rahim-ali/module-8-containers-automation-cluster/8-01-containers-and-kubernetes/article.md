@@ -91,6 +91,8 @@ Allow forty minutes, in a virtual machine.
 3. Change a file inside the container, then read docker diff, docker logs and docker inspect.
 4. Export it, hash the archive, and find your change in it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What do cgroups do?

@@ -115,6 +115,8 @@ Allow fifteen minutes.
 4. Find which of your tries made a file with a strange name, and remove it.
 5. Start a notes file with `date -u | tee -a notes.txt` and add the output of three commands to it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. `notes.txt` holds ten lines. You run `echo hi > notes.txt`. What is in it now?

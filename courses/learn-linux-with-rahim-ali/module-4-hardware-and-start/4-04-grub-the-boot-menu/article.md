@@ -91,6 +91,8 @@ Do these in a virtual machine. Allow twenty minutes.
 5. In the menu, press e, read the entry, and leave with Esc.
 6. Open Advanced options and count its entries.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You set `GRUB_TIMEOUT=5` and restarted. No menu. What did you forget?

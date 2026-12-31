@@ -1,4 +1,4 @@
-# 3.10 A case study with real data: answers to the exercises of the article
+# 3.10 A case study with real data, Answers to the Article
 
 For the exercises in [article.md](article.md). Do them first, then compare.
 

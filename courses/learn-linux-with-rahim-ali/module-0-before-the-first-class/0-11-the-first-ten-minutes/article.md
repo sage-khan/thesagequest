@@ -81,6 +81,8 @@ Allow fifteen minutes.
 4. Run `sudo ubuntu-drivers list`. If it lists a recommended driver and something is not working, install it and restart.
 5. Copy a folder to another disk and open one file from the copy.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You ran `sudo apt update`. Are your programs new now?

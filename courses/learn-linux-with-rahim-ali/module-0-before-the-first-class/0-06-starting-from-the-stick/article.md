@@ -83,6 +83,8 @@ Do these before the next lesson. Allow twenty minutes.
 4. In the firmware settings or in Windows System Information, note whether Secure Boot is on. Leave it on.
 5. Restart without the stick. Windows must start exactly as before.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You used the boot menu today. What happens tomorrow, without the stick?

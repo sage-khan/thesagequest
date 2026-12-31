@@ -121,6 +121,8 @@ Allow forty minutes, in a virtual machine.
 4. Copy auth.log and an export of the journal to a folder, hash them, and note the time.
 5. Remove the user, the job and the service, and check that each is gone.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Where does Ubuntu record each command run with sudo?

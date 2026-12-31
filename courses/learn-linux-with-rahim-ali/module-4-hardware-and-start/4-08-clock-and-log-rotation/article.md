@@ -99,6 +99,8 @@ Allow twenty minutes.
 5. Find an old `.gz` log in `/var/log` and read it with `zcat`.
 6. Build the shop rule above in your home folder and rotate it twice.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You change the time zone. What happens to the clock underneath?

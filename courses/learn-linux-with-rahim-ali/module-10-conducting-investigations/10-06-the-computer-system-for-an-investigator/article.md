@@ -153,6 +153,8 @@ Allow forty minutes, in a virtual machine.
 4. Make a second file with GPT, and find both copies of its header.
 5. Run journalctl --list-boots on your machine and write down the last three starts.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which two bytes end a valid MBR?

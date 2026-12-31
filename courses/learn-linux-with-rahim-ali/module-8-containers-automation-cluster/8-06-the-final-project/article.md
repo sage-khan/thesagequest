@@ -95,6 +95,8 @@ Allow a long afternoon, in a virtual machine made for the course.
 3. Run the check script, aim for 28 of 40 or more, then break something and find it again from the FAIL lines.
 4. For extra credit, as in his exercise, turn each part into a task in an Ansible playbook from lesson 8.2, run it on a fresh machine, and mark it with the same script.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. When is a backup proven?

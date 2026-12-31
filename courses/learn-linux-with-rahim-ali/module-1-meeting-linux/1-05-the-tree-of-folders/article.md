@@ -87,6 +87,8 @@ Allow ten minutes. The lesson's setup gives you a folder called shop with orders
 4. Go up two levels and list what is there, hidden files too.
 5. Run `ls -ld /tmp /var/tmp /dev/shm` and find the `t` at the end of each line.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You are in `/home/student/shop`. Where does `cd ..` take you?

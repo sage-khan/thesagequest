@@ -98,6 +98,8 @@ Allow forty minutes, in a virtual machine.
 4. Show with ewfinfo, ewfverify and sha256sum that the device, the raw copy and the E01 agree.
 5. Mount the E01 with ewfmount, hash ewf1, and unmount it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which format keeps the case number inside the image?

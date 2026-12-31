@@ -76,6 +76,8 @@ Allow twenty minutes, on your own machine or a virtual one.
 4. Ping your router, then run tracepath to a site you know.
 5. Check your card with `ip -d link` and `ip -s link`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. netstat is not installed. What shows the routing table instead?

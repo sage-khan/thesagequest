@@ -79,6 +79,8 @@ Do these before the next lesson. Allow twenty minutes, mostly waiting.
 4. Press START, keep ISO Image mode, confirm the warning, and wait for READY.
 5. Open the stick in File Explorer and note that you can still read it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Your new laptop does not start from the stick. What do you change first?

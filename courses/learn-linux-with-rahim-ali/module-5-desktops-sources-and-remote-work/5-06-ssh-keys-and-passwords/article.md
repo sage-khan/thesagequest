@@ -98,6 +98,8 @@ Allow twenty minutes, with a virtual machine or a second account.
 5. Install pwgen and make three 30-character passwords with `pwgen -sy 30 3`.
 6. Put one of them in KeePassXC.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. A cloud provider asks for your SSH key. Which file do you give?

@@ -105,6 +105,8 @@ Allow forty minutes, in a virtual machine.
 3. Load them into MariaDB and try an order for a customer who does not exist.
 4. Dump the structure with --no-data and read it back with sql2dbml.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What does dbml2sql write when you give no option?

@@ -103,6 +103,8 @@ Allow forty minutes, on Linux.
 4. Work out how many guesses a second that is.
 5. Write down which events would tell you whether the guessing succeeded.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Hundreds of failed logons, one or two for each of many accounts. What is it?

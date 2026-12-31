@@ -72,6 +72,8 @@ Allow twenty minutes, in a virtual machine.
 3. Make a VLAN interface with id 10, look at it with `ip -d link`, then delete it.
 4. Draw your own home network, with its devices, the router and your provider.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which of these is a private address, 192.168.1.20 or 203.0.113.20?

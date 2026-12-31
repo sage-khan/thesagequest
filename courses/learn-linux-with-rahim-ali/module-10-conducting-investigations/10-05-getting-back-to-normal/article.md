@@ -112,6 +112,8 @@ Allow forty minutes, in a virtual machine.
 4. Check it with hexdump and cmp, then detach the loop device.
 5. Fill in a certificate of sanitization for your file, field by field.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Why is a plain overwrite not enough for an SSD?

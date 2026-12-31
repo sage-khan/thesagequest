@@ -81,6 +81,8 @@ These take about an hour, mostly waiting for the copy and the decryption.
 4. Note the free space on drive C. Is there room for 50 GB?
 5. Note whether the storage controller is set to RST, RAID or AHCI. Change nothing yet.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Why do you need the BitLocker key, if you are turning BitLocker off anyway?

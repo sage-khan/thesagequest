@@ -108,6 +108,8 @@ Allow twenty minutes.
 4. Dry-run `modprobe -n -v dummy`, then load it and remove it with sudo.
 5. Read `/proc/interrupts` twice, a minute apart, and see which counts grew.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. An ordinary user types `rmmod usbhid`. What happens?

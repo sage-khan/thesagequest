@@ -119,6 +119,8 @@ Do these before the next lesson. They take about fifteen minutes.
 
 `sha256sum` only reads a file. It never changes it, so none of these steps can hurt anything.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. The check says `FAILED`. What do you do?

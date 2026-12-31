@@ -87,6 +87,8 @@ Do these in a virtual machine. Allow thirty minutes.
 4. On the passphrase page, read the warning about losing it, word for word.
 5. Write down which choice you will use on your real computer, and why.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Your laptop is encrypted, switched on and logged in. A thief takes it out of your hands. Are your files protected?

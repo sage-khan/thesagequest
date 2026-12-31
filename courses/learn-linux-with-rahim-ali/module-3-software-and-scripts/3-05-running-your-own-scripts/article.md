@@ -128,6 +128,8 @@ Allow twenty-five minutes.
 6. Save the collector as `collect.sh`, run it on your own machine into a folder in `/tmp`, then check the files with `sha256sum -c`.
 7. Remove `/usr/local/bin/rolls` when you are done.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. After `sudo cp`, the copy shows `-rwxr--r-- root root`. You are not root. Can you run it?

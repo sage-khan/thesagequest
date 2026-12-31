@@ -105,6 +105,8 @@ Allow forty minutes, in a virtual machine.
 4. Hash the image, then overwrite the first letters of a note with your own first name, keeping its time.
 5. Show the change with a second hash, and write down both values with the time in UTC.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. How do you prove a byte range holds the whole book?

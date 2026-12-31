@@ -92,6 +92,8 @@ Allow forty minutes, with two virtual machines.
 3. His task, a playbook that installs Apache and MariaDB. Run it twice and compare the recap lines.
 4. Fetch /etc/passwd from the second machine and check its checksum there.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What must the managed servers have for Ansible?

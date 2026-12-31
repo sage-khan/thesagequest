@@ -103,6 +103,8 @@ Allow an hour.
 4. List each piece of evidence with its hash, where it is kept and who holds it.
 5. Give the report to a classmate, and ask them to reach a conclusion from it without asking you anything.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which time belongs in a timeline?

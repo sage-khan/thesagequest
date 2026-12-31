@@ -74,6 +74,8 @@ Allow an hour, in a virtual machine.
 4. Find each planted file, tag it, and generate an HTML report.
 5. Write down how far the FAT times are off, and how you found out.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which module flags a file whose name lies about its type?

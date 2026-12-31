@@ -93,6 +93,8 @@ Allow thirty minutes, in a virtual machine.
 3. Send a made-up token once in the URL and once in a header, and compare the two log lines.
 4. Download an install script with wget, count its lines, hash it, and find where it asks for root.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Where should an API token go?

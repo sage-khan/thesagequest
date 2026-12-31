@@ -108,6 +108,8 @@ Allow forty minutes, in a virtual machine.
 3. Watch /etc/passwd with auditd, add a user with sudo, and find the event and its auid with ausearch.
 4. Ask fail2ban-client status sshd whether the jail is really on.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You save a sudo rule as /etc/sudoers.d/web.conf. What happens?

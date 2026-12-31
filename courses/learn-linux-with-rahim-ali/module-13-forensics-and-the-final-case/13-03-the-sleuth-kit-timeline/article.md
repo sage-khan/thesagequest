@@ -97,6 +97,8 @@ Allow forty minutes, in a virtual machine.
 4. Find the deleted file by its inode, and the backdated one by the gap between its times.
 5. Confirm both with istat.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which of these times can touch -d not set on ext4, modified, accessed or born?

@@ -125,6 +125,8 @@ Allow an hour, in a virtual machine.
 4. Start a replica and compare the row counts on both servers.
 5. Read the binary log and find the time of one insert.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Why did his DATE column lose information?

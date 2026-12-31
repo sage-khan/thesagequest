@@ -107,6 +107,8 @@ Allow thirty minutes, in a virtual machine.
 3. Remove it, and find the disconnect line.
 4. List every serial the journal holds, first with -k alone, then with -k -b all, and compare.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which hive is kept once for each user?

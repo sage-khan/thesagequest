@@ -94,6 +94,8 @@ Allow twenty minutes, in a virtual machine.
 4. Run `apt-cache policy dbeaver-ce`, and install it if you like.
 5. Remove the list and the key, run `apt update`, and check that the package is unknown again.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What does `apt update` do?

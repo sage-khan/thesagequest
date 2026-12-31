@@ -127,6 +127,8 @@ Allow forty minutes, in a virtual machine.
 4. Mount one image with ro,noload, try to write, and hash it once more.
 5. Write one note line with the time in UTC, and fill in his five fields for your disk.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. How do you prove the image is identical to the original?

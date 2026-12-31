@@ -112,6 +112,8 @@ Allow twenty minutes.
 4. Give the folder to the new user and group with `chown`, look inside, then repeat with `chown -R`.
 5. Run `getent group sudo` and check that you know every name in it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. trainee is in the sudo group. You run `sudo usermod -G cybersecurity trainee`. What happens?

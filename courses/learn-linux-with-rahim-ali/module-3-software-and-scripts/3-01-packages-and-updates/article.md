@@ -105,6 +105,8 @@ Allow twenty minutes.
 6. Run `sudo dpkg --verify` and look up any file it names.
 7. Find the last five installs in `/var/log/dpkg.log`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which file would you install on Fedora?

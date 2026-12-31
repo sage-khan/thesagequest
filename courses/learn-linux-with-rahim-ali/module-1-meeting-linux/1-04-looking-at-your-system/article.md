@@ -81,6 +81,8 @@ Allow fifteen minutes.
 5. Run `history`, pick a number, and run that command again with `!` and the number.
 6. Run `sudo dmidecode -t system` and copy the manufacturer and product name into a note.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. `uptime` shows a load average of 0.50, 1.20, 2.40. What is happening?

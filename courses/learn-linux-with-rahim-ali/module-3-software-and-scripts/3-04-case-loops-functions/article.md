@@ -141,6 +141,8 @@ Allow twenty-five minutes.
 6. Write a function that prints a number twice as big, and catch its answer in a variable.
 7. Try `return 300` in a function and read `$?`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. `n` is 5. How many times does `until [[ $n -gt 3 ]]` run its body?

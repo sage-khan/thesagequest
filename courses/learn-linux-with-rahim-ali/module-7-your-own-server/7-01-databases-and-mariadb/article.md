@@ -101,6 +101,8 @@ Allow thirty minutes, in a virtual machine.
 4. Log in with a `~/.my.cnf` of mode 600, not with -p.
 5. Look for accounts at '%' and for -p lines in your history.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What does `'reader'@'localhost'` allow?

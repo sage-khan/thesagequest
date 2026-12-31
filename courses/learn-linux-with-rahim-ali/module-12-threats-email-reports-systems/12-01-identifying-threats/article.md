@@ -124,6 +124,8 @@ Allow thirty minutes, in a virtual machine.
 4. Add one line to the script and run the hash sweep again.
 5. Find the script a second time by what starts it, then remove all three traces.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which indicator is cheapest for an attacker to change?

@@ -106,6 +106,8 @@ Use a spare USB stick with nothing on it you need. Allow thirty minutes.
 5. Mount the second one, copy a file in, and unmount it with `sudo umount /mnt`.
 6. Set the stick read-only with `blockdev --setro`, try to write to it, then set it back with `--setrw`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. A disk has 4,194,304 sectors of 512 bytes. How big is it?

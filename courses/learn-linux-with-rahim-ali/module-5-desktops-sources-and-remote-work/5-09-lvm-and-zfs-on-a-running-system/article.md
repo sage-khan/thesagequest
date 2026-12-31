@@ -120,6 +120,8 @@ Allow forty minutes, on a virtual machine with two spare disks and a snapshot of
 5. Snapshot a file system, delete a file, and roll back.
 6. Change a file and list the change with zfs diff.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which command grows a logical volume and its file system together?

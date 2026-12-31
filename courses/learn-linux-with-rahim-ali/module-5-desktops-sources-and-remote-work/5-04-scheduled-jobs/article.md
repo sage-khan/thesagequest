@@ -115,6 +115,8 @@ Allow twenty minutes.
 5. Read `apt-daily.timer` and say when it runs.
 6. Remove your table with `crontab -r`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which line runs every day at 02:30?

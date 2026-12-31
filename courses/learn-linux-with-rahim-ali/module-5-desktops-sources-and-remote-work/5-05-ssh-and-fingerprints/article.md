@@ -137,6 +137,8 @@ Allow thirty minutes, with two virtual machines or a virtual machine and your ow
 5. Hash a file with sha256sum, change one letter, and hash it again.
 6. Run `sudo sshd -T` and find the value of PasswordAuthentication.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. SSH warns that the host key has changed. What do you do first?

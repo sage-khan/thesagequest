@@ -140,6 +140,8 @@ Allow forty minutes, in a virtual machine.
 4. Add a rule that copies those lines to an alerts file, and follow the address across the files.
 5. Remove the file and the logs, restart rsyslog, and check that the port is closed.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Why keep logs on a separate collector?

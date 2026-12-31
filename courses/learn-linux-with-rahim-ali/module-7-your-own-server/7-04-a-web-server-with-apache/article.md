@@ -105,6 +105,8 @@ Allow thirty minutes, in a virtual machine.
 3. Remove the index page and see the folder listed, then turn listing off.
 4. Find files in /var/www that anyone can write to, and read the access log.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which rights suit a page in the web root?

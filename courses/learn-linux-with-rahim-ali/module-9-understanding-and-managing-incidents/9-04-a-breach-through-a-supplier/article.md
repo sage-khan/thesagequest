@@ -80,6 +80,8 @@ Allow thirty minutes.
 3. Pick one of the five missed chances in the table and write how you would close it on Linux, with the commands.
 4. Count the alerts your own system raised last week, and how many of them anyone read.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. In the kill chain, how many steps must the defender stop?

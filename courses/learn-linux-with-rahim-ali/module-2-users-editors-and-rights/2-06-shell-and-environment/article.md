@@ -98,6 +98,8 @@ Allow fifteen minutes.
 5. Run `echo $PATH` and find the folder that holds `ls`.
 6. Compare your `~/.bashrc` with `/etc/skel/.bashrc` using `diff`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. `echo $shell` prints an empty line. Why?

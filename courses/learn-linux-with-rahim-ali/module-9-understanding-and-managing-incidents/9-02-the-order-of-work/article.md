@@ -99,6 +99,8 @@ Allow thirty minutes.
 3. Add a recovery check, a line that proves the restored service stays clean for a day.
 4. Write the contact list your own team would need at 3 in the morning, with a second name for each role.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which CSF 2.0 functions make up incident response itself?

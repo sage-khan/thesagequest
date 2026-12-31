@@ -107,6 +107,8 @@ Allow twenty minutes.
 5. Follow `/var/log/syslog` with `tail -f` and leave with Ctrl+C.
 6. List the enabled unit files and pick one you do not recognise. Read it with `systemctl cat`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You started a service with `systemctl start`. Will it run after the next restart?

@@ -50,6 +50,8 @@ Allow two hours, in a virtual machine.
 3. Stage the case of lesson 13.4 on a fresh machine and solve it without the article.
 4. Write its one-page executive summary, and give it to someone outside IT to read.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which two lessons would you go back to before your first real case, and why?

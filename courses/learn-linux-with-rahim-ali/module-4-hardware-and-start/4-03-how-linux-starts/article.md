@@ -107,6 +107,8 @@ Allow twenty minutes.
 5. Read the first ten kernel messages of this start with `journalctl -k -b`.
 6. Run `journalctl --list-boots` and find the oldest start it remembers.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. GRUB has loaded the kernel and the initramfs. Which one runs first?

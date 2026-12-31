@@ -108,6 +108,8 @@ Allow forty minutes, in a virtual machine.
 3. If the link fails, find the missing function with nm -D in the libraries you have.
 4. Run strings and file on the program you built.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which step writes the Makefile?

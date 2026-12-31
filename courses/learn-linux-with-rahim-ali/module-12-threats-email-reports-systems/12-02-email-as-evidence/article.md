@@ -104,6 +104,8 @@ Allow forty minutes, in a virtual machine.
 4. Send a second message with a made-up From in example.com and an envelope sender in example.net.
 5. List every line that gives the forgery away.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which header did a server write, not the sender?

@@ -70,7 +70,7 @@ getfacl ~/isos
 
 `-m` means modify, and its manual says such entries "must include permissions" (Andreas Gruenbacher, setfacl(1)) [6]. Then u for user, the name, and the rights. x on the home folder lets nobody pass through it without listing it. r and x on the isos folder let it look inside. `getfacl` reads it back, and its manual says it shows "the file name, owner, the group, and the Access Control List" (Andreas Gruenbacher, getfacl(1)) [7]. On our machine the answer held the extra line `user:nobody:r-x`, and a line `mask::r-x` with it. The setfacl manual explains that "whenever an ACL contains named user entries or named group objects, it must also contain an effective rights mask" [6], a ceiling on what the named entries may get.
 
-`ls -l` now shows a plus after the rights. The GNU manual says that a file with an alternate access method such as an access list "is marked with a '+' character" [4]. That plus means read the access list too. Our stand-in user could now see the ISO, and `setfacl -x u:nobody ~/isos` takes the entry away again [6].
+`ls -l` now shows a plus after the rights. The GNU manual says that a file with an alternate access method such as an access list "is marked with a '+' character" [4]. That plus means read the access list too. Our stand-in user could now see the ISO, and `setfacl -x u:nobody ~/isos` takes the entry away again [6]. On our laptop the plus stayed even then, because a `mask::` line was left in the list, and `setfacl -b ~/isos` removed the whole list and the plus with it.
 
 ## Who Is qemu?
 
@@ -97,6 +97,8 @@ Allow twenty minutes.
 3. Open it for nobody alone with `setfacl -m u:nobody:rx`, and read it back with `getfacl`.
 4. Look for the plus in `ls -ld`, then remove the entry with `setfacl -x u:nobody`.
 5. Run the `find` line above and save its list in your notes.
+
+The answers to these exercises are in [article-answers.md](article-answers.md).
 
 ## Check yourself
 

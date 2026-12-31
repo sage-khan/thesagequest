@@ -70,6 +70,8 @@ Do these before the next lesson. They take about twenty minutes.
 4. On Windows, open Task Manager, Performance, CPU, and look for "Virtualization: Enabled". If it says Disabled, note the make of your computer; we will switch it on in the firmware later.
 5. One sentence. What do you want to be able to do at the end of this course? Keep it somewhere safe. We will come back to it.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You start Ubuntu from a stick, write a letter, and restart without the stick. Where is the letter?

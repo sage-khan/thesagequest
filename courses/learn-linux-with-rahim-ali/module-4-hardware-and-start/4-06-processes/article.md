@@ -116,6 +116,8 @@ Allow twenty minutes.
 5. Compare the load from `uptime` with the number from `nproc`.
 6. Run `free -h` and find the available column.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which signal can a program not catch or ignore, TERM, INT, KILL or HUP?

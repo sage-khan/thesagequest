@@ -79,6 +79,8 @@ Allow fifteen minutes, the tasksel part in a virtual machine.
 4. Run `snap list` and see what came as a snap.
 5. Run `journalctl --list-boots` and count how many starts your journal remembers.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. On Fedora, which command installs htop?

@@ -78,6 +78,8 @@ Allow fifteen minutes.
 5. Read `help cd`, then open `info ls` and leave it with `q`.
 6. Run `type -a ls` and count the places it lists.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. `type cd` says it is a shell builtin. Where does `cd` live?

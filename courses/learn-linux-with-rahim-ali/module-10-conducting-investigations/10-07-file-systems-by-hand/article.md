@@ -186,6 +186,8 @@ Allow fifty minutes, in a virtual machine.
 4. Make a small ext4 image, delete a file, and list the deleted name with debugfs.
 5. Write down every value you read, with its offset.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. What does FAT do to the name of a deleted file?

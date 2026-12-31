@@ -26,7 +26,7 @@ Take it in order, because each step uses what the one before it taught.
    - type the commands yourself as you read, and look at what each one prints before you go on;
    - do the tasks under "Your turn", and answer "Check yourself" before you open the answers;
    - read the lesson's article, `article.md` in the same folder, for the longer story behind the video and more exercises,
-     with their answers in `article-answers.md` where a lesson has them.
+     with their answers in `article-answers.md`.
 3. Each module lists its extra reading and exercise sheets on its own page. The exercise sheets come with an answers file
    beside them; try every task before you open it.
 4. Finish every module with its quiz, `quiz.md` in the module folder. Write your answers down, then compare them with

@@ -103,6 +103,8 @@ Allow an hour, in a virtual machine with 2 processors and 2 GB of memory or more
 3. Run nginx behind a NodePort and open it from the machine.
 4. Save the events and the pod's logs to a file, then reset the cluster and clean what reset leaves.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Why do we turn swap off for kubeadm?

@@ -2,7 +2,7 @@
 
 *An article to go with lesson 5.10 of Learn Linux with Rahim Ali. By Dan Sage Khan.*
 
-Rahim opened this class with a sentence I still use. Three things are very important in any server environment. Every machine needs an address, it needs to turn names into addresses, and it needs the right time. Three small services do that work on every network, from a home router to a data centre, and this lesson looks at each one on our own lab machine.
+Rahim opened this class with one sentence. Three things are very important in any server environment. Every machine needs an address, it needs to turn names into addresses, and it needs the right time. Three small services do that work on every network, from a home router to a data centre, and this lesson looks at each one on our own lab machine.
 
 | Service | What it gives | Port |
 |---|---|---|
@@ -120,6 +120,8 @@ Allow thirty minutes, in a virtual machine.
 4. Watch port 53 with tcpdump while dig asks for a name.
 5. Check the clock with timedatectl and `chronyc sources`.
 6. Put the hosts file back and compare it with your copy.
+
+The answers to these exercises are in [article-answers.md](article-answers.md).
 
 ## Check yourself
 

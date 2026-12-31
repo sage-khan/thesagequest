@@ -1,4 +1,4 @@
-# 3.6 Text tools: answers to the exercises of the article
+# 3.6 Text tools, Answers to the Article
 
 For the exercises in [article.md](article.md). Do them first, then compare.
 

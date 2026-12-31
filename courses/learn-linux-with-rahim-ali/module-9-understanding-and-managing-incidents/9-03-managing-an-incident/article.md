@@ -99,6 +99,8 @@ Allow thirty minutes, in a virtual machine.
 3. Find how long your system keeps auth.log, and in which file under /etc/logrotate.d that is set.
 4. Check that the clock is in step, and write the command you used in your notes.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. A user reports a slow laptop, nothing else. What comes first?

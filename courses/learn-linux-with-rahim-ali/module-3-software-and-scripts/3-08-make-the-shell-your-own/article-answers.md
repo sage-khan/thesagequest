@@ -1,4 +1,4 @@
-# 3.8 Make the shell your own: answers to the exercises of the article
+# 3.8 Make the shell your own, Answers to the Article
 
 For the exercises in [article.md](article.md). Do them first, then compare.
 

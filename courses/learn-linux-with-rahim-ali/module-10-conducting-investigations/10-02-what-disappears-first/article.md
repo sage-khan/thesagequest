@@ -100,6 +100,8 @@ Allow thirty minutes.
 3. Fill it in for a USB stick you hand to a colleague, and have them sign the handover.
 4. Run `ip neigh` twice, ten minutes apart, and note what changed.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Which goes first, the disk, the ARP cache, archive tapes or photos of the network layout?

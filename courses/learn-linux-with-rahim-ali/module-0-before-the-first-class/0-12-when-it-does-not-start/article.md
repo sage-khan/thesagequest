@@ -80,6 +80,8 @@ Allow twenty minutes, on a computer that starts normally.
 4. Write the names of those two partitions on the paper that lies beside your passphrase.
 5. If you ever land at a `grub>` prompt, type `normal`, press Enter, then Escape once.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. After an update the system hangs at the start. What do you try first?

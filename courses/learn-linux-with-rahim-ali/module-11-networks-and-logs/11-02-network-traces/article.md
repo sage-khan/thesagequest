@@ -120,6 +120,8 @@ Allow forty-five minutes, in a virtual machine.
 4. Work out the loop's interval from the request times.
 5. Export the file from the capture and compare its hash with the original.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. One machine sent one attempt to each of hundreds of ports. What is it?

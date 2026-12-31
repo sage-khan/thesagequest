@@ -98,6 +98,8 @@ Allow fifteen minutes.
 4. Make a.txt, b.log and README, run `rm -i *.*`, and note which ones it asks about.
 5. Copy one file with `cp` and another with `cp -a`, then compare both with `stat`.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. How do you rename notes.txt to plan.txt?

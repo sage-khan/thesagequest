@@ -97,6 +97,8 @@ Allow twenty minutes.
 4. Install virt-manager with `sudo apt install virt-manager` and look at its first window.
 5. Run `virt-install --osinfo list | grep -i ubuntu` and find the newest name it knows.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Inside a container, `uname -r` shows the host's kernel. Why?

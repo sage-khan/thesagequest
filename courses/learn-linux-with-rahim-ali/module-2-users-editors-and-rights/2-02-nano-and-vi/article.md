@@ -83,6 +83,8 @@ Allow fifteen minutes.
 4. Do it again, and this time save with `:wq`.
 5. Open the file in vi, and in a second terminal run `ls -a` in the same folder. Find the swap file, then close vi and look again.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You open a file in vi, type a word, and strange things happen. Why?

@@ -91,6 +91,8 @@ Allow thirty minutes, in a virtual machine.
 3. Commit a made-up secret, delete it in a new commit, and find it again with git log -S.
 4. Make a commit with a date from last year, and read what git log says.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. You deleted a file with a password in a new commit. Is it gone?

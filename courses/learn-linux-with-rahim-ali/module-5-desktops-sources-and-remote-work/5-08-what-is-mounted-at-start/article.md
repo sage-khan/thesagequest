@@ -104,6 +104,8 @@ Allow thirty minutes, on a virtual machine with a snapshot.
 5. Restart the machine and see the disk mounted.
 6. Unplug the disk, restart again, and see that the machine still starts.
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. Why does fstab name disks by UUID, and not as sda or sdb?

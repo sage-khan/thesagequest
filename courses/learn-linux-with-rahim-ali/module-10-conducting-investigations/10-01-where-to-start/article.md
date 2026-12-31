@@ -88,6 +88,8 @@ Allow thirty minutes, in a virtual machine.
 3. On your lab machine, run who, last, ps and ss into one file with the time, as above, and hash the file.
 4. Repeat the run five minutes later and compare the two files with diff. What changed without you touching anything?
 
+The answers to these exercises are in [article-answers.md](article-answers.md).
+
 ## Check yourself
 
 1. A phone is found switched on. What comes first?
