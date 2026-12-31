@@ -23,7 +23,7 @@ nano rolls.sh
 The first line, hash and exclamation mark, names the program that will read the file. Here it is bash.
 
 > **The first line names the program that reads the file**  
-> #!/bin/bash: bash reads it. #!/usr/bin/perl: Perl. #!/usr/bin/python3: Python. The two characters #! are called the shebang.
+> After #!/bin/bash, bash reads it, after #!/usr/bin/perl Perl does, and after #!/usr/bin/python3 Python. The two characters #! are called the shebang.
 
 Save with Ctrl and O, leave with Ctrl and X.
 

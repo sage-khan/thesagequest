@@ -30,7 +30,7 @@ cut -d: -f1 /etc/passwd | head -4
 
 grep prints the lines that match. His notes spell out the name. Globally search a regular expression and print.
 
-> **grep: globally search a regular expression and print**  
+> **grep stands for globally search a regular expression and print**  
 > The name comes from an old editor command, g/re/p. It prints every line that matches.
 
 Find one user. Then count the lines with nologin, the shell of accounts that never log in.
@@ -223,7 +223,7 @@ Do these in your practice machine, not on a computer you depend on.
    - cut took the wrong field
    - -c means copy
 
-   <details><summary>Answer</summary>uniq merges only neighbouring lines. Sort first: sort | uniq -c.</details>
+   <details><summary>Answer</summary>uniq merges only neighbouring lines. Sort first, as in sort | uniq -c.</details>
 
 ## Read and practise more
 

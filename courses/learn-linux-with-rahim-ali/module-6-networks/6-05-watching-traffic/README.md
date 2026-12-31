@@ -18,9 +18,9 @@ Rahim's work notes have two lines here. Install Wireshark, then run it. Before t
 
 tcpdump shows packets as they pass. Here, a name lookup going out.
 
-![A name lookup, seen as it leaves: debian.org.](images/ws-01-live.png)
+![A name lookup for debian.org, seen as it leaves.](images/ws-01-live.png)
 
-*A name lookup, seen as it leaves: debian.org.*
+*A name lookup for debian.org, seen as it leaves.*
 
 While it runs, the card is in promiscuous mode.
 
@@ -37,9 +37,9 @@ That is the trace a capture leaves behind.
 
 For an investigation, write the packets to a file.
 
-![186 packets into a file. -Z student: the file is ours, not root's.](images/ws-12-cap4.png)
+![186 packets into a file. With -Z student, the file is ours, not root's.](images/ws-12-cap4.png)
 
-*186 packets into a file. -Z student: the file is ours, not root's.*
+*186 packets into a file. With -Z student, the file is ours, not root's.*
 
 And treat that file like any other evidence.
 
@@ -54,28 +54,28 @@ On Ubuntu today, a surprise. tshark will not read the file.
 
 The kernel log names the reason.
 
-![The kernel log says why: AppArmor, profile tshark.](images/ws-11-why.png)
+![The kernel log gives the reason, the AppArmor profile tshark.](images/ws-11-why.png)
 
-*The kernel log says why: AppArmor, profile tshark.*
+*The kernel log gives the reason, the AppArmor profile tshark.*
 
 So keep captures where tshark is allowed to look.
 
 > **On Ubuntu 26.04, tshark may open only your own files in /tmp, /var/tmp or ~/tmp**  
-> Keep captures in ~/tmp, or feed one in: tshark -r - < lab.pcap.
+> Keep captures in ~/tmp, or feed one in with tshark -r - < lab.pcap.
 
 ## Asking the capture questions
 
 First, where did this machine connect?
 
-![Every connection this machine opened: SYN without ACK.](images/ws-04-syn.png)
+![Every connection this machine opened shows as SYN without ACK.](images/ws-04-syn.png)
 
-*Every connection this machine opened: SYN without ACK.*
+*Every connection this machine opened shows as SYN without ACK.*
 
 Plain web traffic shows the host and the page.
 
-![Plain HTTP: the host and the page asked for.](images/ws-05-http.png)
+![Plain HTTP shows the host and the page asked for.](images/ws-05-http.png)
 
-*Plain HTTP: the host and the page asked for.*
+*Plain HTTP shows the host and the page asked for.*
 
 Without Encrypted Client Hello, encrypted traffic still shows the server's name.
 
@@ -109,9 +109,9 @@ Here are the filters we used.
 
 Wireshark opens the same file in a window.
 
-![The same filters go in this bar. Date and time, as his notes asked: -t ad.](images/ws-08-gui.png)
+![The same filters go in this bar. Date and time, as his notes asked, come from -t ad.](images/ws-08-gui.png)
 
-*The same filters go in this bar. Date and time, as his notes asked: -t ad.*
+*The same filters go in this bar. Date and time, as his notes asked, come from -t ad.*
 
 His incident response notes set the time to date and time first. His notes went through these menus one by one.
 
@@ -127,7 +127,7 @@ His incident response notes set the time to date and time first. His notes went 
 One change to his habit.
 
 > **Rahim ran sudo wireshark. Run the window as yourself instead**  
-> Wireshark's own advice: only dumpcap needs privileges to capture. The rest of Wireshark is far safer as a normal user.
+> Wireshark's own advice is that only dumpcap needs privileges to capture. The rest of Wireshark is far safer as a normal user.
 
 When we were done, we cleaned up.
 

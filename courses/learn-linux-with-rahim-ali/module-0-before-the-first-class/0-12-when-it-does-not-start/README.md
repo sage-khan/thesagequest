@@ -43,9 +43,9 @@ Beside every kernel there is a recovery mode. It opens a small menu with repair 
 
 What if the computer starts, but the screen stays black? Often it is the graphics driver. Open the boot menu, press the letter E on the first line, and go to the line that begins with the word linux. At its end, type a space, and then the word nomodeset. Then press the key F10, and the computer starts.
 
-![The line that begins with linux. At its end: a space, then nomodeset.](images/repair-09-nomodeset-typed.png)
+![The line that begins with linux. At its end you add a space, then nomodeset.](images/repair-09-nomodeset-typed.png)
 
-*The line that begins with linux. At its end: a space, then nomodeset.*
+*The line that begins with linux. At its end you add a space, then nomodeset.*
 
 Now the kernel leaves the picture as the firmware made it. It is slow, but you can see. And it holds for one start only. The next start is as it was before.
 
@@ -56,9 +56,9 @@ Now the kernel leaves the picture as the firmware made it. It is slow, but you c
 
 Now the bad case. We took a copy of our test computer, and we hid its boot loader on purpose. This is what came. The firmware finds nothing to start.
 
-![No system found. A laptop often says: No bootable device.](images/repair-13-firmware-finds-nothing.png)
+![No system found. A laptop often says "No bootable device".](images/repair-13-firmware-finds-nothing.png)
 
-*No system found. A laptop often says: No bootable device.*
+*No system found. A laptop often says "No bootable device".*
 
 The files are still there. Only the way to them is missing. We repair it from the stick, in five steps.
 

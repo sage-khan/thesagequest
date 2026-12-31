@@ -82,13 +82,13 @@ And the file system is almost three times its size. One volume now sits on two d
 ZFS does all of this in one tool.
 
 > **ZFS is the volume manager and the file system in one**  
-> It pools disks, can keep copies, checks every block with a checksum and takes snapshots. Package: zfsutils-linux.
+> It pools disks, can keep copies, checks every block with a checksum and takes snapshots. It comes in the zfsutils-linux package.
 
 We wipe the two disks and make a pool.
 
-![One command: a pool called tank, mirrored on two disks. Both disks hold the same data. One can fail. No errors.](images/zfs-01-pool.png)
+![One command makes a pool called tank, mirrored on two disks. Both disks hold the same data. One can fail. No errors.](images/zfs-01-pool.png)
 
-*One command: a pool called tank, mirrored on two disks. Both disks hold the same data. One can fail. No errors.*
+*One command makes a pool called tank, mirrored on two disks. Both disks hold the same data. One can fail. No errors.*
 
 A mirror. Each disk keeps a full copy. And the pool is healthy. Make a file system in the pool.
 
@@ -128,8 +128,8 @@ And the data is compressed on its own. So which one to use?
 
 Whichever you choose, keep an eye on the space.
 
-> **Watch the space: df -h for file systems, zfs list for pools**  
-> From lesson 1.4: du -sh shows what one folder takes.
+> **Watch the space with df -h for file systems and zfs list for pools**  
+> As in lesson 1.4, du -sh shows what one folder takes.
 
 ## Snapshots for investigators
 

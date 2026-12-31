@@ -35,9 +35,9 @@ ps -f
 
 On the lab machine, the whole list.
 
-![ps aux lists every process: who owns it, its PID, its share of CPU and memory. PID 1 is systemd, the first process. Names in brackets are threads of the kernel itself.](images/proc-06-psaux.png)
+![ps aux lists every process with its owner, its PID, and its share of CPU and memory. PID 1 is systemd, the first process. Names in brackets are threads of the kernel itself.](images/proc-06-psaux.png)
 
-*ps aux lists every process: who owns it, its PID, its share of CPU and memory. PID 1 is systemd, the first process. Names in brackets are threads of the kernel itself.*
+*ps aux lists every process with its owner, its PID, and its share of CPU and memory. PID 1 is systemd, the first process. Names in brackets are threads of the kernel itself.*
 
 Number one is systemd. And the kernel runs threads of its own. His notes wrote it with a dash.
 
@@ -60,9 +60,9 @@ Here, one parent with many children. ps can also choose its columns and sort the
 
 top keeps the list moving, updated every few seconds.
 
-![top: how long the machine has been up, the load, and how many tasks. Memory and swap. Then the processes, busiest first. Press q to leave.](images/proc-02-top.png)
+![top opens with how long the machine has been up, the load, and how many tasks. Memory and swap. Then the processes, busiest first. Press q to leave.](images/proc-02-top.png)
 
-*top: how long the machine has been up, the load, and how many tasks. Memory and swap. Then the processes, busiest first. Press q to leave.*
+*top opens with how long the machine has been up, the load, and how many tasks. Memory and swap. Then the processes, busiest first. Press q to leave.*
 
 Below that, memory. And the busiest processes. In class he used htop, a friendlier top that also runs in the terminal. Ubuntu does not install it. sudo apt install htop adds it.
 
@@ -72,9 +72,9 @@ Below that, memory. And the busiest processes. In class he used htop, a friendli
 
 Keep this number in mind. For memory alone, there is free.
 
-![free -h: memory in human sizes.](images/proc-03-free.png)
+![free -h gives memory in human sizes.](images/proc-03-free.png)
 
-*free -h: memory in human sizes.*
+*free -h gives memory in human sizes.*
 
 One column matters most.
 
@@ -83,9 +83,9 @@ One column matters most.
 
 For disk space, df.
 
-![df -h: room left on each file system.](images/proc-04-df.png)
+![df -h shows the room left on each file system.](images/proc-04-df.png)
 
-*df -h: room left on each file system.*
+*df -h shows the room left on each file system.*
 
 And uptime gives the load.
 

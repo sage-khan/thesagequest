@@ -46,9 +46,9 @@ A star means every value. His notes point to crontab.guru for checking a line.
 
 Like his assignment, we let cron run a script.
 
-![A one-line script: append the time to a file.](images/cron-04-script.png)
+![A one-line script appends the time to a file.](images/cron-04-script.png)
 
-*A one-line script: append the time to a file.*
+*A one-line script appends the time to a file.*
 
 Now install the table.
 
@@ -86,9 +86,9 @@ His assignment was a real backup.
 
 The file name carried the date. His format had a small slip.
 
-![The date format of the notes: Dec, the month again, and seconds since 1970.](images/cron-02-wrong.png)
+![The date format of the notes gives Dec, the month again, and seconds since 1970.](images/cron-02-wrong.png)
 
-*The date format of the notes: Dec, the month again, and seconds since 1970.*
+*The date format of the notes gives Dec, the month again, and seconds since 1970.*
 
 This is the one he meant.
 

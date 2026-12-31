@@ -79,7 +79,7 @@ A Qt program on GNOME still works. apt brings the Qt libraries with it, as a dep
 
 Then he went deeper, into how a window reaches the screen. For decades, the answer was X.
 
-> **X11: programs ask an X server to draw for them**  
+> **In X11, programs ask an X server to draw for them**  
 > X began at MIT in 1984, X11 came in 1987, both made to work over a network. The program and the screen could be on different machines.
 
 On a single desktop, the server in the middle was one step too many. That is why Wayland was made.

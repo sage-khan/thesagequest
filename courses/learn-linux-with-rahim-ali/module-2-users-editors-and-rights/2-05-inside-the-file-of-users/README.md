@@ -16,9 +16,9 @@ sudo userdel -r trainee 2>/dev/null; cd
 
 Rahim asked the class to print one file with cat, and said we would spend the evening on it. slash etc slash passwd.
 
-![Two lines of /etc/passwd: root and the lab's own user.](images/users3-01-passwd.png)
+![Two lines of /etc/passwd, for root and the lab's own user.](images/users3-01-passwd.png)
 
-*Two lines of /etc/passwd: root and the lab's own user.*
+*Two lines of /etc/passwd, for root and the lab's own user.*
 
 One line per user, the fields separated by colons. He called it a table you could open in a spreadsheet.
 
@@ -40,9 +40,9 @@ The name, then the letter x, the user number, the group number, a comment, the h
 
 In old Unix systems the password hash stood in the second field. Everyone may read this file, so the hashes moved.
 
-![Everyone may read /etc/passwd. /etc/shadow: root and the shadow group only.](images/users3-02-perms.png)
+![Everyone may read /etc/passwd. /etc/shadow is open to root and the shadow group only.](images/users3-02-perms.png)
 
-*Everyone may read /etc/passwd. /etc/shadow: root and the shadow group only.*
+*Everyone may read /etc/passwd. /etc/shadow is open to root and the shadow group only.*
 
 Into slash etc slash shadow, which only root and the shadow group can read. Here is the start of the line for this lab's user. The six between dollar signs means SHA five twelve. That came from the file that installed this lab.
 
@@ -86,9 +86,9 @@ whoami
 
 The command useradd takes its defaults from slash etc slash default slash useradd. On Ubuntu, the shell there is sh, not bash.
 
-![The defaults of useradd: the shell is /bin/sh.](images/users3-06-defaults.png)
+![Among the defaults of useradd, the shell is /bin/sh.](images/users3-06-defaults.png)
 
-*The defaults of useradd: the shell is /bin/sh.*
+*Among the defaults of useradd, the shell is /bin/sh.*
 
 So a plain useradd gives a user with sh, and no home folder at all.
 
@@ -104,9 +104,9 @@ With minus m it makes a home, and copies into it everything in slash etc slash s
 
 Put a folder there, and every new user gets it. Here we added Projects, then made the user rahim, with his name in the comment.
 
-![useradd -m with a comment: Rahim Ali is in field 5. The new home got everything in /etc/skel, the Projects folder too.](images/users3-08-useradd.png)
+![useradd -m with a comment puts Rahim Ali in field 5. The new home got everything in /etc/skel, the Projects folder too.](images/users3-08-useradd.png)
 
-*useradd -m with a comment: Rahim Ali is in field 5. The new home got everything in /etc/skel, the Projects folder too.*
+*useradd -m with a comment puts Rahim Ali in field 5. The new home got everything in /etc/skel, the Projects folder too.*
 
 Projects is in his home. Documents, Music and Pictures do not come from here. The desktop makes them at the first login.
 

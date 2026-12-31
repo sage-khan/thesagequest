@@ -8,14 +8,14 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
 
 Rahim opened this class with a warning. In December 2021 the world was talking about Log4j.
 
-> **December 2021: one line typed into a login form could take over a server**  
+> **In December 2021, one line typed into a login form could take over a server**  
 > Log4Shell, CVE-2021-44228, scored 10 out of 10. A logging library ran code it was sent. The patch came out in days. Finding every program that carried the library took far longer.
 
 Log4j is a library that writes log messages for programs written in Java. An attacker could type one special line into a login form. The server wrote it to its log, and the library fetched and ran the attacker's code. From there, a remote shell on the server. The patch came out in days. His point was the hard part. Nobody knew where to patch, because the library was hidden inside thousands of programs. So keep your machine updated. Our own lab machine, a few months after it was installed, had four hundred twenty eight updates waiting, three hundred twelve of them for security.
 
-![Our lab machine, a few months after install: 428 updates waiting, 312 of them security fixes.](images/pkg-00-banner.png)
+![Our lab machine, a few months after install, had 428 updates waiting, 312 of them security fixes.](images/pkg-00-banner.png)
 
-*Our lab machine, a few months after install: 428 updates waiting, 312 of them security fixes.*
+*Our lab machine, a few months after install, had 428 updates waiting, 312 of them security fixes.*
 
 ## Three families
 
@@ -41,9 +41,9 @@ When you do not know the exact name, search. Here, a small tool called tree.
 
 apt show tells you more before you install it. The name and the version.
 
-![apt show: the name and the version, 2.3.1. Ubuntu maintains it, from the Debian original. 125 kB on the disk.](images/pkg-02-show.png)
+![apt show gives the name and the version, 2.3.1. Ubuntu maintains it, from the Debian original. 125 kB on the disk.](images/pkg-02-show.png)
 
-*apt show: the name and the version, 2.3.1. Ubuntu maintains it, from the Debian original. 125 kB on the disk.*
+*apt show gives the name and the version, 2.3.1. Ubuntu maintains it, from the Debian original. 125 kB on the disk.*
 
 Who looks after it, and how much space it takes. His second way was installing from a file on the disk. apt download fetches the dot deb without installing it.
 
@@ -53,28 +53,28 @@ Who looks after it, and how much space it takes. His second way was installing f
 
 Then sudo apt install, dot slash, and the full file name. Rahim's warning holds here. Miss one dot, and apt looks for a package name instead of a file.
 
-![Install from the file: ./ tells apt this is a path, not a name. apt confirms it took the file.](images/pkg-04-install.png)
+![To install from the file, ./ tells apt this is a path, not a name. apt confirms it took the file.](images/pkg-04-install.png)
 
-*Install from the file: ./ tells apt this is a path, not a name. apt confirms it took the file.*
+*To install from the file, ./ tells apt this is a path, not a name. apt confirms it took the file.*
 
 dpkg, the lower tool under apt, tells you what is installed and which files a package put on the disk.
 
-![dpkg -l: ii means installed. dpkg -L: every file the package put on the disk.](images/pkg-05-dpkg.png)
+![In dpkg -l, ii means installed. dpkg -L lists every file the package put on the disk.](images/pkg-05-dpkg.png)
 
-*dpkg -l: ii means installed. dpkg -L: every file the package put on the disk.*
+*In dpkg -l, ii means installed. dpkg -L lists every file the package put on the disk.*
 
 Every file of tree, listed. And the tool itself. tree draws a folder and everything in it.
 
-![And the tool works: tree draws a folder and what is in it.](images/pkg-06-tree.png)
+![And the tool works, as tree draws a folder and what is in it.](images/pkg-06-tree.png)
 
-*And the tool works: tree draws a folder and what is in it.*
+*And the tool works, as tree draws a folder and what is in it.*
 
 ## Checking what is installed
 
 The package system also remembers what each file should look like. On a machine you suspect, that is a quick first look for a swapped program, though an intruder with root can change that record too.
 
 > **dpkg can check installed files against the md5 sums their packages brought**  
-> dpkg --verify prints only the files that differ; a 5 in the third place means the content changed. /var/log/dpkg.log keeps the date of every install and removal. A first look only: root can change both.
+> dpkg --verify prints only the files that differ; a 5 in the third place means the content changed. /var/log/dpkg.log keeps the date of every install and removal. It is a first look only, because root can change both.
 
 Update first, ask questions later. Next, we start writing shell scripts.
 

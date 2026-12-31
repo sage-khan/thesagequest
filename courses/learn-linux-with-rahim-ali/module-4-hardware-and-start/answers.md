@@ -28,7 +28,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 ## Lesson 4.5
 
-9. **c**, 2 GiB. 4,194,304 times 512 is 2,147,483,648 bytes. Divide by 1024 three times: 2 GiB.
+9. **c**, 2 GiB. 4,194,304 times 512 is 2,147,483,648 bytes. Divide by 1024 three times and you get 2 GiB.
 
 10. **c**, nothing. fdisk keeps changes in memory. Only w writes them.
 

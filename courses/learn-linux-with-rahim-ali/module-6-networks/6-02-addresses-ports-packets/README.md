@@ -8,16 +8,16 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md).
 
 Rahim's outline for week five is the internet protocol. Every packet starts with the same few facts. Where it comes from, and where it goes.
 
-> **Every TCP or UDP packet carries two addresses and two ports: from where, to where**  
+> **Every TCP or UDP packet carries two addresses and two ports, from where and to where**  
 > The address finds the machine. The port finds the program on it.
 
 ## IPv4 and IPv6
 
 Here is an IPv4 address. Four numbers, thirty two bits.
 
-![IPv4: four numbers, 32 bits. /24 is the CIDR prefix.](images/addr-01-v4.png)
+![IPv4 has four numbers, 32 bits. /24 is the CIDR prefix.](images/addr-01-v4.png)
 
-*IPv4: four numbers, 32 bits. /24 is the CIDR prefix.*
+*IPv4 has four numbers, 32 bits. /24 is the CIDR prefix.*
 
 IPv6 is four times as long, and written in hexadecimal.
 
@@ -32,9 +32,9 @@ IPv6 is four times as long, and written in hexadecimal.
 
 Our machine has IPv6 addresses too. The loopback is colon colon one.
 
-![ip -6 -br addr: ::1, the loopback, in IPv6. fe80: an address only for the local link.](images/addr-02-v6.png)
+![ip -6 -br addr shows ::1, the loopback, in IPv6. fe80 starts an address only for the local link.](images/addr-02-v6.png)
 
-*ip -6 -br addr: ::1, the loopback, in IPv6. fe80: an address only for the local link.*
+*ip -6 -br addr shows ::1, the loopback, in IPv6. fe80 starts an address only for the local link.*
 
 And this one starts with f e eight zero. It works only on the local link.
 
@@ -54,15 +54,15 @@ In class, Rahim asked how CIDR works. Slash sixteen or slash twenty four.
 The number after the slash counts the bits that name the network. The rest pick the machine.
 
 > **The number after the slash counts the bits that name the network**  
-> 10.0.2.15/24: the first 24 bits, 10.0.2, are the network. The last 8 bits pick the machine.
+> In 10.0.2.15/24, the first 24 bits, 10.0.2, are the network. The last 8 bits pick the machine.
 
 ## Ports
 
 Which ports are open on our machine? ss lists them.
 
-![Port 53: the local DNS stub from lesson 5.10. Port 631: the printing service, only on loopback.](images/addr-03-listen.png)
+![Port 53 is the local DNS stub from lesson 5.10. On port 631 the printing service listens, only on loopback.](images/addr-03-listen.png)
 
-*Port 53: the local DNS stub from lesson 5.10. Port 631: the printing service, only on loopback.*
+*Port 53 is the local DNS stub from lesson 5.10. On port 631 the printing service listens, only on loopback.*
 
 And the printing service, which listens only on loopback. The file slash e t c slash services names the well-known ports.
 
@@ -83,9 +83,9 @@ D N S on fifty three. And the web uses eighty and four four three. Port numbers 
 
 Now one live connection, to a download server.
 
-![ss -tn: our side 10.0.2.15:51892, their side port 443.](images/addr-05-conn.png)
+![ss -tn shows our side, 10.0.2.15:51892, and their side, port 443.](images/addr-05-conn.png)
 
-*ss -tn: our side 10.0.2.15:51892, their side port 443.*
+*ss -tn shows our side, 10.0.2.15:51892, and their side, port 443.*
 
 Our side took a port from Linux's own range.
 
@@ -139,7 +139,7 @@ Do these in your practice machine, not on a computer you depend on.
    - 256
    - 65,536
 
-   <details><summary>Answer</summary>256. 8 bits are left for machines: 2 to the 8th is 256. Two of them are kept for the network and broadcast.</details>
+   <details><summary>Answer</summary>256. 8 bits are left for machines, and 2 to the 8th is 256. Two of them are kept for the network and broadcast.</details>
 
 2. A machine is still running. What do you save first?
 

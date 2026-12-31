@@ -8,8 +8,8 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 0](../README.md).
 
 This lesson is for those who cannot install Linux on their computer. You can still learn everything in this course.
 
-> **An office laptop, a shared family computer, or no spare disk: Linux can still run inside Windows**  
-> Two ways: WSL 2, from Microsoft, or a virtual machine. Both leave your disk as it is.
+> **With an office laptop, a shared family computer or no spare disk, Linux can still run inside Windows**  
+> There are two ways, WSL 2 from Microsoft or a virtual machine, and both leave your disk as it is.
 
 There are two ways. Compare them.
 
@@ -67,7 +67,7 @@ A word on the licence.
 And one more habit.
 
 > **Take a snapshot before every risky exercise. One click takes you back**  
-> As lesson 0.1 put it: first try it, then break it, then install it.
+> As lesson 0.1 put it, first try it, then break it, then install it.
 
 No spare computer needed. Next, Part 1.
 

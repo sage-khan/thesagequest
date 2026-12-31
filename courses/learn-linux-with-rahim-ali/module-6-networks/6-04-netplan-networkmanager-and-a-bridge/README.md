@@ -20,9 +20,9 @@ The second hands every card over to NetworkManager. The first one asks for both 
 
 The second names the renderer, the program that carries the settings out.
 
-![renderer: who carries the settings out.](images/np-03-nm.png)
+![renderer says who carries the settings out.](images/np-03-nm.png)
 
-*renderer: who carries the settings out.*
+*renderer says who carries the settings out.*
 
 Desktops use NetworkManager. Servers usually use networkd.
 
@@ -53,9 +53,9 @@ Rahim made his bridge with the nmcli command. First the bridge itself.
 
 Then the card becomes its port.
 
-![The card becomes a port of br0. Answer: successfully added.](images/np-05-port.png)
+![The card becomes a port of br0, and the answer is "successfully added".](images/np-05-port.png)
 
-*The card becomes a port of br0. Answer: successfully added.*
+*The card becomes a port of br0, and the answer is "successfully added".*
 
 His script took the old connection down and the bridge up. At first, the bridge stays down.
 
@@ -76,9 +76,9 @@ Ours needed forty three seconds.
 
 Now the card carries no address.
 
-![The card has no address of its own now. The bridge has it: 10.0.2.16, a new one.](images/np-07-after.png)
+![The card has no address of its own now. The bridge now holds the address, 10.0.2.16, a new one.](images/np-07-after.png)
 
-*The card has no address of its own now. The bridge has it: 10.0.2.16, a new one.*
+*The card has no address of its own now. The bridge now holds the address, 10.0.2.16, a new one.*
 
 The bridge does, and it is a new one, because the bridge has its own hardware address. bridge link confirms the port.
 
@@ -123,9 +123,9 @@ And his bridge dot x m l tells KVM to use br0.
 
 When we were done, we deleted the bridge.
 
-![Bridge deleted: the card and its files are as before.](images/np-11-back.png)
+![With the bridge deleted, the card and its files are as before.](images/np-11-back.png)
 
-*Bridge deleted: the card and its files are as before.*
+*With the bridge deleted, the card and its files are as before.*
 
 ## Files that steer traffic
 
@@ -155,7 +155,7 @@ Do these in your practice machine, not on a computer you depend on.
    - puts the old settings back after 120 seconds
    - deletes the YAML file
 
-   <details><summary>Answer</summary>puts the old settings back after 120 seconds. That is the point of try: a way back if the new settings cut you off.</details>
+   <details><summary>Answer</summary>puts the old settings back after 120 seconds. That is the point of try, which gives a way back if the new settings cut you off.</details>
 
 2. Under a bridge, which one should ask for the address by DHCP?
 

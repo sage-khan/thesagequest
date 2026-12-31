@@ -62,9 +62,9 @@ Here the user nobody stands in for it. Turned away.
 
 He could have changed the owner, or opened the folder to everyone. Both open far more than needed. An access list adds rights for one more user, and changes nothing else. set F A C L, minus m to modify, u for user, the name, and the rights. x on the home folder to pass through it, r and x on the isos folder to look inside. get F A C L reads it back.
 
-![x on the home folder lets nobody pass through. r and x on isos let it look inside. getfacl shows the extra line: user nobody, r-x.](images/acl-03-setfacl.png)
+![x on the home folder lets nobody pass through. r and x on isos let it look inside. getfacl shows the extra line, which gives user nobody r-x.](images/acl-03-setfacl.png)
 
-*x on the home folder lets nobody pass through. r and x on isos let it look inside. getfacl shows the extra line: user nobody, r-x.*
+*x on the home folder lets nobody pass through. r and x on isos let it look inside. getfacl shows the extra line, which gives user nobody r-x.*
 
 There is the extra line. User nobody, r dash x. L S -l now shows a plus after the rights. That plus means, read the access list too.
 
@@ -75,7 +75,7 @@ There is the extra line. User nobody, r dash x. L S -l now shows a plus after th
 And nobody can see the ISO. One correction to his notes. They say u colon qemu, which is the name on Fedora. On Ubuntu, the user that runs virtual machines is called libvirt qemu.
 
 > **On Ubuntu, that user is libvirt-qemu**  
-> His notes say qemu, the name on Fedora and similar systems. On Ubuntu: setfacl -m u:libvirt-qemu:x on each folder on the way to the ISO.
+> His notes say qemu, the name on Fedora and similar systems. On Ubuntu it is setfacl -m u:libvirt-qemu:x on each folder on the way to the ISO.
 
 ## Setuid in the wrong place
 

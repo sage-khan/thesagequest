@@ -8,9 +8,9 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md).
 
 Rahim liked to say that every file has a signature. The name at the end, dot doc or dot text, does not decide what is inside.
 
-![A .doc name, but the file command reads the content: plain text. And /usr/bin/ls is a link, into the coreutils written in Rust that Ubuntu 26.04 uses.](images/help-07-file.png)
+![A .doc name, but the file command reads the content and finds plain text. And /usr/bin/ls is a link, into the coreutils written in Rust that Ubuntu 26.04 uses.](images/help-07-file.png)
 
-*A .doc name, but the file command reads the content: plain text. And /usr/bin/ls is a link, into the coreutils written in Rust that Ubuntu 26.04 uses.*
+*A .doc name, but the file command reads the content and finds plain text. And /usr/bin/ls is a link, into the coreutils written in Rust that Ubuntu 26.04 uses.*
 
 Here a plain text file was copied under a dot doc name. The file command reads the content and still says text. The same command looks at L S itself. On this Ubuntu it is a link, pointing to the new version of the basic commands, written in the Rust language.
 
@@ -29,9 +29,9 @@ You already know man. There are three more ways to ask, and each answers a diffe
 
 The command info opens the GNU manual, which is longer than the man page and has links inside it. The arrows move, Enter follows a link, and the letter q leaves.
 
-![info ls: the GNU manual of ls. Arrows to move, Enter on a link, q to leave.](images/help-06-info.png)
+![info ls opens the GNU manual of ls. Arrows to move, Enter on a link, q to leave.](images/help-06-info.png)
 
-*info ls: the GNU manual of ls. Arrows to move, Enter on a link, q to leave.*
+*info ls opens the GNU manual of ls. Arrows to move, Enter on a link, q to leave.*
 
 ## Five kinds of command
 
@@ -49,9 +49,9 @@ Not everything you type is a program. Bash knows five kinds of command.
 
 Rahim named four of them. The fifth is the keyword, a word of the bash language itself, such as if. To find out which kind a name is, ask the command type.
 
-![cd and pwd are built into bash. ls is an alias: Ubuntu adds --color=auto for you. if is a keyword of the bash language.](images/help-01-type.png)
+![cd and pwd are built into bash. ls is an alias, because Ubuntu adds --color=auto for you. if is a keyword of the bash language.](images/help-01-type.png)
 
-*cd and pwd are built into bash. ls is an alias: Ubuntu adds --color=auto for you. if is a keyword of the bash language.*
+*cd and pwd are built into bash. ls is an alias, because Ubuntu adds --color=auto for you. if is a keyword of the bash language.*
 
 cd and pwd are built into bash. L S is an alias. Ubuntu adds the colours for you. And if is a keyword of the shell.
 
@@ -79,9 +79,9 @@ Now try the manual page of cd.
 
 No manual entry. cd has no man page, because it is part of bash. For those commands, ask help. help cd, and bash describes its own command.
 
-![help cd: bash describes its own command.](images/help-05-helpcd.png)
+![With help cd, bash describes its own command.](images/help-05-helpcd.png)
 
-*help cd: bash describes its own command.*
+*With help cd, bash describes its own command.*
 
 His point was simple. If you have no Google, the system can still answer you, if you know how to ask.
 

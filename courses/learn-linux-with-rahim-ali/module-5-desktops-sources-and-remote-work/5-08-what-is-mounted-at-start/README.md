@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md).
 At the end of one class Rahim stopped and said, I am not sure I taught you this. Come to the whiteboard. It was this file.
 
 > **One file tells the machine what to mount, and where, every time it starts**  
-> A wrong line there can stop the start. Rahim's advice: practise in a virtual machine, and take a snapshot first.
+> A wrong line there can stop the start. Rahim advised practising in a virtual machine, with a snapshot taken first.
 
 And this is where it comes in when the machine starts.
 
@@ -50,9 +50,9 @@ Why the long numbers, and not simply sda?
 
 Here are our disks.
 
-![The system disk. A new disk: sda, with no file system yet.](images/fstab-02-lsblk.png)
+![The system disk. A new disk, sda, with no file system yet.](images/fstab-02-lsblk.png)
 
-*The system disk. A new disk: sda, with no file system yet.*
+*The system disk. A new disk, sda, with no file system yet.*
 
 And one we just plugged in. Each file system has its UUID.
 
@@ -76,9 +76,9 @@ Before touching fstab, keep a copy.
 
 Then add one line. Now check the file, before any restart.
 
-![No errors. After an edit: sudo systemctl daemon-reload.](images/fstab-06-verify.png)
+![No errors. After an edit, run sudo systemctl daemon-reload.](images/fstab-06-verify.png)
 
-*No errors. After an edit: sudo systemctl daemon-reload.*
+*No errors. After an edit, run sudo systemctl daemon-reload.*
 
 And one more thing it tells us. Mount everything in the file.
 

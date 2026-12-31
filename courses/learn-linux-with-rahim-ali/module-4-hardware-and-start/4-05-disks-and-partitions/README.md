@@ -126,9 +126,9 @@ We make FAT32 on the first and ext4 on the second, both with sudo. Then lsblk sh
 
 And the second. Mount it, and it is ready to use.
 
-![Mounted on /mnt: 989 MB of room, almost all free.](images/usb-15-mount.png)
+![Mounted on /mnt, it has 989 MB of room, almost all free.](images/usb-15-mount.png)
 
-*Mounted on /mnt: 989 MB of room, almost all free.*
+*Mounted on /mnt, it has 989 MB of room, almost all free.*
 
 Two things from his class need an update.
 
@@ -144,9 +144,9 @@ In forensics, the disk you investigate is evidence. Nothing may be written to it
 
 First, write down which disk it is, by its model and its serial number.
 
-![Model and serial: this exact disk goes into the notes.](images/thread-01-ident.png)
+![The model and serial put this exact disk into the notes.](images/thread-01-ident.png)
 
-*Model and serial: this exact disk goes into the notes.*
+*The model and serial put this exact disk into the notes.*
 
 Then tell the kernel to make it read-only, and check.
 
@@ -162,9 +162,9 @@ One means read-only. Now even root cannot write to it.
 
 And lsblk shows the same.
 
-![lsblk shows it too: RO 1.](images/thread-04-ro.png)
+![lsblk shows it too, with RO 1.](images/thread-04-ro.png)
 
-*lsblk shows it too: RO 1.*
+*lsblk shows it too, with RO 1.*
 
 Do this before mounting. Rahim's forensics kit also asked for a working hardware write blocker.
 
@@ -192,7 +192,7 @@ Do these in your practice machine, not on a computer you depend on.
    - 2 GiB
    - 4 GiB
 
-   <details><summary>Answer</summary>2 GiB. 4,194,304 times 512 is 2,147,483,648 bytes. Divide by 1024 three times: 2 GiB.</details>
+   <details><summary>Answer</summary>2 GiB. 4,194,304 times 512 is 2,147,483,648 bytes. Divide by 1024 three times and you get 2 GiB.</details>
 
 2. You typed n, t and a in fdisk, then pressed q. What changed on the disk?
 

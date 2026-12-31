@@ -179,7 +179,7 @@ Questions from the lessons of [Module 3](README.md). Write down a letter for eac
    ```
 
    - a) it finds both
-   - b) an error: paths must precede expression
+   - b) an error, "paths must precede expression"
    - c) it finds every zip on the disk
    - d) nothing at all
 
@@ -203,7 +203,7 @@ Questions from the lessons of [Module 3](README.md). Write down a letter for eac
    ```
 
    - a) 10
-   - b) an error: value too great for base
+   - b) an error, "value too great for base"
    - c) 091
    - d) 9
 

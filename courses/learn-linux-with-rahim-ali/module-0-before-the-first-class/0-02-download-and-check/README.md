@@ -127,9 +127,9 @@ You can check the signature too. First, gpg fetches the two signing keys of Ubun
 
 Then it checks the list against its signature. Good signature, made with the image key of Ubuntu.
 
-![Good signature: the list was signed with the image key of Ubuntu. The warning only says that you have not signed this key yourself. Compare the fingerprint with the one on the Ubuntu page.](images/gpg-02-verify.png)
+!["Good signature" means the list was signed with the image key of Ubuntu. The warning only says that you have not signed this key yourself. Compare the fingerprint with the one on the Ubuntu page.](images/gpg-02-verify.png)
 
-*Good signature: the list was signed with the image key of Ubuntu. The warning only says that you have not signed this key yourself. Compare the fingerprint with the one on the Ubuntu page.*
+*"Good signature" means the list was signed with the image key of Ubuntu. The warning only says that you have not signed this key yourself. Compare the fingerprint with the one on the Ubuntu page.*
 
 The warning under it sounds worse than it is. It only says that you have not signed this key yourself. What counts is the fingerprint of the key. It must be the one that Ubuntu prints on its own page about checking a download.
 

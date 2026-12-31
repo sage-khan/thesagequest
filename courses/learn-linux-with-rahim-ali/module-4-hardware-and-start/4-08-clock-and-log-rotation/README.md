@@ -44,15 +44,15 @@ His manual named the program that keeps the clock right. On today's Ubuntu it is
 
 chrony asks Ubuntu's time servers, and checks their answers.
 
-![Ubuntu's time servers, with nts: the answers are authenticated, so nobody on the way can fake the time.](images/time-07-nts.png)
+![Ubuntu's time servers carry nts, which means the answers are authenticated, so nobody on the way can fake the time.](images/time-07-nts.png)
 
-*Ubuntu's time servers, with nts: the answers are authenticated, so nobody on the way can fake the time.*
+*Ubuntu's time servers carry nts, which means the answers are authenticated, so nobody on the way can fake the time.*
 
 chronyc tracking shows how well it is doing.
 
-![The server we follow now. Stratum 3: two hops below a stratum 1 server. Off by three ten-thousandths of a second.](images/time-04-track.png)
+![The server we follow now. Stratum 3 is two hops below a stratum 1 server. Off by three ten-thousandths of a second.](images/time-04-track.png)
 
-*The server we follow now. Stratum 3: two hops below a stratum 1 server. Off by three ten-thousandths of a second.*
+*The server we follow now. Stratum 3 is two hops below a stratum 1 server. Off by three ten-thousandths of a second.*
 
 How far it is from the source of time. And how far off our clock is. Its settings file is short.
 
@@ -62,9 +62,9 @@ How far it is from the source of time. And how far off our clock is. Its setting
 
 One line keeps the hardware clock in step. And one allows a jump at start. The manual also installs a time server called ntp.
 
-![The ntp package from his manual: nothing to install. ntpsec replaced it.](images/time-08-ntp.png)
+![The ntp package from his manual has nothing left to install. ntpsec replaced it.](images/time-08-ntp.png)
 
-*The ntp package from his manual: nothing to install. ntpsec replaced it.*
+*The ntp package from his manual has nothing left to install. ntpsec replaced it.*
 
 A newer version took its place.
 
@@ -101,9 +101,9 @@ How often, and how many to keep. And how to store them. Who runs it?
 
 We tried it on a small log of our own, without sudo.
 
-![A rule for a log of our own: two old copies, compressed.](images/time-23-zcat.png)
+![A rule for a log of our own keeps two old copies, compressed.](images/time-23-zcat.png)
 
-*A rule for a log of our own: two old copies, compressed.*
+*A rule for a log of our own keeps two old copies, compressed.*
 
 Here is the first run.
 

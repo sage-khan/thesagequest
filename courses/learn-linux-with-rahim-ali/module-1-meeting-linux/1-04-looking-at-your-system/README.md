@@ -18,9 +18,9 @@ Wayland. For the commands in this course, it makes no difference.
 
 Now the first question. How long has this machine been running, and how busy is it? Type uptime.
 
-![The time, how long the machine has run, and how many users are logged in. The load average: three numbers.](images/sys-02-uptime.png)
+![The time, how long the machine has run, and how many users are logged in. The load average is three numbers.](images/sys-02-uptime.png)
 
-*The time, how long the machine has run, and how many users are logged in. The load average: three numbers.*
+*The time, how long the machine has run, and how many users are logged in. The load average is three numbers.*
 
 The time now, how long the machine has been up, and how many users are logged in. And then three numbers, the load average. Learn to read them once, and you will read them for the rest of your life. The first number covers the last minute. The second covers five minutes, and the third, fifteen minutes.
 
@@ -45,15 +45,15 @@ Six. A load of about two leaves most of them free. A load above six means that w
 
 The most common problem in a terminal is not knowing where you are. pwd tells you, print working directory.
 
-![pwd: the folder you stand in. whoami: the name you work under. hostname: the name of the machine.](images/sys-04-where-who.png)
+![pwd prints the folder you stand in. whoami gives the name you work under. hostname tells you the name of the machine.](images/sys-04-where-who.png)
 
-*pwd: the folder you stand in. whoami: the name you work under. hostname: the name of the machine.*
+*pwd prints the folder you stand in. whoami gives the name you work under. hostname tells you the name of the machine.*
 
 Slash home slash student. Every user has a home folder like this. whoami gives the name you work under. And hostname gives the name of the machine. You see both in the prompt already, but some shells do not show them, and scripts need them as plain answers. One more, which you will use again and again. uname -a.
 
-![uname -a: everything at once. Kernel, machine name, version, date of the build, processor. uname -r: only the version of the kernel, 7.0. uname -v: the build that Ubuntu made, and when.](images/sys-06-uname-rv.png)
+![uname -a shows everything at once. Kernel, machine name, version, date of the build, processor. uname -r gives only the version of the kernel, 7.0. uname -v tells which build Ubuntu made, and when.](images/sys-06-uname-rv.png)
 
-*uname -a: everything at once. Kernel, machine name, version, date of the build, processor. uname -r: only the version of the kernel, 7.0. uname -v: the build that Ubuntu made, and when.*
+*uname -a shows everything at once. Kernel, machine name, version, date of the build, processor. uname -r gives only the version of the kernel, 7.0. uname -v tells which build Ubuntu made, and when.*
 
 Kernel, machine name, version, the date of the build and the processor, all in one line. When you only need the version, uname -r. Seven point zero. And uname minus v shows the build that Ubuntu made, and when it was made. Which distribution are we on? l s b underscore release -a.
 
@@ -67,9 +67,9 @@ This is Ubuntu 26.04. And the last line is the code name, resolute. You met that
 
 How much memory is there? Type free.
 
-![free on its own counts memory in kibibytes. Hard to read. free -h: the same in units a human reads. 5.3 GiB in all, 4.1 available.](images/sys-09-free-h.png)
+![free on its own counts memory in kibibytes. Hard to read. With free -h you get the same in units a human reads. 5.3 GiB in all, 4.1 available.](images/sys-09-free-h.png)
 
-*free on its own counts memory in kibibytes. Hard to read. free -h: the same in units a human reads. 5.3 GiB in all, 4.1 available.*
+*free on its own counts memory in kibibytes. Hard to read. With free -h you get the same in units a human reads. 5.3 GiB in all, 4.1 available.*
 
 Long numbers, counted in kibibytes. Add -h, for human-readable. Five point three in all, and four point one available. Much better. A short rule on the way. One dash goes before a single letter, two dashes before a whole word. Minus h and minus minus human mean the same.
 
@@ -83,9 +83,9 @@ Long numbers, counted in kibibytes. Add -h, for human-readable. Five point three
 
 For the disks, use d f, with the same -h.
 
-![The main part of the disk, 58 GB, mounted on /, the top of the whole tree. A second part of the same disk, mounted at /boot/efi inside that tree. Not a shortcut: the whole partition sits there.](images/sys-10-df-h.png)
+![The main part of the disk, 58 GB, mounted on /, the top of the whole tree. A second part of the same disk, mounted at /boot/efi inside that tree. It is not a shortcut, as the whole partition sits there.](images/sys-10-df-h.png)
 
-*The main part of the disk, 58 GB, mounted on /, the top of the whole tree. A second part of the same disk, mounted at /boot/efi inside that tree. Not a shortcut: the whole partition sits there.*
+*The main part of the disk, 58 GB, mounted on /, the top of the whole tree. A second part of the same disk, mounted at /boot/efi inside that tree. It is not a shortcut, as the whole partition sits there.*
 
 Look at the last column, mounted on. The main part of the disk sits at slash, the top of the whole tree. A second part of the same disk sits at slash boot slash e f i, inside that tree. It is not a shortcut. The whole partition is there. Even a drive on the network can be mounted into a folder like this.
 

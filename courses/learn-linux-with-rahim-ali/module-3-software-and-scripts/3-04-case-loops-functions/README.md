@@ -124,7 +124,7 @@ double() { echo $(( $1 * 2 )); }; x=$(double 21); echo "x is $x"
 Forty two. Remember it this way.
 
 > **return gives a number. echo gives the answer**  
-> return sets a status from 0 to 255, read with $?. To hand back text or a big number, print it and catch it: x=$(double 21).
+> return sets a status from 0 to 255, read with $?. To hand back text or a big number, print it and catch it, as in x=$(double 21).
 
 ## A loop for investigators
 

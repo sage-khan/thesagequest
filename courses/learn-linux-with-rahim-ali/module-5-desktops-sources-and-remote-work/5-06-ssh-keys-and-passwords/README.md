@@ -8,26 +8,26 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md).
 
 Typing a password for every server gets old fast. Rahim showed the better way. A pair of keys.
 
-> **A key pair: a private key you keep, a public key you give away**  
+> **A key pair is a private key you keep and a public key you give away**  
 > The server holds your public key. Only your private key can answer its challenge.
 
 One command makes them.
 
-![Today the default is an Ed25519 key. Then a passphrase, or none. Two files: the private key and the .pub.](images/keys-01-keygen.png)
+![Today the default is an Ed25519 key. Then a passphrase, or none. Two files appear, the private key and the .pub.](images/keys-01-keygen.png)
 
-*Today the default is an Ed25519 key. Then a passphrase, or none. Two files: the private key and the .pub.*
+*Today the default is an Ed25519 key. Then a passphrase, or none. Two files appear, the private key and the .pub.*
 
 It asks for a passphrase. And saves two files. As he said, the one without .pub is your private key.
 
-![The private key: only you can read it. The public key ends in .pub.](images/keys-02-files.png)
+![Only you can read the private key. The public key ends in .pub.](images/keys-02-files.png)
 
-*The private key: only you can read it. The public key ends in .pub.*
+*Only you can read the private key. The public key ends in .pub.*
 
 The other one you can share. This is all of it.
 
-![One line: the type, the key, and a comment.](images/keys-03-pub.png)
+![One line holds the type, the key, and a comment.](images/keys-03-pub.png)
 
-*One line: the type, the key, and a comment.*
+*One line holds the type, the key, and a comment.*
 
 About that passphrase.
 
@@ -36,7 +36,7 @@ About that passphrase.
 
 And one thing he stressed.
 
-> **A cloud server asks for your key: give it the .pub, never the private one**  
+> **When a cloud server asks for your key, give it the .pub, never the private one**  
 > Rahim's rule, and the one that matters most.
 
 ## Copying the key
@@ -58,7 +58,7 @@ Once. And logged in again.
 For the passwords you still need, he was strict.
 
 > **Where you still need a password, make it long and random**  
-> His advice: at least 30 characters, kept in a password manager, pasted in, never memorised.
+> He advised at least 30 characters, kept in a password manager, pasted in, never memorised.
 
 In the terminal, the tool pwgen makes them.
 

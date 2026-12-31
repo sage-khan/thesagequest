@@ -32,20 +32,20 @@ And by who is allowed to reach them.
 
 Here is the address of our machine.
 
-![Our machine: 10.0.2.15.](images/nets-01-addr.png)
+![Our machine has 10.0.2.15.](images/nets-01-addr.png)
 
-*Our machine: 10.0.2.15.*
+*Our machine has 10.0.2.15.*
 
 It starts with ten, so it is private.
 
 > **10.0.2.15 is a private address. Nobody on the internet can reach it directly**  
-> Three blocks are kept for private networks: 10/8, 172.16/12 and 192.168/16 (RFC 1918). The router swaps them for its public address with NAT.
+> Three blocks, 10/8, 172.16/12 and 192.168/16, are kept for private networks (RFC 1918). The router swaps them for its public address with NAT.
 
 Where do packets go? Everything that is not local goes to the router.
 
-![default: everything else goes to the router, 10.0.2.2. Our own LAN, 10.0.2.0/24, reached directly.](images/nets-01-addr.png)
+![The default line sends everything else to the router, 10.0.2.2. Our own LAN, 10.0.2.0/24, reached directly.](images/nets-01-addr.png)
 
-*default: everything else goes to the router, 10.0.2.2. Our own LAN, 10.0.2.0/24, reached directly.*
+*The default line sends everything else to the router, 10.0.2.2. Our own LAN, 10.0.2.0/24, reached directly.*
 
 Machines on our own network are reached directly. The router answers.
 
@@ -56,7 +56,7 @@ Machines on our own network are reached directly. The router answers.
 And through it we reach a web site. So our lab is a small home network.
 
 > **Our lab machine sits in a small home network of its own**  
-> QEMU plays the router: firewall and DHCP at 10.0.2.2, DNS at 10.0.2.3. Nothing gets in from outside, and ping goes no further than the router, unless the host allows ping sockets.
+> QEMU plays the router, with firewall and DHCP at 10.0.2.2 and DNS at 10.0.2.3. Nothing gets in from outside, and ping goes no further than the router, unless the host allows ping sockets.
 
 ## From home to the office
 

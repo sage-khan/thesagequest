@@ -13,7 +13,7 @@ In the last lesson we made a stick with Ventoy. Today we do the same job with Ru
 
 When you start it, Windows asks for permission and shows who made the program. It should say Akeo Consulting. If it says something else, stop there.
 
-> **Windows should name the maker: Akeo Consulting**  
+> **Windows should name Akeo Consulting as the maker**  
 > That is the name in the signature of the real Rufus. If you see another name, or none, close the window.
 
 ## The window

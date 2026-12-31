@@ -28,7 +28,7 @@ echo $(2+2)
 
 Command not found. Dollar with one bracket runs a command and puts its output in place. Dollar with two brackets does arithmetic.
 
-> **Two brackets for a sum: $((2+2))**  
+> **Two brackets make a sum, as in $((2+2))**  
 > With one bracket, $(2+2), bash runs a command called 2+2 and puts its output there. There is no such command.
 
 ## Variables and braces
@@ -144,7 +144,7 @@ echo ${!B}
 
 B gives A. With an exclamation mark, bash follows the name and gives ten. His notes used eval for this. The exclamation mark does it without running anything.
 
-> **${!B}: the value of the variable whose name is in B**  
+> **${!B} gives the value of the variable whose name is in B**  
 > A=10 and B=A. $B gives A, ${!B} gives 10. Older notes use eval for this. ${!B} does it without running anything.
 
 ## Output from other programs
@@ -195,7 +195,7 @@ Do these in your practice machine, not on a computer you depend on.
    - hussain
    - nothing
 
-   <details><summary>Answer</summary>mustansar. No start means 0. Nine letters: m u s t a n s a r.</details>
+   <details><summary>Answer</summary>mustansar. No start means 0. That makes nine letters, m u s t a n s a r.</details>
 
 2. What does this print?
 

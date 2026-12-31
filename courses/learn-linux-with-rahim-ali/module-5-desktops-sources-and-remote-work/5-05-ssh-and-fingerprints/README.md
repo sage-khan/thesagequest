@@ -9,7 +9,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 5](../README.md).
 To work on a server, we connect to it from our own machine. Rahim began with the oldest way, and why not to use it. The oldest way is Telnet, which sends everything in plain text.
 
 > **telnet sends everything in clear text, passwords too**  
-> Anyone on the path can read it. Rahim's advice: do not turn it on.
+> Anyone on the path can read it. Rahim's advice is not to turn it on.
 
 The way to use is SSH, the secure shell.
 
@@ -26,9 +26,9 @@ First, the two halves on our machine.
 
 A desktop has no SSH server. His lecture installs it with apt.
 
-![After apt install openssh-server: the socket and the service.](images/ssh-02-active.png)
+![After apt install openssh-server, the socket and the service are both active.](images/ssh-02-active.png)
 
-*After apt install openssh-server: the socket and the service.*
+*After apt install openssh-server, the socket and the service are both active.*
 
 It listens on its own port.
 
@@ -116,9 +116,9 @@ It may be a man in the middle. Or a key that really changed. If you know why, re
 
 Before trusting the new key, reach the server another way and check the key there.
 
-![On the server itself, by another way in: the new fingerprint.](images/ssh-13-newfp.png)
+![On the server itself, reached by another way in, we read the new fingerprint.](images/ssh-13-newfp.png)
 
-*On the server itself, by another way in: the new fingerprint.*
+*On the server itself, reached by another way in, we read the new fingerprint.*
 
 Then compare.
 
@@ -128,7 +128,7 @@ Then compare.
 
 ## Locking it down
 
-His lecture ended with two settings. Note the first one: it must say no.
+His lecture ended with two settings. Note the first one, which must say no.
 
 **Lock the server down**
 
@@ -142,14 +142,14 @@ His lecture ended with two settings. Note the first one: it must say no.
 
 The server also writes down every login.
 
-> **Every SSH login leaves a line: who, from where, and when**  
+> **Every SSH login leaves a line with who, from where, and when**  
 > In an investigation, these lines show how someone came in, and from which machine they moved on.
 
 We logged in once to our own machine. The journal shows the login, the user, and where it came from.
 
-![When, who and from where: 00:35, student, 127.0.0.1.](images/thread-05-accepted.png)
+![At 00:35, student logged in from 127.0.0.1.](images/thread-05-accepted.png)
 
-*When, who and from where: 00:35, student, 127.0.0.1.*
+*At 00:35, student logged in from 127.0.0.1.*
 
 Older guides use the command last, which Ubuntu today does not install.
 

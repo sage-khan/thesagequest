@@ -244,11 +244,11 @@ Do these in your practice machine, not on a computer you depend on.
    ```
 
    - 10
-   - an error: value too great for base
+   - an error, "value too great for base"
    - 091
    - 9
 
-   <details><summary>Answer</summary>an error: value too great for base. A leading zero makes 09 an octal number, and octal has no 9. 10#09 gives 9.</details>
+   <details><summary>Answer</summary>an error, "value too great for base". A leading zero makes 09 an octal number, and octal has no 9. 10#09 gives 9.</details>
 
 2. What does bash print?
 

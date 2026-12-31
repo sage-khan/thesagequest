@@ -117,7 +117,7 @@ Ampersand arrow is short for arrow file, two arrow ampersand one. You will see t
 Redirection has one more use. Someone who investigates a machine has to show later what they ran and what it said.
 
 > **If it was not written down, it did not happen**  
-> An investigator sends output to the screen and the notes at once: date -u | tee -a notes.txt, then each command the same way. tee -a adds, it never overwrites.
+> An investigator sends output to the screen and the notes at once with date -u | tee -a notes.txt, then each command the same way. tee -a adds, it never overwrites.
 
 One arrow writes, two arrows add. In the next lesson, the special rights beyond r, w and x.
 

@@ -17,11 +17,11 @@ And a unit is more than a service.
 
 *Units on the lab machine, by type. Services are only one kind.*
 
-His example was a service anyway, so we take one that runs on every Ubuntu machine: cron.
+His example was a service anyway, so we take cron, which runs on every Ubuntu machine.
 
-![Loaded: where its unit file is, and enabled, so it starts at boot. Active: running now, and since when. The process behind the service.](images/svc-01-status.png)
+![The Loaded line says where its unit file is, and that it is enabled, so it starts at boot. Active says it is running now, and since when. The process behind the service.](images/svc-01-status.png)
 
-*Loaded: where its unit file is, and enabled, so it starts at boot. Active: running now, and since when. The process behind the service.*
+*The Loaded line says where its unit file is, and that it is enabled, so it starts at boot. Active says it is running now, and since when. The process behind the service.*
 
 Read the second line. And a process number, as in the last lesson. At the bottom, the latest messages.
 
@@ -31,14 +31,14 @@ Read the second line. And a process number, as in the last lesson. At the bottom
 
 For a short answer, ask one question at a time.
 
-![Two separate questions: running now, and starting at boot.](images/svc-02-isen.png)
+![Running now and starting at boot are two separate questions.](images/svc-02-isen.png)
 
-*Two separate questions: running now, and starting at boot.*
+*Running now and starting at boot are two separate questions.*
 
 The cron program is a daemon.
 
 > **A service that waits in the background is called a daemon**  
-> Many daemon names end in d, like sshd. Not all: cron's does not.
+> Many daemon names end in d, like sshd. Not all of them, since cron's does not.
 
 ## What runs, what starts
 
@@ -88,9 +88,9 @@ Restart, enable and disable work the same way. We stopped cron on the lab machin
 
 And started it again. systemctl cat shows the unit file behind it.
 
-![ExecStart: the program the service runs. Restart it if it fails. enable hooks it into this target, the normal start of the system.](images/svc-06-cat.png)
+![ExecStart names the program the service runs. Restart it if it fails. enable hooks it into this target, the normal start of the system.](images/svc-06-cat.png)
 
-*ExecStart: the program the service runs. Restart it if it fails. enable hooks it into this target, the normal start of the system.*
+*ExecStart names the program the service runs. Restart it if it fails. enable hooks it into this target, the normal start of the system.*
 
 If it crashes, systemd brings it back. And the last part is what enable uses.
 
@@ -98,9 +98,9 @@ If it crashes, systemd brings it back. And the last part is what enable uses.
 
 systemd keeps a journal, and journalctl reads it. Our user is in the adm group, so it may read all of it.
 
-![journalctl -u: the log of one unit. Our stop and start are there.](images/svc-10-junit.png)
+![journalctl -u shows the log of one unit. Our stop and start are there.](images/svc-10-junit.png)
 
-*journalctl -u: the log of one unit. Our stop and start are there.*
+*journalctl -u shows the log of one unit. Our stop and start are there.*
 
 Filter for errors.
 
@@ -110,9 +110,9 @@ Filter for errors.
 
 On this system, text files go to slash var slash log as well.
 
-![auth.log: logins and sudo. kern.log: the kernel. syslog: nearly everything.](images/svc-12-varlog.png)
+![auth.log keeps logins and sudo. kern.log holds the kernel's messages. syslog takes nearly everything.](images/svc-12-varlog.png)
 
-*auth.log: logins and sudo. kern.log: the kernel. syslog: nearly everything.*
+*auth.log keeps logins and sudo. kern.log holds the kernel's messages. syslog takes nearly everything.*
 
 The kernel has its own. And one file takes nearly everything. tail shows its end. Add dash f to follow it as it grows.
 

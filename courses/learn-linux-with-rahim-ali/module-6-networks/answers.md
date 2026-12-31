@@ -10,7 +10,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 ## Lesson 6.2
 
-3. **c**, 256. 8 bits are left for machines: 2 to the 8th is 256. Two of them are kept for the network and broadcast.
+3. **c**, 256. 8 bits are left for machines, and 2 to the 8th is 256. Two of them are kept for the network and broadcast.
 
 4. **b**, the neighbours, routes and connections. They change in minutes. The disk can wait.
 
@@ -22,7 +22,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 ## Lesson 6.4
 
-7. **c**, puts the old settings back after 120 seconds. That is the point of try: a way back if the new settings cut you off.
+7. **c**, puts the old settings back after 120 seconds. That is the point of try, which gives a way back if the new settings cut you off.
 
 8. **b**, the bridge. The card is only a port. The bridge carries the address.
 

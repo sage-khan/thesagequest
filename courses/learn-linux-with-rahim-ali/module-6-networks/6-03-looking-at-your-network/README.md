@@ -8,15 +8,15 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md).
 
 Rahim started by looking at the network cards. ip link lists them. The first is the loopback.
 
-![lo: the loopback, always there. enp0s3: the network card, state UP.](images/look-01-link.png)
+![lo is the loopback, always there. enp0s3 is the network card, in state UP.](images/look-01-link.png)
 
-*lo: the loopback, always there. enp0s3: the network card, state UP.*
+*lo is the loopback, always there. enp0s3 is the network card, in state UP.*
 
 The second is the real card, and it is up. The command ip addr also shows the addresses. The hardware address comes first.
 
-![link/ether: the card's hardware address. inet: the IPv4 address with its prefix, and the broadcast. inet6: the IPv6 addresses.](images/look-02-addr.png)
+![link/ether gives the card's hardware address. inet holds the IPv4 address with its prefix, and the broadcast. inet6 lists the IPv6 addresses.](images/look-02-addr.png)
 
-*link/ether: the card's hardware address. inet: the IPv4 address with its prefix, and the broadcast. inet6: the IPv6 addresses.*
+*link/ether gives the card's hardware address. inet holds the IPv4 address with its prefix, and the broadcast. inet6 lists the IPv6 addresses.*
 
 Then the IPv4 address, with its prefix. And the IPv6 addresses.
 
@@ -70,9 +70,9 @@ Next he read the file that says where names are asked.
 
 And asked for a name with nslookup. The stub answered.
 
-![The server that answered: our stub. Non-authoritative: from a resolver, not from ubuntu.com's own server.](images/look-08-lookup.png)
+![The server that answered is our stub. Non-authoritative means it came from a resolver, not from ubuntu.com's own server.](images/look-08-lookup.png)
 
-*The server that answered: our stub. Non-authoritative: from a resolver, not from ubuntu.com's own server.*
+*The server that answered is our stub. Non-authoritative means it came from a resolver, not from ubuntu.com's own server.*
 
 Non-authoritative means the answer came from a resolver, not from the site's own name server. ping checks that a machine answers.
 
@@ -82,9 +82,9 @@ Non-authoritative means the answer came from a resolver, not from the site's own
 
 Here, nothing was lost. And tracepath shows the routers on the way.
 
-![Hop 1: our router, 10.0.2.2.](images/look-10-trace.png)
+![Hop 1 is our router, 10.0.2.2.](images/look-10-trace.png)
 
-*Hop 1: our router, 10.0.2.2.*
+*Hop 1 is our router, 10.0.2.2.*
 
 Rahim had to install traceroute. tracepath is already there.
 
@@ -95,25 +95,25 @@ Rahim had to install traceroute. tracepath is already there.
 
 In an investigation, ip route get shows the way a packet would take, without sending it.
 
-![To 198.51.100.7: via the router, out of enp0s3, from 10.0.2.15.](images/look-11-get.png)
+![To reach 198.51.100.7, a packet goes via the router, out of enp0s3, from 10.0.2.15.](images/look-11-get.png)
 
-*To 198.51.100.7: via the router, out of enp0s3, from 10.0.2.15.*
+*To reach 198.51.100.7, a packet goes via the router, out of enp0s3, from 10.0.2.15.*
 
 Is anything listening to all traffic on this card?
 
-![0: the card takes only its own traffic.](images/look-12-promisc.png)
+![0 means the card takes only its own traffic.](images/look-12-promisc.png)
 
-*0: the card takes only its own traffic.*
+*0 means the card takes only its own traffic.*
 
 And the counters show how much came in.
 
-![Received: bytes and packets. Sent: a sudden jump here is worth a question.](images/look-13-stats.png)
+![The received side counts bytes and packets. On the sent side, a sudden jump is worth a question.](images/look-13-stats.png)
 
-*Received: bytes and packets. Sent: a sudden jump here is worth a question.*
+*The received side counts bytes and packets. On the sent side, a sudden jump is worth a question.*
 
 And how much went out. Three checks that change nothing on the machine.
 
-> **Three quiet checks: the way out, the card's mode, the bytes sent**  
+> **Three quiet checks look at the way out, the card's mode and the bytes sent**  
 > A sniffer puts the card into promiscuous mode, and so does a bridge for its ports. A large upload shows in the TX counters.
 
 The ip command shows the card, the address and the way out. Next, Netplan, NetworkManager, and a bridge for virtual machines.

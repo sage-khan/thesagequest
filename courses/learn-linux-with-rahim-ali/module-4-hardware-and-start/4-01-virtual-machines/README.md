@@ -16,7 +16,7 @@ cd
 
 Before a virtual machine, you need an image of the system to install. Rahim downloaded his with wget. You give it the link, and the file arrives in the folder you are in.
 
-> **wget, then the link: the file lands in this folder**  
+> **Give wget the link, and the file lands in this folder**  
 > Faster than the browser for a direct link. Only from sites you trust, and check the checksum afterwards, as in the lesson on downloading Ubuntu.
 
 ## The words

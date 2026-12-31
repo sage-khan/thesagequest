@@ -8,9 +8,9 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md).
 
 First, a small trick. Type ls, and press Tab twice, quickly.
 
-![Type ls and press Tab twice: every command that starts with ls.](images/users-01-tabtab.png)
+![Type ls and press Tab twice to see every command that starts with ls.](images/users-01-tabtab.png)
 
-*Type ls and press Tab twice: every command that starts with ls.*
+*Type ls and press Tab twice to see every command that starts with ls.*
 
 Every command that starts with l s. When you do not remember a name, this is often faster than searching.
 
@@ -18,14 +18,14 @@ Every command that starts with l s. When you do not remember a name, this is oft
 
 One of them is ls logins. It lists every user on the machine. Let us try it.
 
-> **Command 'lslogins' not found, but can be installed with: sudo apt install util-linux-extra**  
+> **"Command 'lslogins' not found, but can be installed with: sudo apt install util-linux-extra"**  
 > The answer of Ubuntu 26.04. You learned what to do in lesson 1.3.
 
 Not installed. On Ubuntu 26.04 it comes in a package called util linux extra. You already know how to install a package. And here they are. Not only you and root. Many more.
 
-![lslogins: every user. root is number 0 and runs most processes. lp, the user of the printing service.](images/users-02-lslogins.png)
+![lslogins lists every user. root is number 0 and runs most processes. lp, the user of the printing service.](images/users-02-lslogins.png)
 
-*lslogins: every user. root is number 0 and runs most processes. lp, the user of the printing service.*
+*lslogins lists every user. root is number 0 and runs most processes. lp, the user of the printing service.*
 
 Most of them are not people. Every service on the machine runs as its own user. L P handles printing. syslog writes the logs, and underscore apt fetches packages.
 
@@ -35,17 +35,17 @@ Most of them are not people. Every service on the machine runs as its own user. 
 
 Why? If a service is broken into, the attacker gets only what that user may touch, not the whole machine. And when a system is attacked, these quiet accounts are often the way in, because nobody looks at them. With minus u, the list shrinks to the accounts people use. Root, and student, the account we made when we installed.
 
-![lslogins -u: only the accounts people use. root and student.](images/users-03-lslogins-u.png)
+![lslogins -u keeps only the accounts people use, root and student.](images/users-03-lslogins-u.png)
 
-*lslogins -u: only the accounts people use. root and student.*
+*lslogins -u keeps only the accounts people use, root and student.*
 
 ## The numbers
 
 Every user has a number, the user id. Type id.
 
-![id: your number is 1000, the first person on this machine. Group 27, sudo. That is why student may use sudo.](images/users-04-id.png)
+![id shows your number, 1000, the first person on this machine. Group 27, sudo. That is why student may use sudo.](images/users-04-id.png)
 
-*id: your number is 1000, the first person on this machine. Group 27, sudo. That is why student may use sudo.*
+*id shows your number, 1000, the first person on this machine. Group 27, sudo. That is why student may use sudo.*
 
 One thousand. And in the list of groups, number twenty seven, sudo. That is why this account may use sudo. The rule is simple. Root is always zero. System users have numbers below one thousand. People start at one thousand.
 
@@ -74,9 +74,9 @@ Since Linux 2.4 they have thirty two bits, over four billion. Large organisation
 
 All of this is written in one text file, slash etc slash passwd.
 
-![One line per user: name, x for the password kept elsewhere, user id, group id, a comment, home folder, shell. System users get nologin as their shell. They run services, but nobody can log in as them. And student, 1000, with a home folder and bash.](images/users-06-passwd.png)
+![Each user gets one line with the name, x for the password kept elsewhere, user id, group id, a comment, home folder and shell. System users get nologin as their shell. They run services, but nobody can log in as them. And student, 1000, with a home folder and bash.](images/users-06-passwd.png)
 
-*One line per user: name, x for the password kept elsewhere, user id, group id, a comment, home folder, shell. System users get nologin as their shell. They run services, but nobody can log in as them. And student, 1000, with a home folder and bash.*
+*Each user gets one line with the name, x for the password kept elsewhere, user id, group id, a comment, home folder and shell. System users get nologin as their shell. They run services, but nobody can log in as them. And student, 1000, with a home folder and bash.*
 
 One line for each user. The name, an x, which means the password is kept in another file, the user id, the group id, a comment, the home folder, and the shell. Look at the shell of the system users. No login. They can run a service, but nobody can log in as them. And student, with number one thousand, a home folder and bash.
 
@@ -99,9 +99,9 @@ Whoever holds the machine can set a new password from a live stick. Only an encr
 
 One last question from his class. Why does ls -l in slash dev show a b or a c at the front?
 
-![b: a block device. The disk reads and writes in blocks. c: a character device. A serial port sends one character after another.](images/users-08-devices.png)
+![b marks a block device. The disk reads and writes in blocks. c stands for a character device. A serial port sends one character after another.](images/users-08-devices.png)
 
-*b: a block device. The disk reads and writes in blocks. c: a character device. A serial port sends one character after another.*
+*b marks a block device. The disk reads and writes in blocks. c stands for a character device. A serial port sends one character after another.*
 
 B is a block device. A disk reads and writes in blocks. C is a character device. A serial port sends one character after another. That is how Linux tells its hardware apart.
 
@@ -110,7 +110,7 @@ B is a block device. A disk reads and writes in blocks. C is a character device.
 One more thing about the number zero. The system does not care about the name, only the number, so an intruder who adds an account with id zero has made a second root.
 
 > **Only root should have user id 0. A second account with 0 is a backdoor**  
-> The system treats it as root, whatever its name. One line lists every such account: awk -F: '$3==0' /etc/passwd
+> The system treats it as root, whatever its name. A single line, awk -F: '$3==0' /etc/passwd, lists every such account.
 
 Every program runs as someone. In the next lesson we open our first text editors.
 

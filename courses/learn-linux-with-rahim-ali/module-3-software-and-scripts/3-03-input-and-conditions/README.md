@@ -45,7 +45,7 @@ declare -p LINES
 
 Each line ends with backslash n. That is the Enter key itself, a line feed, kept with the text.
 
-> **Each line keeps its Enter: \n, a line feed**  
+> **Each line keeps its Enter as \n, a line feed**  
 > readarray stores the line and the key that ended it. readarray -t leaves it out, which is what you want most of the time.
 
 With minus t, readarray leaves the newline out of each line it keeps.
@@ -117,7 +117,7 @@ file=photo.jpg; [[ $file == *.jp? ]] && echo match
 A match. His notes had dot j question mark question mark, without the star, and that would not match photo dot jpg, because of the photo in front. One more correction. He recommended double brackets because they work everywhere. It is the other way round. Double brackets belong to bash. Inside bash they are the better choice, but a script for any shell uses single brackets.
 
 > **Double brackets are bash's own. Single brackets work in every shell**  
-> Inside a bash script, [[ ]] is the safer choice: it allows patterns and is kinder with empty variables. A script for any shell uses [ ].
+> Inside a bash script, [[ ]] is the safer choice, since it allows patterns and is kinder with empty variables. A script for any shell uses [ ].
 
 ## A script that says no
 
@@ -156,7 +156,7 @@ Do these in your practice machine, not on a computer you depend on.
    - [[ -d $x ]]
    - [[ -e $x ]]
 
-   <details><summary>Answer</summary>[[ -n $x ]]. -n: not empty. -z would be true for an empty x.</details>
+   <details><summary>Answer</summary>[[ -n $x ]]. -n means not empty. -z would be true for an empty x.</details>
 
 ## Read and practise more
 

@@ -10,7 +10,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 ## Lesson 3.2
 
-3. **a**, mustansar. No start means 0. Nine letters: m u s t a n s a r.
+3. **a**, mustansar. No start means 0. That makes nine letters, m u s t a n s a r.
 
 4. **c**, 5. Without an index, the first item. ${list[@]} gives all.
 
@@ -18,7 +18,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 5. **b**, < compares text, and 1 comes before 9. For numbers, use -lt.
 
-6. **b**, [[ -n $x ]]. -n: not empty. -z would be true for an empty x.
+6. **b**, [[ -n $x ]]. -n means not empty. -z would be true for an empty x.
 
 ## Lesson 3.4
 
@@ -36,7 +36,7 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 11. **b**, both. The dot means any character, so -zip matches too. '\.zip$' finds only real .zip files.
 
-12. **b**, uniq merges only neighbouring lines. Sort first: sort | uniq -c.
+12. **b**, uniq merges only neighbouring lines. Sort first, as in sort | uniq -c.
 
 ## Lesson 3.7
 
@@ -52,12 +52,12 @@ For the questions in [quiz.md](quiz.md). If you got one wrong, read that lesson'
 
 ## Lesson 3.9
 
-17. **b**, an error: paths must precede expression. bash turns *.zip into a.zip b.zip, and find gets one name too many. Quote the pattern.
+17. **b**, an error, "paths must precede expression". bash turns *.zip into a.zip b.zip, and find gets one name too many. Quote the pattern.
 
 18. **b**, files changed more than 30 days ago. Plus means more than. Minus 7 means within the last 7 days.
 
 ## Lesson 3.10
 
-19. **b**, an error: value too great for base. A leading zero makes 09 an octal number, and octal has no 9. 10#09 gives 9.
+19. **b**, an error, "value too great for base". A leading zero makes 09 an octal number, and octal has no 9. 10#09 gives 9.
 
 20. **b**, 3. bash keeps whole numbers and drops the rest. awk would give 3.5.

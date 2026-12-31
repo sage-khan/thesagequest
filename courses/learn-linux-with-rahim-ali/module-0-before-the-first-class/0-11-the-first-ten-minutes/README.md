@@ -36,7 +36,7 @@ The image on your stick was made some weeks or months ago. Since then, faults ha
 
 The second one installs the newer versions. In front of both stands sudo. It means, do this one thing as the administrator. Then it wants your own password. On Ubuntu 26.04 a star appears for each letter you type. Many other systems show nothing at all, and that is normal too.
 
-> **sudo means: do this one thing as the administrator**  
+> **sudo means do this one thing as the administrator**  
 > It asks for your own password. On Ubuntu 26.04 a star appears for each letter. Many other systems show nothing. Both are normal.
 
 ## A look at the machine

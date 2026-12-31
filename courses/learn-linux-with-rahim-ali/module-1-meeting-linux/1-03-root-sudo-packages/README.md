@@ -17,9 +17,9 @@ Root can delete any file, change any setting and stop any program. And it never 
 
 Before we borrow anything, one habit that will save you hours. Type Date, with a capital D.
 
-![Date with a capital D is not a command. Linux tells small and capital letters apart. It even guesses what you meant: date, in small letters.](images/cmd-01-case.png)
+![Date with a capital D is not a command. Linux tells small and capital letters apart. It even guesses that you meant date, in small letters.](images/cmd-01-case.png)
 
-*Date with a capital D is not a command. Linux tells small and capital letters apart. It even guesses what you meant: date, in small letters.*
+*Date with a capital D is not a command. Linux tells small and capital letters apart. It even guesses that you meant date, in small letters.*
 
 Command not found. Linux tells small and capital letters apart. Date and date are two different words, and a file called File is not the file called file. The system even guesses what you meant. The command is date, all in small letters.
 
@@ -66,9 +66,9 @@ So there are two ways to be powerful. Root is powerful all the time. Sudo is pow
 
 And sudo does not forget. Every time someone uses it, the system writes a line, and the journal shows us the last one.
 
-![Every sudo leaves a line: who, from which terminal, in which folder, as whom, and the command.](images/cmd-10-sudo-journal.png)
+![Every sudo leaves a line that says who ran it, from which terminal, in which folder, as whom, and the command.](images/cmd-10-sudo-journal.png)
 
-*Every sudo leaves a line: who, from which terminal, in which folder, as whom, and the command.*
+*Every sudo leaves a line that says who ran it, from which terminal, in which folder, as whom, and the command.*
 
 It says who it was, from which terminal, in which folder, as which user, and the exact command. When something changed on a server and nobody remembers doing it, this is where an investigator looks first. On Ubuntu these lines are also kept in a file, slash var slash log slash auth dot log. A normal user may not read it, so we count the sudo lines with sudo. On this lab machine there are six hundred and sixty two.
 
@@ -100,9 +100,9 @@ Each program comes in a package. Ubuntu and Debian use dot deb files, Red Hat an
 
 Each line here is one list from the repository. Resolute is the name of Ubuntu 26.04. Main and universe are parts of the archive, and a m d 64 is the kind of processor. At the end it says how many packages could be upgraded. It installed nothing. It only learned what is new. Now the install. We type sudo apt install ncal, and apt does the rest.
 
-![One package to install: ncal. It comes from the universe part of the archive, 20.8 kB. Set up. Done.](images/cmd-07-install.png)
+![There is one package to install, ncal. It comes from the universe part of the archive, 20.8 kB. Set up. Done.](images/cmd-07-install.png)
 
-*One package to install: ncal. It comes from the universe part of the archive, 20.8 kB. Set up. Done.*
+*There is one package to install, ncal. It comes from the universe part of the archive, 20.8 kB. Set up. Done.*
 
 One small package, from the universe part of the archive. Unpacked, set up, done. Now type cal once more.
 

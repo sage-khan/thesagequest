@@ -31,9 +31,9 @@ A new machine on the network has no address. It asks for one.
 
 Our machine got its address this way.
 
-![dynamic: the address was given by DHCP.](images/dns-06-lease.png)
+![dynamic means the address was given by DHCP.](images/dns-06-lease.png)
 
-*dynamic: the address was given by DHCP.*
+*dynamic means the address was given by DHCP.*
 
 The lease says how long it may keep it.
 
@@ -43,9 +43,9 @@ The lease says how long it may keep it.
 
 It also brought the DNS server and our address. And the way out of the network. We connect again, and listen to the two ports.
 
-![Asked again: a request and a reply. The same address, renewed.](images/dns-08-renew.png)
+![Asked again, it sends a request and gets a reply. The same address, renewed.](images/dns-08-renew.png)
 
-*Asked again: a request and a reply. The same address, renewed.*
+*Asked again, it sends a request and gets a reply. The same address, renewed.*
 
 The same address comes back.
 
@@ -69,7 +69,7 @@ The stub asks the DNS server the network gave us. This is what Rahim's own notes
 
 *Answered through the stub, as in his notes. Two IPv4 and two IPv6 addresses.*
 
-One name can have several addresses. Rahim's point in class: call a computer instructor P C, and nobody needs its number.
+One name can have several addresses. Rahim made the point in class that if you call a computer instructor P C, nobody needs its number.
 
 ![One line added to /etc/hosts, after a copy. The name now has an address. And it answers by name.](images/dns-04-name.png)
 
@@ -131,9 +131,9 @@ The third service is the clock.
 
 The star marks the server the clock follows.
 
-![Star: the server it follows now. Plus: combined with it. Minus: kept in reserve.](images/dns-11-time.png)
+![The star marks the server it follows now. Plus means combined with it, and minus means kept in reserve.](images/dns-11-time.png)
 
-*Star: the server it follows now. Plus: combined with it. Minus: kept in reserve.*
+*The star marks the server it follows now. Plus means combined with it, and minus means kept in reserve.*
 
 The other servers stand by.
 

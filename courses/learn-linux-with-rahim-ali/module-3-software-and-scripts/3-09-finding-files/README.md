@@ -35,7 +35,7 @@ find /usr/bin/lscpu
 find walks every folder below the one you give it.
 
 > **find walks every folder below the one you give it**  
-> First the place, then the tests: find /usr -name lscpu. Without -name, find /var/log/startup.log only checks that one path.
+> First comes the place, then the tests, as in find /usr -name lscpu. Without -name, find /var/log/startup.log only checks that one path.
 
 ## The whole disk
 
@@ -139,7 +139,7 @@ On a real server, logrotate does this job, as his slides say. It comes in a late
 There is a faster tool called locate. It does not walk the disk. It looks things up in an index.
 
 > **locate searches an index, not the disk**  
-> Fast, but only as fresh as the index. updatedb rebuilds it, usually once a day. On Ubuntu it comes in the plocate package: sudo apt install plocate.
+> Fast, but only as fresh as the index. updatedb rebuilds it, usually once a day. On Ubuntu it comes in the plocate package, installed with sudo apt install plocate.
 
 ## Finding what changed
 
@@ -169,11 +169,11 @@ Do these in your practice machine, not on a computer you depend on.
    ```
 
    - it finds both
-   - an error: paths must precede expression
+   - an error, "paths must precede expression"
    - it finds every zip on the disk
    - nothing at all
 
-   <details><summary>Answer</summary>an error: paths must precede expression. bash turns *.zip into a.zip b.zip, and find gets one name too many. Quote the pattern.</details>
+   <details><summary>Answer</summary>an error, "paths must precede expression". bash turns *.zip into a.zip b.zip, and find gets one name too many. Quote the pattern.</details>
 
 2. What does this keep?
 

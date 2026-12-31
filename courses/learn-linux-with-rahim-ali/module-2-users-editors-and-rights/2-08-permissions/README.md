@@ -51,7 +51,7 @@ And it runs.
 Letters are clear, but admins usually write rights as three digits. Each letter has a value. r is four, w is two, x is one, and you add them up.
 
 > **r is 4, w is 2, x is 1. Add them up**  
-> Three digits: owner, group, everyone else. 754 means rwx for the owner, r-x for the group, r-- for the rest.
+> The three digits stand for owner, group and everyone else. 754 means rwx for the owner, r-x for the group, r-- for the rest.
 
 So every digit runs from zero, nothing at all, to seven, everything.
 

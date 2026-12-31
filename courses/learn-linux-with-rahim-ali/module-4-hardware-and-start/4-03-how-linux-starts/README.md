@@ -31,9 +31,9 @@ And there is the partition the firmware reads. Inside it, Ubuntu's two loaders.
 
 The boot loader's job is to put two files in memory. Both are in slash boot.
 
-![The kernels: 17 MB each, one new and one old. The initramfs files: 41 MB each, bigger than the kernel. The short names are links, to the newest and to the one before.](images/boot-01-boot.png)
+![The kernels are 17 MB each, one new and one old. The initramfs files take 41 MB each, more than the kernel. The short names are links, to the newest and to the one before.](images/boot-01-boot.png)
 
-*The kernels: 17 MB each, one new and one old. The initramfs files: 41 MB each, bigger than the kernel. The short names are links, to the newest and to the one before.*
+*The kernels are 17 MB each, one new and one old. The initramfs files take 41 MB each, more than the kernel. The short names are links, to the newest and to the one before.*
 
 Next to each kernel sits its initramfs. And Rahim pointed out the links. When a new kernel arrives, only the link moves. He also explained the name of that file.
 
@@ -42,9 +42,9 @@ Next to each kernel sits its initramfs. And Rahim pointed out the links. When a 
 
 GRUB also tells the kernel where to find the rest.
 
-![What GRUB handed the kernel: which file, which root partition, read-only at first.](images/boot-04-cmdline.png)
+![This is what GRUB handed the kernel, namely which file, which root partition, and read-only at first.](images/boot-04-cmdline.png)
 
-*What GRUB handed the kernel: which file, which root partition, read-only at first.*
+*This is what GRUB handed the kernel, namely which file, which root partition, and read-only at first.*
 
 So which of the two runs first? His notes say the initramfs. In fact it is the other way round.
 
@@ -100,9 +100,9 @@ A kernel setting decides it.
 
 There is a second way in.
 
-![journalctl -k shows the same messages to members of the adm group. The first line: which Linux is running.](images/boot-06-journal.png)
+![journalctl -k shows the same messages to members of the adm group. The first line names the Linux that is running.](images/boot-06-journal.png)
 
-*journalctl -k shows the same messages to members of the adm group. The first line: which Linux is running.*
+*journalctl -k shows the same messages to members of the adm group. The first line names the Linux that is running.*
 
 These are the places to look.
 

@@ -20,7 +20,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
    find . -type d | wc -l
    ```
 
-   `find` counts the current folder `.`, the three watch folders and the six book folders: 1 + 3 + 6 = 10.
+   `find` counts the current folder `.`, the three watch folders and the six book folders, which makes 1 + 3 + 6 = 10.
 
 6. ```
    echo {'middle','morning','forenoon'}' watch,'

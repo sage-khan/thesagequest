@@ -128,7 +128,7 @@ history | tail -4
 When the window closes, the list goes into a file in your home folder.
 
 > **Bash remembers what you typed, and saves it in ~/.bash_history when the window closes**  
-> After a break-in it is one of the first files an investigator reads. An empty one is a finding too: wiping it is a known trick, MITRE ATT&CK T1070.003.
+> After a break-in it is one of the first files an investigator reads. An empty one is a finding too, since wiping it is a known trick (MITRE ATT&CK T1070.003).
 
 Command not found means the program is not on the machine yet. In the next lesson we become root for a moment and install it.
 

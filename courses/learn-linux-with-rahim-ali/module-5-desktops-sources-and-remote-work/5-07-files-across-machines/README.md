@@ -25,9 +25,9 @@ And it is here. Next we copy an entire folder the same way.
 
 A folder needs one more letter.
 
-![-r, small r: the folder and all inside it. The whole tree is here.](images/files-03-scpr.png)
+![-r, small r, copies the folder and all inside it. The whole tree is here.](images/files-03-scpr.png)
 
-*-r, small r: the folder and all inside it. The whole tree is here.*
+*-r, small r, copies the folder and all inside it. The whole tree is here.*
 
 Now it all came across.
 
@@ -35,9 +35,9 @@ Now it all came across.
 
 For copies you make again and again, there is rsync.
 
-![The slash after project: copy what is inside it. The first time, every file travels.](images/files-04-rsync.png)
+![The slash after project means copy what is inside it. The first time, every file travels.](images/files-04-rsync.png)
 
-*The slash after project: copy what is inside it. The first time, every file travels.*
+*The slash after project means copy what is inside it. The first time, every file travels.*
 
 The first run sends everything. Add one file on the other machine, run the same command again.
 
@@ -64,9 +64,9 @@ So these are the three we keep.
 
 The tool sshfs gives us the same mount over SSH as well.
 
-![The far folder, in a folder of ours. Mounted over SSH: fuse.sshfs.](images/files-07-mount.png)
+![The far folder, in a folder of ours. It is mounted over SSH, as type fuse.sshfs.](images/files-07-mount.png)
 
-*The far folder, in a folder of ours. Mounted over SSH: fuse.sshfs.*
+*The far folder, in a folder of ours. It is mounted over SSH, as type fuse.sshfs.*
 
 You can see what kind of mount it is. When you are done.
 
@@ -80,9 +80,9 @@ And it is gone.
 
 Then came his assignment. A script that mounts the folder, zips it, and lets go.
 
-![A key of its own, no passphrase, limited by restrict on the far side. The time in the name, in capitals: %H, %M, %S. Then let go of the mount.](images/files-09-script.png)
+![A key of its own, no passphrase, limited by restrict on the far side. The time goes into the name with capitals, %H, %M, %S. Then let go of the mount.](images/files-09-script.png)
 
-*A key of its own, no passphrase, limited by restrict on the far side. The time in the name, in capitals: %H, %M, %S. Then let go of the mount.*
+*A key of its own, no passphrase, limited by restrict on the far side. The time goes into the name with capitals, %H, %M, %S. Then let go of the mount.*
 
 The date goes into the name. And the mount is released. Run it once by hand.
 
@@ -104,9 +104,9 @@ Then give it to cron.
 
 And a minute later.
 
-![A second zip: cron ran it on its own.](images/files-13-cronran.png)
+![A second zip shows that cron ran it on its own.](images/files-13-cronran.png)
 
-*A second zip: cron ran it on its own.*
+*A second zip shows that cron ran it on its own.*
 
 ## Proving the copy
 

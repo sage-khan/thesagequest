@@ -53,9 +53,9 @@ When you are ready, choose install. The next question sounds difficult. Choose i
 
 Which programs do you want? The default selection is a browser and the basic tools.
 
-![Default: a browser and the basic tools. Extended: office programs too. Good when your internet is slow.](images/inst-08-apps.png)
+![Default installs a browser and the basic tools. Extended adds office programs too. Good when your internet is slow.](images/inst-08-apps.png)
 
-*Default: a browser and the basic tools. Extended: office programs too. Good when your internet is slow.*
+*Default installs a browser and the basic tools. Extended adds office programs too. Good when your internet is slow.*
 
 The extended selection brings office programs too. You can add or remove everything later, so this choice is not dangerous. These two boxes are empty at the start. The first one brings drivers for graphics cards and Wi-Fi. If you have an Nvidia card, or your Wi-Fi was dead when you tried Ubuntu, tick it.
 
