@@ -2,7 +2,7 @@
 
 *Bash is a programming language, and it starts with a name and a value*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Get ready
 

@@ -2,7 +2,7 @@
 
 *Where Windows keeps its records, read from Linux*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## The Windows disk
 

@@ -26,7 +26,7 @@ We build a folder `~/band` for two very different bands, a qawwali party and a r
 ## Fill It
 
 8. Make the folders again, `qawwali/harmonium`, `qawwali/tabla`, `rock/guitar` and `rock/drums`, and put one empty file in each
-   with `touch`: `scale.txt`, `taal.txt`, `chords.txt` and `beat.txt`.
+   with `touch`, named `scale.txt`, `taal.txt`, `chords.txt` and `beat.txt`.
 9. Copy the sitar's `notes.txt` from `~/music` into `~/band` under the name `sitar-notes.txt`.
 10. Copy the whole family `~/music/percussion` into `~/band`. Plain `cp` refuses a folder. What do you have to add?
 11. Copy `~/music/keyboards` and `~/music/winds/brass` into `~/band` in one command, and make `cp` tell you every file and
@@ -49,4 +49,4 @@ We build a folder `~/band` for two very different bands, a qawwali party and a r
 
 The exercise on wildcards is next. Keep `~/music`; you will not need it again until lesson 3.6, but it does no harm.
 
-Answers: [building-and-clearing-answers.md](building-and-clearing-answers.md). Try every task first.
+The answers are in [building-and-clearing-answers.md](building-and-clearing-answers.md). Try every task first.

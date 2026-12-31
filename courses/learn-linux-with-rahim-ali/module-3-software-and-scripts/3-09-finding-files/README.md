@@ -2,7 +2,7 @@
 
 *Search the disk by name, type, size and age*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Get ready
 
@@ -187,6 +187,10 @@ Do these in your practice machine, not on a computer you depend on.
    - the 30 newest files
 
    <details><summary>Answer</summary>files changed more than 30 days ago. Plus means more than. Minus 7 means within the last 7 days.</details>
+
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
 
 ## Sources
 

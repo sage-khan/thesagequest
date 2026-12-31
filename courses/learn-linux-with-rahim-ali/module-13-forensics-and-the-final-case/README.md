@@ -36,7 +36,7 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 2. Find every trace, and put them on a timeline in UTC.
 3. Write the executive summary and the incident report, lesson 12.3.
 
-Files for it: [13-04-final-case-press01/files](13-04-final-case-press01/files/)
+Its files are in [13-04-final-case-press01/files](13-04-final-case-press01/files/).
 
 **[13.5](13-05-the-assessment/) The assessment, with answers explained**
 

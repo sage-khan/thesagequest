@@ -58,15 +58,15 @@ Create a cron program that
 7. after completion disconnects from my system.
 
 *[in your lab: the remote machine can be a second user on your own practice machine, reached as that user over SSH at
-`localhost`.]* Cron runs with no one at the keyboard, so it cannot type a password. That is why lesson 5.6 comes before this one:
-give the job an SSH key of its own. A date and time in the name of each zip, as in `date +%F-%H%M%S`, keeps one copy from
+`localhost`.]* Cron runs with no one at the keyboard, so it cannot type a password. That is why lesson 5.6 comes before this one,
+so that you can give the job an SSH key of its own. A date and time in the name of each zip, as in `date +%F-%H%M%S`, keeps one copy from
 overwriting the next.
 
 ## NYC taxi trips
 
 *After lessons 3.2 to 3.4 and 3.10.*
 
-Rahim gave us a case study on a year of New York taxi trips: read a large CSV line by line in Bash, work out how long each trip
+Rahim gave us a case study on New York taxi trips, in which we read a large CSV line by line in Bash, work out how long each trip
 took, then the average speed and the average fare, and then make the script fast. His sheet came from a published book, so the
 version here is our own, on the public trip records of the city. It is in [Module 3, exercises](../module-3-software-and-scripts/exercises/nyc-taxi-trips.md).
 

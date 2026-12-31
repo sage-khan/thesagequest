@@ -2,7 +2,7 @@
 
 Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Goes with lesson [3.2](../3-02-variables/).
 
-Lesson 3.2 showed that bash is a small programming language: it does sums, keeps variables and lists, and swaps text into a
+Lesson 3.2 showed that bash is a small programming language, which does sums, keeps variables and lists, and swaps text into a
 command before the command starts. These tasks practise each kind of swap, the shell's expansions, on small examples of our
 own. Work in a scratch folder, `mkdir -p ~/expand && cd ~/expand`, so that nothing you make gets in the way.
 
@@ -62,4 +62,4 @@ own. Work in a scratch folder, `mkdir -p ~/expand && cd ~/expand`, so that nothi
       so `{$LEN..0}` does not count. `eval` gives the shell a second pass, and with care a third. Turn on `set -x` while you
       try, so that you can see what each pass made of your line.
 
-Answers: [expansions-answers.md](expansions-answers.md). Try every task first.
+The answers are in [expansions-answers.md](expansions-answers.md). Try every task first.

@@ -22,7 +22,7 @@ a shared folder run in place of the real one.
 To run a program, the shell makes a copy of itself, a child process (this is the fork), and the child then replaces itself with
 the program (the exec). The shell waits for the child to end and keeps its exit status in `$?` (lesson 3.7). The child gets a
 copy of the exported variables, which is the environment, and changes it makes never reach the parent. That is why a script
-that runs `cd` leaves your shell where it was, and why `source script.sh` exists: it runs the script inside the current shell,
+that runs `cd` leaves your shell where it was, and why `source script.sh` exists, since it runs the script inside the current shell,
 without a child. `exec program` replaces the shell itself, and when the program ends, so does the session.
 
 `ps -o pid,ppid,cmd` shows the chain, since your terminal's shell is the parent of every command you start from it. The same

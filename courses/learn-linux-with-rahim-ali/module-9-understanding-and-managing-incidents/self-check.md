@@ -82,4 +82,4 @@ again after lesson 13.5 and compare.
     - c) the examiner's conclusions, marked as opinion
     - d) the examiner's full life story
 
-Answers: [self-check-answers.md](self-check-answers.md). Try every task first.
+The answers are in [self-check-answers.md](self-check-answers.md). Try every task first.

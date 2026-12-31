@@ -2,19 +2,19 @@
 
 Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). Goes with lessons [12.1](../12-01-identifying-threats/), [12.2](../12-02-email-as-evidence/) and [12.3](../12-03-writing-the-report/).
 
-The last block of Rahim's programme looked outwards and then back at the desk: who attacks and how they are described, how an
+The last block of Rahim's programme looked outwards and then back at the desk, at who attacks and how they are described, how an
 email is read as evidence, and how the whole investigation is written up. Lessons 12.1 to 12.3 follow it. This reading holds every
 point of those sessions and of the forensics lectures on threats that went with them.
 
 ## Threat Intelligence
 
-Threat intelligence is knowledge about attackers that helps you decide something: what to block, what to watch, what to spend on.
+Threat intelligence is knowledge about attackers that helps you decide something, such as what to block, what to watch, what to spend on.
 It comes at four levels. Strategic intelligence is for management, on who is likely to attack an organisation like yours and why.
 Operational intelligence is about a campaign under way. Tactical intelligence describes how attackers work, their tactics,
 techniques and procedures (TTPs). Technical intelligence is the list of concrete signs, addresses, domains and file hashes, that a
 machine can act on.
 
-Producing it follows a cycle: decide what you need to know, collect, process the raw material, analyse it, give the result to the
+Producing it follows a cycle. You decide what you need to know, collect, process the raw material, analyse it, give the result to the
 people who use it, and take their feedback into the next round.
 
 An APT (advanced persistent threat) is an attacker with the skill, money and patience to stay inside a network for months,
@@ -34,7 +34,7 @@ hash values are trivial to change; then addresses, then domain names, then the a
 host, then the tools themselves, and at the top the TTPs, which are hard to change because they are the way the attacker works.
 Defences built on TTPs last longest.
 
-The cyber kill chain of Lockheed Martin splits an intrusion into seven steps: reconnaissance, weaponisation, delivery,
+The cyber kill chain of Lockheed Martin splits an intrusion into seven steps, namely reconnaissance, weaponisation, delivery,
 exploitation, installation, command and control, and actions on the objective. Breaking any link stops the attack. MITRE ATT&CK
 describes the same ground in far more detail, as a matrix of tactics and the techniques used for each, each with a number such as
 T1098.004 for adding an SSH key to keep access (lesson 3.4 met it).
@@ -47,7 +47,7 @@ current campaigns.
 
 ## How Attacks Get In
 
-NIST lists the common ways in, called attack vectors: removable media, attrition (brute force against a password or a service),
+NIST lists the common ways in, called attack vectors, as removable media, attrition (brute force against a password or a service),
 the web, email and its attachments, impersonation (a spoofed sender, a fake site), improper use by an authorised user, and loss
 or theft of equipment. The ten incident types most organisations meet, and the first control against each, fit the same list:
 
@@ -67,7 +67,7 @@ and a rare event with a large one can carry the same risk.
 
 ## Software Weapons
 
-The forensics lectures sorted malicious software by what it does. Viruses infect other files: a file infector attaches to
+The forensics lectures sorted malicious software by what it does. Viruses infect other files. A file infector attaches to
 programs, a boot-sector virus to the first sector of a disk, a macro virus to documents, and a polymorphic virus changes its own
 code with each copy to escape signatures. Worms spread on their own, trojans hide in something useful, spyware reports what a user
 does, and rootkits hide the rest.
@@ -90,7 +90,7 @@ Mail moves between servers with SMTP, on port 25 between servers and port 587 (o
 submits a message. Users read it with POP3 (port 110, or 995 with TLS), which usually downloads and removes the mail, or IMAP (143,
 or 993 with TLS), which keeps it on the server; webmail does the same through a browser over HTTPS.
 
-Every server that handles a message adds a `Received:` line at the top of the header, so the header is read from the bottom up:
+Every server that handles a message adds a `Received:` line at the top of the header, so the header is read from the bottom up, and
 the lowest `Received:` line is nearest to the sender. Lines below a server you trust can be forged by the sender, lines above it
 cannot. The `From:` line is whatever the sender typed; `Return-Path:` holds the address used in the SMTP envelope, where bounces
 go. `Message-ID:` should be unique and its domain should fit the sending system. Fields starting with `X-` are added by particular
@@ -128,8 +128,8 @@ A forensic report, the formal account of an examination, usually has these secti
 - appendices with the detailed listings.
 
 The NIJ guide for examining digital evidence splits the examination into extraction and analysis. Physical extraction works on
-the whole drive regardless of file systems: keyword searches, file carving and the partition structure. Logical extraction works
-through the file system: files, deleted files, unallocated space and slack. The analysis then asks four kinds of question. A
+the whole drive regardless of file systems, for keyword searches, file carving and the partition structure. Logical extraction works
+through the file system, to files, deleted files, unallocated space and slack. The analysis then asks four kinds of question. A
 timeframe analysis puts events in order. A data hiding analysis looks for what was hidden, such as mismatched extensions,
 encrypted containers, hidden partitions and alternate data streams. An application and file analysis looks at what programs and
 files say about the user. An ownership and possession analysis asks who created, changed or had access to the files.

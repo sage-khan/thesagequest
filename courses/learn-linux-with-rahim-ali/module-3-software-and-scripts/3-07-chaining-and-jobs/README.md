@@ -2,7 +2,7 @@
 
 *Run one thing after another, or many at once*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Get ready
 
@@ -193,6 +193,10 @@ Do these in your practice machine, not on a computer you depend on.
    - Ctrl+C
 
    <details><summary>Answer</summary>bg. bg resumes it behind. fg would take the prompt away.</details>
+
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
 
 ## Sources
 

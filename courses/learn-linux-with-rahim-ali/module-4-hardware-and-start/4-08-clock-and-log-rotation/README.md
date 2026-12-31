@@ -2,7 +2,7 @@
 
 *Keep the time right, and keep old logs from filling the disk*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 4](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## The clock
 

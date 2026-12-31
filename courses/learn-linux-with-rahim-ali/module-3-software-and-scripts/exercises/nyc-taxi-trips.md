@@ -4,7 +4,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md).
 
 Rahim liked to end his text-processing classes on real data, because a file of 16,000 lines shows at once which command is
 fast, which is wrong and which only looks right. In lesson 3.10 we timed trips from one Monday morning in New York. Here we
-use the same morning again, with three more columns, and answer questions about it with nothing but pipes: `tr`, `grep`,
+use the same morning again, with three more columns, and answer questions about it with nothing but pipes, using `tr`, `grep`,
 `cut`, `sort`, `uniq`, `wc`, `head`, `tail`, `tac`, `paste` and `join`. Two of them, `tac` and `join`, are new; each is
 explained where it first comes up.
 
@@ -46,7 +46,7 @@ tr -d '"' < zones-raw.csv | tail -n +2 > zones.csv
 
 Each line of `trips.csv` now reads pickup time, drop-off time, passengers, miles, pickup zone, drop-off zone, payment type,
 tip and total, in that order. Each line of `zones.csv` is zone number, borough, zone name and service zone. The payment type
-is a number, and the TLC's data dictionary says what each means: 0 a flex fare trip, 1 credit card, 2 cash, 3 no charge,
+is a number, and the TLC's data dictionary says what each means, with 0 for a flex fare trip, 1 credit card, 2 cash, 3 no charge,
 4 dispute, 5 unknown and 6 voided.
 
 Your numbers should match the answers if the portal still serves the same rows. If the TLC corrects its data, a count may
@@ -118,4 +118,4 @@ tables (lesson 7.1). Both files must be sorted on that key, and `join` compares 
 - NYC TLC, Data Dictionary, Yellow Taxi Trip Records, for the payment type codes and the tip column.
 - GNU coreutils manual pages for `cut`, `sort`, `uniq`, `tac`, `paste` and `join`.
 
-Answers: [nyc-taxi-trips-answers.md](nyc-taxi-trips-answers.md). Try every task first.
+The answers are in [nyc-taxi-trips-answers.md](nyc-taxi-trips-answers.md). Try every task first.

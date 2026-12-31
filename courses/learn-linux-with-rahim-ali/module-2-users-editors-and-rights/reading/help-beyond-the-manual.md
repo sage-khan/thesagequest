@@ -2,7 +2,7 @@
 
 Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md). Goes with lesson [2.4](../2-04-help-and-kinds-of-commands/).
 
-Lesson 2.4 showed the help that comes with the system: `man`, `--help`, `help` for the commands built into bash, and `type` to
+Lesson 2.4 showed the help that comes with the system, that is `man`, `--help`, `help` for the commands built into bash, and `type` to
 find out which kind of command you are dealing with. Rahim also pointed his class to a few places on the web, and they are worth
 knowing, as long as you remember that a web page describes a version of a tool, not necessarily the one on your machine.
 

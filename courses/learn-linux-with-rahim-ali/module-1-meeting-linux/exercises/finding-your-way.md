@@ -3,7 +3,7 @@
 Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md). Goes with lesson [1.5](../1-05-the-tree-of-folders/).
 
 Lesson 1.5 showed the tree of folders on a fresh system. Here you get a tree of your own to walk through, one built from
-musical instruments: four families, the way the instruments make their sound, and one folder per instrument with a small
+musical instruments, with four families, the way the instruments make their sound, and one folder per instrument with a small
 `notes.txt` inside. Some of the instruments in it, the sitar, the rubab, the bansuri, the tabla and the harmonium, belong to the
 music of South Asia, and the rest you will find in any orchestra.
 
@@ -53,4 +53,4 @@ bash setup-music.sh
 
 Keep `~/music`. The exercise of lesson 2.3 builds on it.
 
-Answers: [finding-your-way-answers.md](finding-your-way-answers.md). Try every task first.
+The answers are in [finding-your-way-answers.md](finding-your-way-answers.md). Try every task first.

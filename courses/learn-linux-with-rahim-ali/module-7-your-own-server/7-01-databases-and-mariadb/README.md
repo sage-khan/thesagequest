@@ -2,7 +2,7 @@
 
 *Kinds of databases, a MariaDB server, and who may log in from where*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 7](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Kinds of databases
 

@@ -2,7 +2,7 @@
 
 *A morning of New York taxi trips, from download to answer*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Get ready
 
@@ -265,6 +265,7 @@ Do these in your practice machine, not on a computer you depend on.
 
 ## Read and practise more
 
+- [The article for this lesson](article.md), with exercises
 - [A morning of New York taxis: pipes, filters and joins](../exercises/nyc-taxi-trips.md) (exercises with answers)
 - Rahim's case study [NYC taxi trips](../../rahim-ali/case-studies.md#nyc-taxi-trips)
 

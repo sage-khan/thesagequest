@@ -2,7 +2,7 @@
 
 *The same place, seen in the file manager and in the terminal*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Get ready
 

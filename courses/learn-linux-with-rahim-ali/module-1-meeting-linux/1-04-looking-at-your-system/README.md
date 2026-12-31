@@ -2,7 +2,7 @@
 
 *Ten small commands that tell you where you are, who you are and what your machine is doing*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 1](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## What draws the screen
 

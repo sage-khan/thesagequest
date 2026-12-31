@@ -2,7 +2,7 @@
 
 *IPv4 and IPv6, CIDR, ports, and what to save first*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 6](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Two addresses and two ports
 

@@ -552,9 +552,9 @@ echo $XDG_CURRENT_DESKTOP
 echo $XDG_SESSION_TYPE
 ```
 
-The display manager is the login screen that starts your desktop: GDM for GNOME, SDDM for KDE Plasma, LightDM for Xfce and others.
-You run one at a time, but you can install several and switch. After you log in, the desktop itself starts: GNOME, KDE Plasma,
-Cinnamon, Deepin, Xfce. Kali uses Xfce by default. GNOME comes from the GNOME project, KDE Plasma from KDE and is built on the Qt
+The display manager is the login screen that starts your desktop, for instance GDM for GNOME, SDDM for KDE Plasma, LightDM for Xfce and others.
+You run one at a time, but you can install several and switch. After you log in, the desktop itself starts, which may be GNOME, KDE Plasma,
+Cinnamon, Deepin or Xfce. Kali uses Xfce by default. GNOME comes from the GNOME project, KDE Plasma from KDE and is built on the Qt
 toolkit, and Xfce from its own community.
 
 Xorg, the X11 server, draws the screen for programs that connect to it as clients, even over the network. Wayland is a newer protocol
@@ -602,7 +602,7 @@ sudo apt update && sudo apt install dbeaver-ce
 > ppa:...`) is a repository on Launchpad and does the same in one step. The components on Ubuntu are main, restricted, universe and
 > multiverse; main, contrib, non-free and non-free-firmware are Debian's. Lesson 5.3 goes through all of it.
 
-Rahim's view on distributions: AlmaLinux, Rocky and Ubuntu Server for servers; Arch for a personal machine rather than a server.
+Rahim recommended AlmaLinux, Rocky and Ubuntu Server for servers, and Arch for a personal machine rather than a server.
 Fedora and RHEL come from Red Hat, and CentOS did until it ended. SUSE has its own enterprise system and the free openSUSE. Ubuntu is
 free and Canonical sells support; Red Hat sells subscriptions with support; SUSE and Oracle sell support as well.
 
@@ -747,7 +747,7 @@ on port 53. A DNS server inside your own network, rather than your provider's, g
 
 ## Databases
 
-Relational databases keep tables with fixed columns and are queried with SQL: MySQL, MariaDB, PostgreSQL. Others do not use tables.
+Relational databases keep tables with fixed columns and are queried with SQL, as in MySQL, MariaDB and PostgreSQL. Others do not use tables.
 Key-value stores in memory, such as Redis, are quick for sessions and caches. Wide-column stores such as Cassandra, with its query
 language CQL, suit large time series from sensors. Document stores keep JSON documents. CSV and spreadsheet files are a database of
 the simplest kind.
@@ -770,8 +770,8 @@ ls /etc/mysql/
 
 SQL words are written in capitals by custom. Text inside quotes can be case-sensitive.
 
-An account is a user name and the place it may connect from: `'user'@'localhost'` only from this machine, `'user'@'%'` from anywhere,
-`'user'@'192.168.%'` from one range.
+An account is a user name and the place it may connect from. `'user'@'localhost'` may connect only from this machine, `'user'@'%'` from
+anywhere and `'user'@'192.168.%'` from one range.
 
 ```bash
 ss -tlnp | grep 3306
@@ -996,7 +996,7 @@ sudo apt install plocate
 locate -i '*.iso'
 ```
 
-`find` has three times for each file: `-mtime`, when its content last changed; `-atime`, when it was last read; and `-ctime`, when its
+`find` knows three times for each file, namely `-mtime`, when its content last changed; `-atime`, when it was last read; and `-ctime`, when its
 details, such as rights or owner, last changed. `locate` searches a database that is rebuilt once a day, so it is fast but misses
 files made since.
 

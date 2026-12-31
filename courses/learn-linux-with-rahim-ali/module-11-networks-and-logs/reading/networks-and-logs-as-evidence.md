@@ -2,7 +2,7 @@
 
 Part of [Learn Linux with Rahim Ali](../../README.md), [Module 11](../README.md). Goes with lessons [11.2](../11-02-network-traces/), [11.3](../11-03-logs-on-linux/), [11.4](../11-04-windows-event-logs/) and [11.5](../11-05-a-small-siem-with-rsyslog/).
 
-Rahim's third block turned from single machines to what connects them: the network and the logs every system writes about
+Rahim's third block turned from single machines to what connects them, namely the network and the logs every system writes about
 itself. Lessons 11.2 to 11.5 do the work on our own machines. This reading gathers every point of his two sessions and their
 handouts, including the Windows details that a Linux course only names, so that you can read a Windows case when one lands on
 your desk.
@@ -24,7 +24,7 @@ crosses which firewall, or what a strange address belongs to.
 
 ## Flows and Captures
 
-A flow record summarises a conversation without its content: source and destination address and port, protocol, start and end,
+A flow record summarises a conversation without its content. It keeps the source and destination address and port, protocol, start and end,
 packets and bytes. NetFlow, from Cisco, and its open relative IPFIX are the common formats. Flows are small enough to keep for
 months, so they answer the question that comes up in every case, whether this machine ever talked to that address before.
 
@@ -48,7 +48,7 @@ UTC date and time of day, so that the capture lines up with the logs. Then work 
 - File, Export Objects, to save the files that crossed the network in HTTP, SMB and other protocols, which may be malware and
   are handled as such.
 
-Infection traffic often looks dull: a machine that connects to the same outside address every sixty seconds, at any hour, on an
+Infection traffic often looks dull, for instance a machine that connects to the same outside address every sixty seconds, at any hour, on an
 unusual port, with small packets each time. That regular beat is a beacon, and lesson 11.2 shows one.
 
 ## What Logs Are For
@@ -81,7 +81,7 @@ On Linux, logins and changes leave lines like these in `/var/log/auth.log` or th
 - `authentication failure`, `password changed for`, `new user: name=`, `new group: name=`;
 - `sudo:` with `COMMAND=`, every command run through sudo, and `FAILED SU` for a failed `su`.
 
-The method in the SSH line and the terminal tell the kind of login: a local console uses a `tty`, a remote shell a `pts`.
+The method in the SSH line and the terminal tell the kind of login. A local console uses a `tty`, a remote shell a `pts`.
 `last` reads the successful logins from `/var/log/wtmp`, `lastb` the failed ones from `/var/log/btmp`, and `lastlog` the last login
 of every account.
 
@@ -105,7 +105,7 @@ The Windows Security log records each event with a number. The ones an investiga
 | 1102 | the Security log was cleared, which an intruder does to cover tracks |
 | 4768, 4769, 4771 | Kerberos: a ticket-granting ticket requested, a service ticket requested, pre-authentication failed |
 
-Events 4624 and 4625 carry a logon type, which says how the logon happened: 2 at the keyboard, 3 over the network (a shared
+Events 4624 and 4625 carry a logon type, which says how the logon happened, with 2 for the keyboard, 3 over the network (a shared
 folder), 4 a scheduled task, 5 a service, 7 unlocking the screen, 8 over the network with the password in clear text, 10 Remote
 Desktop, 11 with cached credentials when the domain controller could not be reached. A failed logon also carries a status code,
 for instance `0xC000006A` for a wrong password, `0xC0000064` for a user name that does not exist and `0xC0000234` for a locked

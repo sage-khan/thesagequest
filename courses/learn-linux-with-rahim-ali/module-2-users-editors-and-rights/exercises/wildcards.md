@@ -4,7 +4,7 @@ Part of [Learn Linux with Rahim Ali](../../README.md), [Module 2](../README.md).
 
 In lesson 2.3 Rahim's `rm *.*` turned out to remove fewer files than his notes promised. Patterns like `*.*` are filled in
 by the shell before the command ever runs, and once you see that, you can pick any group of files out of a crowd. This
-exercise gives you a crowd: 221 empty files with the kinds of names you find in a real download folder.
+exercise gives you a crowd of 221 empty files with the kinds of names you find in a real download folder.
 
 ## Make the Crowd
 
@@ -41,4 +41,4 @@ ls | wc -l
 11. Finish with `cd ~ && rm -r ~/mixed`. Before you press Enter, read the command once more. Which part of it would hurt if
     you mistyped it?
 
-Answers: [wildcards-answers.md](wildcards-answers.md). Try every task first.
+The answers are in [wildcards-answers.md](wildcards-answers.md). Try every task first.

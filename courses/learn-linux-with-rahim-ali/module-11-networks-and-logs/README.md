@@ -42,7 +42,7 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 2. Send lines from three made-up machines, one address failing on all of them.
 3. Write a rule that copies those lines to an alerts file.
 
-Files for it: [11-05-a-small-siem-with-rsyslog/files](11-05-a-small-siem-with-rsyslog/files/)
+Its files are in [11-05-a-small-siem-with-rsyslog/files](11-05-a-small-siem-with-rsyslog/files/).
 
 ## Reading and exercises
 

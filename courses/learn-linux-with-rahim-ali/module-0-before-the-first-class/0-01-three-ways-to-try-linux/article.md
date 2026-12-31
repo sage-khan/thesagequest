@@ -2,7 +2,7 @@
 
 *An article to go with lesson 0.1 of Learn Linux with Rahim Ali. By Dan Sage Khan.*
 
-Rahim Ali taught me Linux, and much of what I know about running servers. He has passed away, and this course is my way of keeping his lessons in circulation. The videos carry his teaching. These articles are my own notes beside them: what I took from each lesson, the facts behind it, and the exercises I would hand you if we were sitting in the same room.
+Rahim Ali taught me Linux, and much of what I know about running servers. He has passed away, and this course is my way of keeping his lessons in circulation. The videos carry his teaching. These articles are my own notes beside them, with what I took from each lesson, the facts behind it, and the exercises I would hand you if we were sitting in the same room.
 
 The first lesson begins before Linux even starts. It begins with a fear.
 

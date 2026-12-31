@@ -8,7 +8,7 @@ in our own words, with the parts the videos only touch on written out in full.
 
 ## Event or Incident
 
-Every computer produces events all day: a login, a file saved, a connection refused by the firewall. Most of them mean
+Every computer produces events all day, such as a login, a file saved, a connection refused by the firewall. Most of them mean
 nothing. An incident is an event, or a run of events, that breaks or threatens the security of a system, which means its
 confidentiality (someone reads what they should not), its integrity (someone changes what they should not) or its
 availability (the people who need it cannot reach it). A failed login is an event. Two thousand failed logins against one
@@ -34,7 +34,7 @@ These four words are often used as if they meant the same thing, and they do not
 
 A policy is the short statement of management that incident response exists, who owns it, what counts as an incident and
 what powers the team has, for instance to take a server off the network without asking its owner first. The plan turns the
-policy into an organisation: the team and its roles, how incidents are reported and classified, who is told at which level,
+policy into an organisation, covering the team and its roles, how incidents are reported and classified, who is told at which level,
 which outside parties are involved, and how the team is trained and tested. Procedures are the step-by-step instructions for
 recurring work, such as how to take a memory image or how to reset every password of a department. A playbook is a procedure
 for one kind of incident from start to finish, ransomware on a file server or a phishing mail sent to everyone, written so
@@ -78,9 +78,9 @@ to an unknown address is high, even if every system still runs.
 
 ## The Life Cycle
 
-NIST described incident response in 2012 as four phases that run in a circle: preparation; detection and analysis;
+NIST described incident response in 2012 as four phases that run in a circle, namely preparation; detection and analysis;
 containment, eradication and recovery; and post-incident activity, whose lessons feed the next preparation. The SANS
-Institute splits the same work into six steps, remembered as PICERL: preparation, identification, containment, eradication,
+Institute splits the same work into six steps, remembered as PICERL, for preparation, identification, containment, eradication,
 recovery and lessons learned. The two say the same thing, SANS cutting the middle phase into three.
 
 In April 2025 NIST replaced its guide with SP 800-61 Revision 3, which places incident response inside the six functions of
@@ -132,7 +132,7 @@ hardest:
 - perimeter, blocking an outside address, domain or port at the firewall or the proxy for the whole organisation;
 - virtual, isolating a virtual machine or a container, taking a snapshot first.
 
-Choosing one is a trade between several things: how much damage continues while you wait, the evidence you need (switching a
+Choosing one is a trade between several things, such as how much damage continues while you wait, the evidence you need (switching a
 machine off destroys its memory), the service the business needs to keep, the time and people a strategy takes, and how long
 it has to hold. SANS splits containment into a short-term step that stops the spread now, a backup or image of the affected
 systems for the investigation, and long-term containment, a temporary fix that lets the business run while the real cleanup is
@@ -140,7 +140,7 @@ prepared. Only then come eradication, which removes the cause, and recovery, whi
 
 ## Telling Others
 
-Some parties have to be told, and some are better told early: management, the legal adviser, the data protection officer if
+Some parties have to be told, and some are better told early, among them management, the legal adviser, the data protection officer if
 personal data is touched, regulators where the law requires it (under the GDPR in Europe, within 72 hours of becoming aware of
 a personal data breach, unless the breach is unlikely to put people at risk), the customers or people affected, the police
 where a crime is involved, the internet provider or the national CERT for help with outside addresses, and vendors whose
@@ -149,7 +149,7 @@ shared deliberately, through one channel, so that the attacker does not learn fr
 
 ## Lessons Learned
 
-When an incident is closed, it is written up in full: the timeline, every step taken, what each step found and how the problem
+When an incident is closed, it is written up in full, with the timeline, every step taken, what each step found and how the problem
 was finally solved. That record is the material for the lessons-learned meeting, held within days while memories are fresh.
 Useful questions for it include these:
 
@@ -161,7 +161,7 @@ Useful questions for it include these:
 - Was personal data touched, and were the right people told in time?
 - What should change in the plan, the tools or the training?
 
-Over many incidents, a few numbers show whether the team is getting better: the time from the start of an incident to its
+Over many incidents, a few numbers show whether the team is getting better, such as the time from the start of an incident to its
 detection, the time from detection to containment, the number of incidents per class, and how many came back because the cause
 was not removed.
 

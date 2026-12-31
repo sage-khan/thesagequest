@@ -77,7 +77,7 @@ FAT keeps its settings in the first sector of the volume, the volume boot record
 | 510 | 2 | `55 AA` |
 
 The file allocation table itself is a list with one entry per cluster, and each entry gives the next cluster of the same file,
-so a file is a chain through the table, ending in an end-of-file mark. A folder is a list of 32-byte entries: the name, the
+so a file is a chain through the table, ending in an end-of-file mark. A folder is a list of 32-byte entries, each holding the name, the
 attributes, times, the first cluster (offset 26, with the high half at offset 20 on FAT32) and the size (offset 28). When a file
 is deleted, FAT replaces the first byte of its name with `E5` and frees its chain, but leaves the data and most of the entry.
 If the file was stored in one unbroken run, you can still find it from its first cluster and its size, which is what lesson
@@ -107,7 +107,7 @@ change only the first set.
 ## ext4, Inodes and Times
 
 Linux file systems such as ext4 keep the details of a file in an inode (lessons 10.7 and 13.3 read them), and a folder only maps names to inode
-numbers. One inode can have several names, hard links, and is freed only when the last one goes. `stat` shows four times: the
+numbers. One inode can have several names, hard links, and is freed only when the last one goes. `stat` shows four times, namely the
 last access (atime), the last change of the content (mtime), the last change of the inode (ctime, which a user cannot set
 back), and on ext4 the birth time (crtime). ext4 is journaled, so changes are written to the journal before the file system, and
 the journal can keep traces of files that are gone.
@@ -131,7 +131,7 @@ RAID 5 adds parity, so their images have to be assembled in the right order and 
 
 ## Memory as Evidence
 
-Memory holds what the disk never sees: the running processes and their command lines, open network connections, decrypted data,
+Memory holds what the disk never sees, such as the running processes and their command lines, open network connections, decrypted data,
 keys and passwords in use, and commands typed into a shell that never wrote its history. It is lost at power-off, which is why it
 comes first in the order of volatility.
 

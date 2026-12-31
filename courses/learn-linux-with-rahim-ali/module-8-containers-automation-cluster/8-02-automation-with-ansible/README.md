@@ -2,7 +2,7 @@
 
 *Describe a server once, and let a tool make it so, again and again*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 8](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 8](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Why automate
 

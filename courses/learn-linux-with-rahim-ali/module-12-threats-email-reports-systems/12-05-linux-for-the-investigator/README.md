@@ -2,7 +2,7 @@
 
 *Where Linux keeps its evidence, and where you learned it*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 12](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## One page
 

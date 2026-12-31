@@ -2,9 +2,9 @@
 
 # Learn Linux with Rahim Ali
 
-A course that starts with installing Linux on your own computer and ends with investigating a broken server: users,
-permissions, scripts, disks, start-up, networks, databases, containers and automation, then incident response and forensics,
-done on Linux.
+A course that starts with installing Linux on your own computer and ends with investigating a broken server. In between come users,
+permissions, scripts, disks, start-up, networks, databases, containers and automation, and then incident response and forensics,
+all done on Linux.
 
 *Dedicated to my late mentor, Rahim Ali.*
 
@@ -12,7 +12,7 @@ done on Linux.
 
 Rahim Ali taught Linux in Karachi in the winter of 2021 to 2022, and I filmed his classes. He was my mentor and my co-author on
 *Open for Business*, and he passed away in December 2025. He had written and planned far more than he could teach in those
-weeks: an eight-week Linux course, a manual and an incident response programme. This course follows the order in which he
+weeks, namely an eight-week Linux course, a manual and an incident response programme. This course follows the order in which he
 taught, adds the parts he planned, and corrects what has changed since.
 
 ## How to Work Through It

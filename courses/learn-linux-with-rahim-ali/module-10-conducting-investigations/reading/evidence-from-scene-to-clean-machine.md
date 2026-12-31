@@ -2,14 +2,14 @@
 
 Part of [Learn Linux with Rahim Ali](../../README.md), [Module 10](../README.md). Goes with lessons [10.1](../10-01-where-to-start/), [10.2](../10-02-what-disappears-first/), [10.3](../10-03-a-forensic-copy/), [10.4](../10-04-first-steps-of-malware-analysis/) and [10.5](../10-05-getting-back-to-normal/).
 
-The second block of Rahim's programme was about the investigation itself: where it starts, how evidence is taken without
+The second block of Rahim's programme was about the investigation itself, that is where it starts, how evidence is taken without
 spoiling it, how a suspicious program is looked at, and how a system is brought back. Lessons 10.1 to 10.5 follow those
 sessions. This reading collects all their points, and adds the ones the videos leave out for time.
 
 ## Scope, Impact, Root Cause, Attribution
 
-Four questions shape an investigation. The scope asks how far the incident reaches: which machines, which accounts, which
-data and over what period. The impact asks what it cost or may cost, in money, in data, in work stopped and in trust. The root
+Four questions shape an investigation. The scope asks how far the incident reaches, meaning which machines, which
+accounts, which data and over what period. The impact asks what it cost or may cost, in money, in data, in work stopped and in trust. The root
 cause is rarely one thing; it is a chain, for instance an unpatched web form, then a shell on the server, then a password
 reused on the database. Every link is a place where the chain could have been broken, and the report should name each one.
 
@@ -21,7 +21,7 @@ and is a matter for the police, not for the incident report.
 ## What Disappears First
 
 Evidence does not last equally long. RFC 3227, the guideline for evidence collection, says to collect from the most volatile
-to the least: the processor's registers and cache, then the routing table, the ARP cache, the process table and memory, then
+to the least, starting with the processor's registers and cache, then the routing table, the ARP cache, the process table and memory, then
 temporary file systems, then the disk, then remote logs and monitoring data, then the physical layout of the network, and
 last backups and archives. In practice, for a running Linux machine, that means memory and the live state (processes, network
 connections, logged-in users, open files) before the disk, and the disk before the backups.

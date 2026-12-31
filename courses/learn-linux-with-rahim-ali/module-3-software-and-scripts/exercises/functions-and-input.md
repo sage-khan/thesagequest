@@ -39,4 +39,4 @@ The shell variable `RANDOM` gives a new number from 0 to 32767 each time you rea
 9. Change `quiz` so that it reads one key only, without Enter, with `read -N1`, and asks for sums whose answer is a single
    digit. What do you have to change in the way the two numbers are drawn?
 
-Answers: [functions-and-input-answers.md](functions-and-input-answers.md). Try every task first.
+The answers are in [functions-and-input-answers.md](functions-and-input-answers.md). Try every task first.

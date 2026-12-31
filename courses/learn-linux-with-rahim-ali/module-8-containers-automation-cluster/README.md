@@ -49,7 +49,7 @@ Part of [Learn Linux with Rahim Ali](../README.md). Take the lessons in this ord
 2. Prove your backup by restoring it, and keep the commands in your notes.
 3. Run the check script. 28 of 40 passes. Then break something and find it.
 
-Files for it: [8-06-the-final-project/files](8-06-the-final-project/files/)
+Its files are in [8-06-the-final-project/files](8-06-the-final-project/files/).
 
 ## Reading and exercises
 

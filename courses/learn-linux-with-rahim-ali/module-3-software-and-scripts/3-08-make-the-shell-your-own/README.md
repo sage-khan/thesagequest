@@ -2,7 +2,7 @@
 
 *Shortcuts that stay, and commands you never type twice*
 
-Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). Video: on the SageQuest YouTube channel, link added when the lesson goes public.
+Part of [Learn Linux with Rahim Ali](../../README.md), [Module 3](../README.md). The video of this lesson is on the [SageQuest YouTube channel](https://www.youtube.com/@sagequestofficial).
 
 ## Get ready
 
@@ -175,6 +175,10 @@ Do these in your practice machine, not on a computer you depend on.
    - nowhere until you log out
 
    <details><summary>Answer</summary>on the last line. Newest last. The file on the disk is ~/.bash_history, written when bash closes.</details>
+
+## Read and practise more
+
+- [The article for this lesson](article.md), with exercises
 
 ## Sources
 
