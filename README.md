@@ -9,7 +9,7 @@ the videos; it is free to read and to learn from.
 
 | Course | What it covers | State |
 |---|---|---|
-| [Learn Linux with Rahim Ali](courses/learn-linux-with-rahim-ali/) | Linux from the first install to running servers, then incident response and forensics on Linux | Notes for all 104 lessons are here; an article for each lesson follows |
+| [Learn Linux with Rahim Ali](courses/learn-linux-with-rahim-ali/) | Linux from the first install to running servers, then incident response and forensics on Linux | Notes, commands, tasks and quizzes for all 104 lessons, a quiz per module, lab files, the final project and the final case, and Rahim's own case studies |
 
 ## Policies
 
